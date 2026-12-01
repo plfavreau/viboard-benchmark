@@ -1,0 +1,165 @@
+{
+ "app": "Voiskey",
+ "version": "2.1.1",
+ "run": "first run, 39 clips",
+ "dates": "2026-11-28",
+ "note": "harness_latency_s: coarse stop-to-last-change time read by the UI harness (about 1 s resolution); not comparable with results/latency.",
+ "clips": {
+  "id-weather": {
+   "text": "Pagi ini cuacanya mendung dan mulai gerimis. Kemarin di desa kami banjir, jadi jalannya masih. Apakah cuacanya besok akan lebih baik?",
+   "harness_latency_s": 2.285
+  },
+  "en-chat.ghost": {
+   "text": "Hey Sam, I'm running about 10 minutes late. Can you order for both of us? I'll have the pasta. Thanks",
+   "harness_latency_s": 2.603
+  },
+  "sy-money": {
+   "text": "Pada simulasi transaksi hari ini, dana sebesar Rp5.900.550.550.000, kemudian dana kedua sebesar Rp1.900.550.550.000, dan dana ketiga sebesar Rp2.990.950.950.050. Totalnya lebih dari 5 triliun rupiah",
+   "harness_latency_s": 1.538
+  },
+  "sy-dates": {
+   "text": "Laporan ini mencakup bulan November, Desember, dan Januari tahun 2020. Saya tidak bisa datang hari Senin karena hujan deras dan jalanan banjir. Rapat berikutnya dijadwalkan tanggal 15 Desember 2026",
+   "harness_latency_s": 2.033
+  },
+  "sy-religion": {
+   "text": "وَجِيْءْ شُكُورٌ كِتَابٌ جَادِعٌ كَهَدِيرَةَ اللَّهِ سُبْحَانَهُ. Wah tawa yang telah memberikan rahmat dan inayah-Nya, shalawat serta salam semoga tercurah kepada Nabi Muhammad sallallahu alaihi wasallam beserta keluarga, sahabat, tabiin, dan tabi'it tabiin hingga yawmul qiyamah",
+   "harness_latency_s": 2.235
+  },
+  "id-religion": {
+   "text": "Puji syukur kita panjatkan ke hadirat Allah Subhanahu Wa Taala yang telah melimpahkan rahmat dan inayah-Nya. Selawat serta salam semoga tercurah kepada Nabi Muhammad S.A.W. beserta keluarga, sahabat, tabiin, dan tabiyut tabiin hingga yaumul kiamah nanti",
+   "harness_latency_s": 2.001
+  },
+  "id-money": {
+   "text": "Langganan aplikasinya 9% per bulan sebelum pajak. Menurut saya, harga yang wajar untuk Indonesia sekitar",
+   "harness_latency_s": 2.017
+  },
+  "id-chat": {
+   "text": "Halo, sorry, aku sudah sampai di stasiun. Kamu di mana? Kalau masih lama, aku tunggu di kafe dekat pintu keluar ya",
+   "harness_latency_s": 1.559
+  },
+  "id-france": {
+   "text": "Pengembang aplikasi ini berasal dari Prancis. Dia bilang pembaruan berikutnya akan tersedia dalam bahasa Indonesia",
+   "harness_latency_s": 1.695
+  },
+  "id-long": {
+   "text": "Saya ingin menyampaikan beberapa hal penting untuk rapat besok:  1. Laporan keuangan bulan ini harus selesai sebelum hari Jumat 2. Tim pemasaran perlu menyiapkan materi untuk peluncuran produk baru 3. Kita harus memastikan semua anggota tim sudah membaca dokumen yang saya kirim kemarin  Kalau ada pertanyaan, silakan hubungi saya lewat pesan atau telepon. Terima kasih atas kerja kerasnya selama ini dan sampai jumpa besok pagi",
+   "harness_latency_s": 1.915
+  },
+  "id-thanks.ghost": {
+   "text": "Oke, nanti aku kabari lagi. Terima kasih ya",
+   "harness_latency_s": 1.898
+  },
+  "id-chat.ghost": {
+   "text": "Halo Sari, aku sudah santai di stasiun. Kamu di mana? Kalau masih lama, aku tunggu di kafe dekat pintu keluar ya",
+   "harness_latency_s": 1.927
+  },
+  "silence0": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "silence1": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "cv-id-00": {
+   "text": "Dia terlihat bosan saat kami bercinta. Hari ini cuacanya buruk. Guru itu tidak keberatan menjelaskan persoalan itu lagi. Ia dapat membaca kemampuan serta kekurangan lawan dengan baik",
+   "harness_latency_s": 2.276
+  },
+  "cv-id-01": {
+   "text": "Dia terlihat bosan saat kami bercinta. Hari ini cuacanya buruk. Guru itu tidak keberatan menjelaskan persoalan itu lagi. Ia dapat membaca kemampuan serta kekurangan lawan dengan baik",
+   "harness_latency_s": 7.06
+  },
+  "cv-id-02": {
+   "text": "Kamu identik dengan tebal, berat, dan mahal. Aku biasa tinggal di kota yang orangnya banyak.   Empat kata per baris.   Tidak ada anak laki-laki di kelas yang lebih tinggi dari Bill",
+   "harness_latency_s": 6.708
+  },
+  "cv-id-03": {
+   "text": "Kami melaporkan pencurian itu kepada polisi. Pertanyaan bagus. Adik laki-lakiku lebih tinggi dariku. Ini di luar pertanyaan",
+   "harness_latency_s": 2.139
+  },
+  "cv-id-04": {
+   "text": "Saya marah. Kamu sudah sehat, kan? Dengan hasil yang demikian, stres sering kali menyapa ketika melihat jalanan macet di ibu kota",
+   "harness_latency_s": 7.8
+  },
+  "cv-id-05": {
+   "text": "Apa kamu ingat apa yang dia katakan? Saya tidak pernah mendengar cerita menyeramkan sepanjang hidupku. Dia akan duduk di sini. Pelayan restoran ini kelihatannya sibuk",
+   "harness_latency_s": 1.619
+  },
+  "cv-id-06": {
+   "text": "Aku cinta kamu. Eh, nampaknya ada masalah. Kamu tunggu sebentar, saya akan cari tahu.  Wanita mengubah dunia. Di perpustakaan banyak rak buku berjejer",
+   "harness_latency_s": 7.401
+  },
+  "cv-id-07": {
+   "text": "Dia masih di bawah umur. Nasi goreng biasanya dijual oleh pedagang di waktu malam hari. Saya tidak suka cokelat. Mulai bulan depan, aku sudah tidak bekerja di perusahaan ini",
+   "harness_latency_s": 1.625
+  },
+  "cv-id-08": {
+   "text": "Ia menerbitkan informasi resmi hukum utama dari pemerintah nasional Prancis. Mobil biru gelap melewati jalan berlumpur dan membuat cipratan ke samping. Pemerintah Prancis dan Belgia akan menyerah. Dia menyelesaikan kalimatnya dengan tenang",
+   "harness_latency_s": 1.507
+  },
+  "cv-id-09": {
+   "text": "Mata dibalas mata, gigi dibalas gigi. Saya sangat tidak mengerti apa yang Anda bicarakan. Di dalam kamar ini ada banyak buku. Halo Tom",
+   "harness_latency_s": 1.626
+  },
+  "en-chat": {
+   "text": "Hey Sam, running about. 10 minutes late, can you order for both of us? I'll have the pasta. Thanks",
+   "harness_latency_s": 1.469
+  },
+  "fr-chat": {
+   "text": "Salut Camille, je suis en route. Je prends du pain en passant. On se retrouve à 19h devant le cinéma",
+   "harness_latency_s": 1.903
+  },
+  "num-fr-money": {
+   "text": "J'ai payé 2 345 678 € pour la maison. Plus 1 250 € de frais et il me reste 99,95 €",
+   "harness_latency_s": 2.482
+  },
+  "num-de-dates": {
+   "text": "Der Termin ist am Dienstag, den 15. Dezember 2026 um 14:30. Das nächste Treffen findet am 1. Januar 2027 um 9 AM statt. Ich bin 1998 geboren",
+   "harness_latency_s": 8.833
+  },
+  "num-es-mix": {
+   "text": "Llámame al 612 345 678. La tasa es del 3,5%. Vendimos 1500 unidades. Tengo 3 hijos y la Tierra tiene 7800 millones de habitantes",
+   "harness_latency_s": 8.72
+  },
+  "num-en-dates": {
+   "text": "The appointment is on Tuesday, December 15, 2026, at 2:30 PM. The next meeting is on January 1, 2027, at 9 AM. I was born in 1998",
+   "harness_latency_s": 2.352
+  },
+  "num-tr-money": {
+   "text": "Ev için 2.345.678 lira ödedim. Artı 1.250 lira masraf. Ve elimde 99,95 lira kaldı",
+   "harness_latency_s": 2.177
+  },
+  "su-233819": {
+   "text": "Sok asa ngagebeg tur watir pisan ngadangu musibah di Taman Topi",
+   "harness_latency_s": 2.009
+  },
+  "su-015007": {
+   "text": "Ayana omset beli bis ningkat dugu kasapulu juta rupiah",
+   "harness_latency_s": 2.069
+  },
+  "su-343187": {
+   "text": "Sawujutari kegiatan Rebo Nyunda mangrupakeun kegiatan anu ngariksa jeung ngamumulé budaya Sunda",
+   "harness_latency_s": 2.409
+  },
+  "su-832421": {
+   "text": "Di bulan Rajab tahun 1888, seiring umat Islam menunaikan ibadah umrah",
+   "harness_latency_s": 2.115
+  },
+  "jv-562373": {
+   "text": "Ngomonge Intan arep tuku kaos, lha kok jebule tuku jungkat",
+   "harness_latency_s": 4.616
+  },
+  "jv-584509": {
+   "text": "Christina Aguilera nyekeli rok cekake sing keterak angin ngebes",
+   "harness_latency_s": 4.306
+  },
+  "jv-184364": {
+   "text": "Atalarik sampun dewasa lan saged nata uripe piyambak",
+   "harness_latency_s": 4.99
+  },
+  "jv-721952": {
+   "text": "TV nipun mboten murup-murup, sampun 25 menit kula panjer",
+   "harness_latency_s": 4.641
+  }
+ }
+}

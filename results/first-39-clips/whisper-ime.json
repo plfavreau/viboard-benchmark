@@ -1,0 +1,165 @@
+{
+ "app": "Whisper IME",
+ "version": "3.8",
+ "run": "first run, 39 clips",
+ "dates": "2026-11-28",
+ "note": "harness_latency_s: coarse stop-to-last-change time read by the UI harness (about 1 s resolution); not comparable with results/latency.",
+ "clips": {
+  "sy-money": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "sy-dates": {
+   "text": "Laporan ini mencakup bulan November, Desember dan Januari tahun 2020. Enam saya tidak bisa. Datang hari Senin karena hujan deras dan jalanan. Banjir rapat berikutnya di Jadwalgan. ",
+   "harness_latency_s": 2.557
+  },
+  "sy-religion": {
+   "text": "Uji Shukur Kita Panjatkan ",
+   "harness_latency_s": 0.0
+  },
+  "id-weather": {
+   "text": "Bagi ini cuacanya mendung dan mulai gerimis kemarin di desa kami banjir jadi jalannya masih. Lysen apakah cuacanya besok akan lebih? Baik ",
+   "harness_latency_s": 14.216
+  },
+  "id-religion": {
+   "text": "Pujik Shukur kita, Anjatkan kehadirat Allah Subhana Huatahala yang telah melimpahkan rahmat Dan Inayahnya Selawat, Serta Salam Semoga Tercura kepada Nabi Muhammad. ",
+   "harness_latency_s": 0.0
+  },
+  "id-money": {
+   "text": "Langanan Aplikasinya 9,9 Perl Bulan Sebelum Pajak Menurut Saya Harga Yang Wajar Untuk Indonesia Sekitar RP 65,000 ",
+   "harness_latency_s": 12.391
+  },
+  "id-chat": {
+   "text": "Halo, Sorry aku sudah sampai di stasiun kamu dimana kalau masih lama aku tunggu di cafe dekat pintu keluar ya ",
+   "harness_latency_s": 11.35
+  },
+  "id-france": {
+   "text": "Penggembang aplikasi ini berasal dari Prancis. Dia bilang pembaruan berikutnya akan, persedia dalam bahasa Indonesia. ",
+   "harness_latency_s": 13.025
+  },
+  "id-long": {
+   "text": "Saya ini menyampaikan beberapa hal penting. Untuk rapat besok. Pertama, laporan keuangan. Bulan ini harus selesai sebelum. Hari Jumat kedua tim pemasaran. Perlu menyiapkan materi untuk peluncuran. ",
+   "harness_latency_s": 0.0
+  },
+  "id-thanks.ghost": {
+   "text": "Oke, nanti aku kabar lagi. Terima kasih ya. ",
+   "harness_latency_s": 10.225
+  },
+  "id-chat.ghost": {
+   "text": "Halo, Sari, aku sudah sampai di stasiun. Kamu di mana? Kalau masih lama, aku tunggu di cafe dekat pintu keluar ya. ",
+   "harness_latency_s": 12.875
+  },
+  "en-chat.ghost": {
+   "text": "Hey Sam, running about 10 minutes late. Can you order for both of us? I'll have the pasta. Thanks. ",
+   "harness_latency_s": 11.575
+  },
+  "silence0": {
+   "text": "You ",
+   "harness_latency_s": 8.568
+  },
+  "silence1": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "cv-id-00": {
+   "text": "Dia terlihat bosan saat kami bercinta. Hari ini cuacanya buruk. Guru itu tidak keberatan menjelaskan kesoalan itu lagi. Dia dapat membaca kemampuan serta kekurangan lawan dengan baik. ",
+   "harness_latency_s": 15.542
+  },
+  "cv-id-01": {
+   "text": "Jual saja barang yang kamu punya. Tekatnya dalam menggapai mimpi, patut di acumi jempol. Bahasa Indonesia menjadi bahasa yang hidup karena inklusif ismennya. Setnya sedang membaca buku. ",
+   "harness_latency_s": 16.217
+  },
+  "cv-id-02": {
+   "text": "O, tangus identik dengan kertal, berat dan mahal. Pak Kobayashi tinggal di kota yang orangnya banyak. Empat kata perbaris. Ida ada anak lagi-lagi di kelas yang lebih tinggi dari bil. ",
+   "harness_latency_s": 16.117
+  },
+  "cv-id-03": {
+   "text": "Kami melaporkan pencurian itu kepada polisi. Pertanyaan bagus. Adik-laki-laki ku lebih tinggi dari ku. Ini di luar pertanyaan. ",
+   "harness_latency_s": 14.347
+  },
+  "cv-id-04": {
+   "text": "Saya marah. Kamu sudah sehat kan? Dengan hasil endemiciat, stres ringkali menyahapkan ketika melihat jalan dan macet di bukota. ",
+   "harness_latency_s": 14.272
+  },
+  "cv-id-05": {
+   "text": "Aka kamu ingat apa yang dia katakan? Saya tidak pernah mendengar cerita menyeramkan sepanjang hidupku. Dia akan duduk di sini. Pelayan restoran ini kelihatannya sibuk. ",
+   "harness_latency_s": 15.327
+  },
+  "cv-id-06": {
+   "text": "Aku cinta kamu Eh, nampaknya ada masalah, kamu tunggu sebentar, saya akan cari tahu. Wanita mengubah dunia Di perpustakaan, banyak rakbuku berjejer. ",
+   "harness_latency_s": 15.487
+  },
+  "cv-id-07": {
+   "text": "dia masih dibawah umur. Masih goreng biasanya dijual oleh perdagangan di waktu malam hari. Saya tidak suka coklat. Mulai bulan depan, aku sudah tidak bekerja di perusahaan ini. ",
+   "harness_latency_s": 15.437
+  },
+  "cv-id-08": {
+   "text": "Ia memberbitkan informasi resmi hukum utama dari Pemerintah Nasional Prancis. Mobil biru kelap meliawati jalan berlumpur dan membuat cipratan kesamping. Pemerintah Prancis dan Bel Jiar akan menyerah. Jiar mengejahitkan kalimatnya dengan tenang. ",
+   "harness_latency_s": 18.804
+  },
+  "cv-id-09": {
+   "text": "mata di balas mata, gigi di balas gigi saya sangat tidak mengerti apa yang Anda bicara kan di dalam kamar ini ada banyak buku halo Tom ",
+   "harness_latency_s": 13.437
+  },
+  "en-chat": {
+   "text": "Hey Sam running about. Ten minutes late can. You order for both. Of us, I'll. Have the pasta. Thanks. ",
+   "harness_latency_s": 11.943
+  },
+  "fr-chat": {
+   "text": "Salut, Camille. Je suis en route to Vaca. Je prenne du pain en passant. On se retrouve à 19 heures devant le cinéma. ",
+   "harness_latency_s": 12.959
+  },
+  "num-fr-money": {
+   "text": "Je vais payer 2 345 678 euros pour la maison. Plus 1250 euros de frais. Et il me reste 99 euros 95. ",
+   "harness_latency_s": 12.635
+  },
+  "num-de-dates": {
+   "text": "Der Termin ist am Dienstag, den 15. Dezember 2026 um 14.30 Uhr. Das nächste Treffen findet am 1. Januar 2027 um 9 Uhr statt. Ich bin 1998 geboren. ",
+   "harness_latency_s": 14.398
+  },
+  "num-es-mix": {
+   "text": "Lámame al 612? 345 678 La casa es del 3,5%. Vendimos 1500 unidades. Tengo tres hijos y la tierra tiene 7800 millones de habitantes. ",
+   "harness_latency_s": 14.598
+  },
+  "num-en-dates": {
+   "text": "The appointment is on Tuesday, December 15th, 2026 at 2.30pm. The next meeting is on January 1st, 2027 at 9am. I was born in 1998. ",
+   "harness_latency_s": 12.637
+  },
+  "num-tr-money": {
+   "text": "Ev için 2 milyon 345.678 lira ödedim. Artı 1250 lira masraf. Ve elimde 99 lira 95 kuruş kaldı. ",
+   "harness_latency_s": 13.254
+  },
+  "su-233819": {
+   "text": "Sok Asang Aga Bek Turwa Aslamun Nga Dangumu Sibah Ditaman Topi ",
+   "harness_latency_s": 12.408
+  },
+  "su-015007": {
+   "text": "Ayuna Omset beli bisningkat 2,10 juta rupiah ",
+   "harness_latency_s": 10.754
+  },
+  "su-343187": {
+   "text": "Saurjutari Kageatan Rg. Yunda mengerupikan kegiatan anungariksa jengamu mulai budaya sunda. ",
+   "harness_latency_s": 13.74
+  },
+  "su-832421": {
+   "text": "Dina bulan Rajab tahun 1888 se-Rumat Islam Nungalakonan Ibadah Umrah ",
+   "harness_latency_s": 12.174
+  },
+  "jv-562373": {
+   "text": "Ngomongin, intan Arap tuku kaos, lako jibulnya tuku jungkat ",
+   "harness_latency_s": 11.932
+  },
+  "jv-584509": {
+   "text": "Kristina Aquilera nyakali rock cekai sem keterangan gebus ",
+   "harness_latency_s": 11.072
+  },
+  "jv-184364": {
+   "text": "Atal Arisha, Sampen Dewa Solang, Saket Noto Uripe, Piyambak ",
+   "harness_latency_s": 11.77
+  },
+  "jv-721952": {
+   "text": "TV ini pun buat murab-murab, sampai selangkong menet kulapanjer. ",
+   "harness_latency_s": 11.622
+  }
+ }
+}

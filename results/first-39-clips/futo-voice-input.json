@@ -1,0 +1,165 @@
+{
+ "app": "FUTO Voice Input",
+ "version": "v2.1",
+ "run": "first run, 39 clips",
+ "dates": "2026-11-28",
+ "note": "harness_latency_s: coarse stop-to-last-change time read by the UI harness (about 1 s resolution); not comparable with results/latency.",
+ "clips": {
+  "num-en-dates": {
+   "text": "The appointment is on Tuesday, December fifteenth, twenty twenty six at two thirty PM. The next meeting is on January first, twenty twenty seven, at nine AM. I was born in nineteen ninety eight.",
+   "harness_latency_s": 17.568
+  },
+  "sy-money": {
+   "text": "Pada simulasi transaksi hari ini, dana sebesar 5.900.000.000.150.500.000 Rupiah? Kemudian dana kedua sebesar 1.900.000.000.000.500.000.000. Puluh juta 550 ribu rupiah dan dana ketiga sebesar dua. Triliun 990 miliar 950 juta 900. 50 ribu 50 ribu rupiah jadi. dari 5 triliun rupiah.",
+   "harness_latency_s": 101.72
+  },
+  "sy-dates": {
+   "text": "Laporan ini mencakup bulan November, Desember dan Januari 2020. Enam saya tidak bisa Datang hari Senin karena hujan deras dan jalanan Banjir rapat berikutnya dijadwalkan tanggal 15 december 2020.",
+   "harness_latency_s": 29.805
+  },
+  "sy-religion": {
+   "text": "Hujir Shukur kita panjatkan kehadirat Allah Subhanahu. Salallahu alayhi wasalam, beserta keluarga sahabat tabiin dan tabiit tabiin hingga yaumul. Kiama.",
+   "harness_latency_s": 30.266
+  },
+  "id-weather": {
+   "text": "Pagi ini cuacanya mendung dan mulai gerimis kemarin di desa kami banjir jadi jalannya masih. Lisan apakah cuacanya besok akan lebih baik. Terima kasih.",
+   "harness_latency_s": 29.81
+  },
+  "id-religion": {
+   "text": "Pujik Shukur kita, Anjakan kehadirat Allah Subhana Huwata'ala yang telah melimpahkan rahmat dan Inaya Nya Salawat, serta salam semoga tercura kepada Nabi Muhammud. SAU Pasirta Kluaga Sahabat WM Dan Tabiat Tabinhinga Yaomu Piama Nanti",
+   "harness_latency_s": 32.437
+  },
+  "id-money": {
+   "text": "Langganan aplikasinya, 9,9 per bulan sebelum pajak menurut saya harga yang wajar untuk Indonesia sekitar RP 65,000 Terima kasih.",
+   "harness_latency_s": 29.147
+  },
+  "id-chat": {
+   "text": "Halo, sorry aku sudah sampai di stasiun kamu dimana kalau masih lama aku tunggu di cafe dekat pintu keluar. Ya. Terima kasih.",
+   "harness_latency_s": 29.636
+  },
+  "id-france": {
+   "text": "Penggembang aplikasi ini berasal dari Prancis. Dia bilang pembaruhan berikutnya akan, persedia dalam bahasa Indonesia.",
+   "harness_latency_s": 13.142
+  },
+  "id-long": {
+   "text": "Saya ini menyampaikan beberapa hal penting. Untuk rapat besok, pertama laporan keuangan. Bulan ini harus selesai sebelum. Hari Jumat kedua tim pemasaran. Produk baru ketiga kita harus memastikan Semua anggotatim sudah membaca dokumen Yang saya kirim Kemarin kalau ada Pertanyaan silahkan rubungi saya lewat Besan atau Telephone terima kasih atas Kerja kerasnya selama. Ini dan sampai. Jumpa besok pagi.",
+   "harness_latency_s": 48.109
+  },
+  "id-thanks.ghost": {
+   "text": "Oke, nanti aku kabar lagi. Terima kasih ya.",
+   "harness_latency_s": 6.539
+  },
+  "id-chat.ghost": {
+   "text": "Halo, Sari, aku sudah sampai di stasiun. Kamu di mana? Kalau masih lama, aku tunggu di cafe dekat pintu keluarga.",
+   "harness_latency_s": 9.506
+  },
+  "en-chat.ghost": {
+   "text": "Hey Sam, running about ten minutes late. Can you order for both of us? I'll have the pasta. Thanks.",
+   "harness_latency_s": 7.734
+  },
+  "silence0": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "silence1": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "cv-id-00": {
+   "text": "Dia terlihat bosan saat kami bercinta. Hari ini cuacanya buruk. Guru itu tidak keberatan menjelaskan ke soalan itu lagi. Dia dapat membaca kemampuan serta kekurangan lawan dengan baik.",
+   "harness_latency_s": 15.461
+  },
+  "cv-id-01": {
+   "text": "Jual saja barang yang kamu punya. Cekatnya dalam menggapai mimpi, patut ia cunggit jempol. Bahasa Indonesia menjadi bahasa yang hidup karena inklusif ismennya. Saya tidak sedang membaca buku.",
+   "harness_latency_s": 12.995
+  },
+  "cv-id-02": {
+   "text": "KAMUS ITINTIK DANGAN TEPAL BERAT dan MAHAYAH Pak, ko bayasi tinggal di kota yang orangnya banyak. Empat kata perbaris. Tidak, ada anak lagi-lagi di kelas yang lebih tinggi dari bil.",
+   "harness_latency_s": 14.934
+  },
+  "cv-id-03": {
+   "text": "Kami melaporkan pencurian itu kepada polisi. Pertanyaan bagus. Adik-laki-laki ku lebih tinggi dari ku. Ini di luar pertanyaan.",
+   "harness_latency_s": 11.662
+  },
+  "cv-id-04": {
+   "text": "Saya marah. Kamu sudah sehat kan? Dengan hasilandumikian, stres ringkali menyapak ketika melihat jalanan macet di Bukota.",
+   "harness_latency_s": 16.164
+  },
+  "cv-id-05": {
+   "text": "Akan kamu ingat apa yang dia katakan? Saya tidak pernah mendengar cerita menyeramkan sepanjang hidupku. Dia akan duduk di sini. Pelayan restoran ini kelihatannya sibuk.",
+   "harness_latency_s": 14.888
+  },
+  "cv-id-06": {
+   "text": "Aku cinta kamu Eh, nampaknya ada masalah, kamu tunggu sebentar, saya akan cari tahu Wanita mengubah dunia Di perpustakaan, banyak arabuku berjejer",
+   "harness_latency_s": 15.334
+  },
+  "cv-id-07": {
+   "text": "dia masih dibawah umur. nasi goreng biasanya dijual oleh perdagang di waktu malam hari. saya tidak suka coklat. mulai bulan depan aku sudah tidak bekerja di perusahaan ini.",
+   "harness_latency_s": 12.845
+  },
+  "cv-id-08": {
+   "text": "Ia memberbitkan informasi resmi hukum utama dari Pemerintah Nasional Prancis. Mobil biru kelab meliawati jalan berlubur dan membuat cipratan kesamping. Pemerintah Prancis dan belgiak akan menyerah. Dia menghasilkan kalimatnya dengan tenang.",
+   "harness_latency_s": 17.083
+  },
+  "cv-id-09": {
+   "text": "Matah di balas mata, gigi di balas gigi Saya sangat tidak mengerti apa yang Anda bicarakan Di dalam kamar ini ada banyak buku Halo Tom",
+   "harness_latency_s": 11.528
+  },
+  "en-chat": {
+   "text": "Hey, Sam running about. Ten minutes late can you order for both? Of us Ale. Have the pasta. Thanks.",
+   "harness_latency_s": 15.26
+  },
+  "fr-chat": {
+   "text": "Salut, Camille. Je suis en route to Vaca. Je prenne du pain en passant. On se retrouve à 19 heures devant le cinéma.",
+   "harness_latency_s": 14.912
+  },
+  "num-fr-money": {
+   "text": "J'ai payé 2 345 678 euros pour la maison. Plus 1250 euros de frais. Et il me reste 99 euros 95.",
+   "harness_latency_s": 14.189
+  },
+  "num-de-dates": {
+   "text": "Der Termin ist am Dienstag, den 15. Dezember 2026 um 14.30 Uhr. Das nächste Treffen findet am 1. Januar 2027 um 9 Uhr statt. Ich bin 1998 geboren.",
+   "harness_latency_s": 17.295
+  },
+  "num-es-mix": {
+   "text": "Llámame al seis, uno, dos, tres, cuatro, cinco, seis, siete, ocho. La tasa es del tres coma cinco por ciento. Vendimos mil quinientos unidades. Tengo tres hijos y la tierra tiene siete mil ochocientos millones de habitantes.",
+   "harness_latency_s": 17.311
+  },
+  "num-tr-money": {
+   "text": "El için 2.345.678 lira ödedim. Artı 1.250 lira masraf. Ve elimde 99 lira 95 kuruş kaldı.",
+   "harness_latency_s": 11.272
+  },
+  "su-233819": {
+   "text": "Sok Asa Ngagebek Turwaas Lamon Ngada Ngumusibah Ditaman Topi",
+   "harness_latency_s": 5.338
+  },
+  "su-015007": {
+   "text": "Ayenah Omset beli bisnikat 2,5 juta rupiah",
+   "harness_latency_s": 4.49
+  },
+  "su-343187": {
+   "text": "Saurjutari Kageatan Rebo Nyunda mengerupikan kegiatan anggariksa jengamu mulai budaya sunda.",
+   "harness_latency_s": 7.235
+  },
+  "su-832421": {
+   "text": "Dina bulan Rajab tahun 1888 se-Rumat Islam nunggal akonan ibadah umrah.",
+   "harness_latency_s": 6.79
+  },
+  "jv-562373": {
+   "text": "Ngomongin dan harap tuku kaos, laku jibu le tuku jungkat.",
+   "harness_latency_s": 4.906
+  },
+  "jv-584509": {
+   "text": "Kristina Aquileira nya kelirok cekai, same ke terra angin gebus.",
+   "harness_latency_s": 5.06
+  },
+  "jv-184364": {
+   "text": "Atal Arichah sampen di wasolan Sakit Noto Uripe, Yambak",
+   "harness_latency_s": 4.701
+  },
+  "jv-721952": {
+   "text": "TV ini pun buat murup-murup, sampai selangkong menet colopanjer.",
+   "harness_latency_s": 5.682
+  }
+ }
+}

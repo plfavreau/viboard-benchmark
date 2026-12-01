@@ -1,0 +1,12 @@
+{
+ "app": "My app",
+ "version": "1.0.0",
+ "run": "example with three clips",
+ "dates": "2026-12-01",
+ "note": "Only the clips present are scored; paired comparisons use the shared clips.",
+ "clips": {
+  "num-en-money": {"text": "I paid $2,345,678 for the house, plus $1,250 in fees, and I have $99.95 left.", "harness_latency_s": null},
+  "en-chat": {"text": "Hey Sam, running about 10 minutes late. Can you order for both of us? I'll have the pasta, thanks.", "harness_latency_s": null},
+  "fr-chat": {"text": "Salut Camille, je suis en route. Tu veux que je prenne du pain en passant ? On se retrouve à 19 h devant le cinéma.", "harness_latency_s": null}
+ }
+}

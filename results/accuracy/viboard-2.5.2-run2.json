@@ -1,0 +1,453 @@
+{
+ "app": "Viboard",
+ "version": "2.5.2",
+ "run": "accuracy check, repeat pass",
+ "dates": "2026-12-01",
+ "note": "harness_latency_s: coarse stop-to-last-change time read by the UI harness (about 1 s resolution); not comparable with results/latency.",
+ "clips": {
+  "sy-money": {
+   "text": "Pada simulasi transaksi hari ini, dana sebesar Rp5.900.550.550.000, kemudian dana kedua sebesar Rp1.900.550.550.000. Dan dana ketiga sebesar Rp2.990.950.950.050. Jadi, totalnya lebih dari Rp5.000.000.000.000",
+   "harness_latency_s": 3.377
+  },
+  "sy-dates": {
+   "text": "Laporan ini mencakup bulan November, Desember, dan Januari tahun 2026. Saya tidak bisa datang hari Senin karena hujan deras dan jalanan banjir. Rapat berikutnya dijadwalkan tanggal 15 Desember 2026",
+   "harness_latency_s": 2.41
+  },
+  "sy-religion": {
+   "text": "Puji syukur kita panjatkan ke hadirat Allah Subhanahu wa Ta'ala yang telah memberikan rahmat dan inayahnya, shalawat serta salam semoga tercurah kepada Nabi Muhammad SAW beserta keluarga, sahabat, tabi'in, dan tabi'it tabi'in hingga yaumul kiamah.",
+   "harness_latency_s": 2.081
+  },
+  "id-weather": {
+   "text": "Pagi ini cuacanya mendung dan mulai gerimis. Kemarin di desa kami banjir, jadi jalannya masih licin. Apakah cuacanya besok akan lebih baik",
+   "harness_latency_s": 0.0
+  },
+  "id-religion": {
+   "text": "Puji syukur kita panjatkan ke hadirat Allah Subhanahu wa Ta'ala yang telah melimpahkan rahmat dan inayah-Nya. Selawat serta salam semoga tercurah kepada Nabi Muhammad SAW beserta keluarga, sahabat, tabi'in, dan tabi'it tabi'in hingga yaumul kiamah nanti.",
+   "harness_latency_s": 0.0
+  },
+  "id-money": {
+   "text": "Langganan aplikasinya 9,99 per bulan sebelum pajak. Menurut saya, harga yang wajar untuk Indonesia sekitar Rp65.000.",
+   "harness_latency_s": 0.0
+  },
+  "id-chat": {
+   "text": "Halo, sorry aku sudah sampai di stasiun. Kamu di mana kalau masih lama? Aku tunggu di kafe dekat pintu keluar, ya",
+   "harness_latency_s": 0.0
+  },
+  "id-france": {
+   "text": "Pengembang aplikasi ini berasal dari Prancis. Dia bilang pembaruan berikutnya akan tersedia dalam bahasa Indonesia",
+   "harness_latency_s": 0.0
+  },
+  "id-long": {
+   "text": "Saya ingin menyampaikan beberapa hal penting untuk rapat besok. Pertama, laporan keuangan bulan ini harus selesai sebelum hari Jumat. Kedua, tim pemasaran perlu menyiapkan materi untuk peluncuran produk baru. Ketiga, kita harus memastikan semua anggota tim sudah membaca dokumen yang saya kirim kemarin. Kalau ada pertanyaan, silakan hubungi saya lewat pesan atau telepon. Terima kasih atas kerja kerasnya selama ini dan sampai jumpa besok pagi",
+   "harness_latency_s": 0.0
+  },
+  "id-thanks.ghost": {
+   "text": "Oke, nanti aku kabari lagi. Terima kasih ya",
+   "harness_latency_s": 2.43
+  },
+  "id-chat.ghost": {
+   "text": "Halo, Sari. Aku sudah sampai di stasiun. Kamu di mana? Kalau masih lama, aku tunggu di kafe dekat pintu keluar ya",
+   "harness_latency_s": 1.706
+  },
+  "en-chat.ghost": {
+   "text": "Hey Sam, running about 10 minutes late. Can you order for both of us? I'll have the pasta, thanks",
+   "harness_latency_s": 0.0
+  },
+  "silence0": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "silence1": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "cv-id-00": {
+   "text": "Dia terlihat bosan saat kami bercinta. Hari ini cuacanya buruk. Guru itu tidak keberatan menjelaskan persoalan itu lagi. Ia dapat membaca kemampuan serta kekurangan lawan dengan baik.",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-01": {
+   "text": "Jual saja barang yang kamu punya. Tekadnya dalam menggapai mimpi patut diacungi jempol. Bahasa Indonesia menjadi bahasa yang hidup karena inklusivismenya. Setia sedang membaca buku",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-02": {
+   "text": "Kangus identik dengan tebal, berat, dan mahal. Pak Kobayashi tinggal di kota yang orangnya banyak. Empat kata per baris. Tidak ada anak laki-laki di kelas yang lebih tinggi dari Bill",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-03": {
+   "text": "Kami melaporkan pencurian itu kepada polisi. Pertanyaan bagus. Adik laki-lakiku lebih tinggi dariku. Ini di luar pertanyaan",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-04": {
+   "text": "Saya marah. Kamu sudah sehat, kan? Dengan hasil yang demikian, stres sering kali menyapa ketika melihat jalanan macet di ibu kota.",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-05": {
+   "text": "Apakah kamu ingat apa yang dia katakan? Saya tidak pernah mendengar cerita menyeramkan sepanjang hidupku. Dia akan duduk di sini. Pelayan restoran ini kelihatannya sibuk",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-06": {
+   "text": "Aku cinta kamu. Nampaknya ada masalah. Kamu tunggu sebentar, saya akan cari tahu. Wanita mengubah dunia. Di perpustakaan, banyak rak buku berjejer",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-07": {
+   "text": "Dia masih di bawah umur. Nasi goreng biasanya dijual oleh pedagang di waktu malam hari. Saya tidak suka cokelat. Mulai bulan depan, aku sudah tidak bekerja di perusahaan ini",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-08": {
+   "text": "Ia menerbitkan informasi resmi hukum utama dari Pemerintah Nasional Prancis. Mobil biru gelap melewati jalan berlumpur dan membuat cipratan ke samping. Pemerintah Prancis dan Belgia akan menyerah. Dia menyelesaikan kalimatnya dengan tenang.",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-09": {
+   "text": "Mata dibalas mata, gigi dibalas gigi. Saya sangat tidak mengerti apa yang Anda bicarakan. Di dalam kamar ini ada banyak buku. Halo, Tom",
+   "harness_latency_s": 0.0
+  },
+  "en-chat": {
+   "text": "Hey Sam, running about 10 minutes late. Can you order for both of us? I'll have the pasta, thanks",
+   "harness_latency_s": 0.0
+  },
+  "fr-chat": {
+   "text": "Salut Camille, je suis en route to Vaca. Je prenne du pain en passant. On se retrouve à 19:00 devant le cinéma",
+   "harness_latency_s": 0.0
+  },
+  "num-fr-money": {
+   "text": "J'ai payé 2 345 678 € pour la maison, plus 1 250 € de frais, et il me reste 99,95 €",
+   "harness_latency_s": 0.0
+  },
+  "num-de-dates": {
+   "text": "Der Termin ist am Dienstag, den 15. Dezember 2026 um 14:30 Uhr. Das nächste Treffen findet am 1. Januar 2027 um 9:00 Uhr statt. Ich bin 1998 geboren.",
+   "harness_latency_s": 0.0
+  },
+  "num-es-mix": {
+   "text": "Llámame al 612-345-678. La tasa es del 3,5%. Vendimos 1500 unidades. Tengo 3 hijos y la Tierra tiene 7800 millones de habitantes",
+   "harness_latency_s": 1.781
+  },
+  "num-en-dates": {
+   "text": "The appointment is on Tuesday, December 15th, 2026 at 14:30. The next meeting is on January 1st, 2027 at 9:00 AM. I was born in 1998.",
+   "harness_latency_s": 0.0
+  },
+  "num-tr-money": {
+   "text": "Ev için 2.345.678 lira ödedim, artı 1.250 lira masraf ve elimde 99 lira 95 kuruş kaldı",
+   "harness_latency_s": 0.0
+  },
+  "su-233819": {
+   "text": "Sok asa ngagebeg tur waas lamun ngadangu musibah di Taman Topi",
+   "harness_latency_s": 0.0
+  },
+  "su-015007": {
+   "text": "Ayeuna omset Belibis ningkat dugi ka sapuluh juta rupiah",
+   "harness_latency_s": 0.0
+  },
+  "su-343187": {
+   "text": "Saur Cut Tari, kagiatan Rebo Nyunda mangrupikeun kagiatan anu ngariksa jeung ngamumule budaya Sunda",
+   "harness_latency_s": 0.0
+  },
+  "su-832421": {
+   "text": "Dina bulan Rajab taun 1998 seueur umat Islam nu ngalakonan ibadah umrah",
+   "harness_latency_s": 0.0
+  },
+  "jv-562373": {
+   "text": "Ngomonge Intan arep tuku kaos, lha kok jebule tuku jungkat.",
+   "harness_latency_s": 0.0
+  },
+  "jv-584509": {
+   "text": "Christina Aguilera nyekeli rok cekake sing keterak angin ngebes",
+   "harness_latency_s": 0.0
+  },
+  "jv-184364": {
+   "text": "Atalariksyah sampun dewasa lan saged nata uripe piyambak",
+   "harness_latency_s": 0.0
+  },
+  "jv-721952": {
+   "text": "Tifinipun boten murob-murob sampun selangkung menit kala panjer.",
+   "harness_latency_s": 0.0
+  },
+  "cv-en-00": {
+   "text": "Pampalio refers to a convincing astronomer. They formed heaps that are visible a mile and a half away. The Romans were defeated, but it seems that losses were severe for both sides.",
+   "harness_latency_s": 0.0
+  },
+  "cv-en-01": {
+   "text": "Yes, how do you suppose Ken got that gun? He decided to run for another term",
+   "harness_latency_s": 0.0
+  },
+  "cv-en-02": {
+   "text": "Wellnowango It is located in Lohara Taluka in Osmanabad district",
+   "harness_latency_s": 0.0
+  },
+  "cv-en-03": {
+   "text": "Popper was married with two children. Four giant packing sheds stored fresh packed potatoes and delivered them on two railroad cars. From the latter came the guilty conscience",
+   "harness_latency_s": 0.0
+  },
+  "cv-en-04": {
+   "text": "I told you that your dream was a difficult one. A prolific dramatist, a number of Franklin's plays have been produced professionally.",
+   "harness_latency_s": 0.0
+  },
+  "cv-fr-00": {
+   "text": "Puis, trois fléaux majeurs s'abattent sur l'île de Bretagne. En tant qu'économiste, il publie également de nombreux travaux et des articles. Le château fut construit haut à l'emplacement d'une ancienne ferme",
+   "harness_latency_s": 0.0
+  },
+  "cv-fr-01": {
+   "text": "Elle est inspirée des traditions du roman historique, de l'épopée et du poème descriptif. Cette doctrine est une conséquence directe du conflit entre la Russie et la Géorgie. Cet hôpital, situé à Kessiol, est un établissement de psychiatrie.",
+   "harness_latency_s": 0.0
+  },
+  "cv-fr-02": {
+   "text": "Longtemps, la photographie de guerre a un rôle très important, à la fois aussi bien à l'échelle macroscopique que microscopique. Elle appartient à la province de Valladolid.",
+   "harness_latency_s": 0.0
+  },
+  "cv-fr-03": {
+   "text": "Wicket adopte également une philosophie de composants réutilisables. Une autre utilisation possible serait le mesurage constant des propriétés dynamiques de l'ionosphère. C'est la plus grande de toutes les communautés algonquines du Canada.",
+   "harness_latency_s": 0.0
+  },
+  "cv-fr-04": {
+   "text": "Il est alors intégré au département des Bouches-de-Lèbe. C'est imprudent, murmura la vieille dame. La brasserie est ensuite rachetée par la famille De Vits",
+   "harness_latency_s": 0.0
+  },
+  "cv-es-00": {
+   "text": "Es la capital de este departamento. Este animal evidentemente prefería presas grandes y activas. Asalto al cine es una película donde cuatro jóvenes: Chata, Chale, Negus y Sapo",
+   "harness_latency_s": 0.0
+  },
+  "cv-es-01": {
+   "text": "Hay un monumento sobre su tumba. Sus diversas publicaciones han logrado un alto renombre en instituciones tanto nacionales como internacionales. La mayoría de las masías tiene su fachada principal orientada hacia el sur",
+   "harness_latency_s": 0.0
+  },
+  "cv-es-02": {
+   "text": "Al finalizar la temporada, regresó a Palermo. Estudiaba ingeniería antes de convertirse en modelo. La canción es una rumba",
+   "harness_latency_s": 0.0
+  },
+  "cv-es-03": {
+   "text": "Los cultivos más importantes son los cítricos y hortalizas. Del edificio original solamente permanece la sala capitular, donde se celebran las bodas actualmente. La municipalidad y la catedral frente a frente testimonian el sello del trazo hispánico.",
+   "harness_latency_s": 0.0
+  },
+  "cv-es-04": {
+   "text": "La enfermedad del poeta se agravó al año siguiente. En la producción automática, el software adquiere la información que necesita sin ayuda externa. Su obispo actual es Jean Patrick Ipapá",
+   "harness_latency_s": 0.0
+  },
+  "cv-de-00": {
+   "text": "Er starb an Krebs. Er wohnte in St. Germans in Cornwall. Zugleich hat hier Sternstein noch etliche Bauerngüter",
+   "harness_latency_s": 0.0
+  },
+  "cv-de-01": {
+   "text": "Das Konzert fand erneut in Baltimore statt. Allerdings bot sie keine Lösungsmöglichkeiten für die praktischen Probleme der Zeit. Während sie singen, tanzen die Frauen",
+   "harness_latency_s": 0.0
+  },
+  "cv-de-02": {
+   "text": "Wir führen eine höchst ungewöhnliche Debatte. Jeweils eines dieser Ratsmitglieder wird als Vertreter für den Nationalrat gewählt. Die Infektion bei Schafen erfolgt hauptsächlich im Sommer und Herbst auf der Weide",
+   "harness_latency_s": 0.0
+  },
+  "cv-de-03": {
+   "text": "Rückgängig machen. Welche Distribution mit Langzeitunterstützung nutzt du am liebsten? War die Integration erfolgreich?",
+   "harness_latency_s": 0.0
+  },
+  "cv-de-04": {
+   "text": "Die Gemeinde liegt im Westerwald im Einzugsbereich der Westerwälder Seenplatte. Dadurch gilt die Förderung bis Ende Juli aus. Weitere Straßenverbindungen bestehen mit Muff und Noosroa.",
+   "harness_latency_s": 0.0
+  },
+  "cv-it-00": {
+   "text": "Questo perché le spese erano più alte rispetto ad altre leghe. Le volte che sorreggevano la cava erano realizzate in opera cementizia. La configurazione dei motori di trazione della locomotiva è quindi permanentemente in serie parallelo.",
+   "harness_latency_s": 0.0
+  },
+  "cv-it-01": {
+   "text": "In questo modo creò alcuni dei capolavori della musica dell'epoca. Per ridurre gli errori nei calcoli è preferibile una forma simmetrica. Stazione di Porto San Giorgio",
+   "harness_latency_s": 0.0
+  },
+  "cv-it-02": {
+   "text": "Per tale motivo, questo salone venne ribattezzato \"Sala del Tricolore\". Hanno sede a Roma. Daniel Ortega ha negato le accuse.",
+   "harness_latency_s": 0.0
+  },
+  "cv-it-03": {
+   "text": "I maschi sono anche leggermente più grandi delle femmine. Il Concilio Aulico pensò che Napoleone avrebbe attaccato di nuovo in Italia. In breve tempo Carosone riuscì a farsi notare, costruendosi un invidiabile bagaglio di esperienze",
+   "harness_latency_s": 0.0
+  },
+  "cv-it-04": {
+   "text": "La loro anatomia distintiva comprendeva ali lunghe, colli allungati e denti altamente specializzati. Ferdinand carica sul suo peschereccio i due protagonisti e parte per il largo. La città è capoluogo della contea di Peterburg.",
+   "harness_latency_s": 0.0
+  },
+  "cv-pt-00": {
+   "text": "O pau de Shiva é deixado no buraco. Quem não fala, Deus não come. Todos podem ajudar",
+   "harness_latency_s": 2.284
+  },
+  "cv-pt-01": {
+   "text": "Felipe tinha uma conta no Itaú, mas usava seu cartão do Citibank. Adalberto Aguiar, sobrinho Aurí do Nascimento",
+   "harness_latency_s": 0.0
+  },
+  "cv-pt-02": {
+   "text": "Ceará Mirim. Volte em breve e eu vou construir coisas",
+   "harness_latency_s": 0.0
+  },
+  "cv-pt-03": {
+   "text": "Mídia cultural: papéis, vozes e imagens que atingem o público. \"Não se preocupe e deixe-os quietos\", ela acabou dizendo enquanto enterrava seu burro. Eu quero continuar",
+   "harness_latency_s": 0.0
+  },
+  "cv-pt-04": {
+   "text": "Cada geada em março, uma furiosa em maio. Sua prima é uma juíza. O sapateiro é o calçado mais pobre",
+   "harness_latency_s": 0.0
+  },
+  "cv-nl-00": {
+   "text": "Ik zit nu en ik kan dus al onze bezoekers zien. Doen zij dit niet, dan moeten zij 8% achterstalligheidsrente betalen. Tegenwoordig kan geen politicus banen beloven. Dat zou niet serieus zijn.",
+   "harness_latency_s": 0.0
+  },
+  "cv-nl-01": {
+   "text": "Ik dank u nogmaals voor uw vertrouwen. Ik heb het weinig benijdenswaardige genoegen die zorg met u te delen. Het belastingbeleid bevindt zich zonder meer op de verkeerde weg.",
+   "harness_latency_s": 0.0
+  },
+  "cv-nl-02": {
+   "text": "Zo eenvoudig is het beeld nu ook weer niet. Op de eerste plaats klimaatverandering. De sector vraagt zelfs met nadruk om goede beroepschauffeurs.",
+   "harness_latency_s": 0.0
+  },
+  "cv-nl-03": {
+   "text": "Het was onze taak te kijken naar de politieke aspecten en de gevolgde strategie. Daarentegen is het hoog tijd dat de schuld van de zuidelijke landen wordt kwijtgescholden. We hebben ons in de einderonde daarom van stemming onthouden",
+   "harness_latency_s": 0.0
+  },
+  "cv-nl-04": {
+   "text": "De peuter stapelde de blokken op elkaar. \"Augustus zou wel eens vroeg over kunnen zijn.\" Vanuit de cockpit tuurde hij over het voorbijvliegende landschap.",
+   "harness_latency_s": 0.0
+  },
+  "cv-pl-00": {
+   "text": "Podlasiak struchlał i zbladł jak przyłapany na gorącym uczynku winowajca. Pański bank raczej nie stoi frontem do klienta. A potem przestaje się nawet za tym tęsknić",
+   "harness_latency_s": 0.0
+  },
+  "cv-pl-01": {
+   "text": "Po chwili do pokoju weszła jakaś Chinka. Nie bardzo miłe sąsiedztwo. Pałac Branickich jest zabytkiem wartym obejrzenia.",
+   "harness_latency_s": 0.0
+  },
+  "cv-pl-02": {
+   "text": "Nie wstydź się, ja też nie bardzo umiem. Oczywiście nie w chwili samego gimnastykowania się. Opowiedz im całą historię, mości Ryszardzie, wtrącił się puk.",
+   "harness_latency_s": 0.0
+  },
+  "cv-pl-03": {
+   "text": "Zas, bo ja córki nie mam! – krzyknął Konrad, tracąc cierpliwość. Jest godzina 4:20. Uniwersytet, Politechnika to szkoły wyższe",
+   "harness_latency_s": 0.0
+  },
+  "cv-pl-04": {
+   "text": "Wokulski otworzył okno",
+   "harness_latency_s": 0.0
+  },
+  "cv-tr-00": {
+   "text": "Bizans döneminde ise burası müstahkem küçük bir kasaba durumundaydı. Marksist doğa felsefesi büyük ölçüde incelendi. Nevşehir testi kebabının hazırlığı geleneksel bilginin ustalık ile nesiller boyu aktarılması ile oluşmuştur.",
+   "harness_latency_s": 0.0
+  },
+  "cv-tr-01": {
+   "text": "Kafamdan neler ne sivil şeyler geçiyor. Bir iş. Bu gece böyle karşılanmasının sebebi herhalde sadece geç gelmesi değildi",
+   "harness_latency_s": 0.0
+  },
+  "cv-tr-02": {
+   "text": "Sırp siyasiler tepki göstermekte gecikmediler. Kabaşi mahkemeye saygısızlıkla suçlandı. Ülke belgeyi hazırlamaya başladı bile",
+   "harness_latency_s": 0.0
+  },
+  "cv-tr-03": {
+   "text": "Misyonlar tam olarak belirlenmedi. Örneğin domuz eti fiyatları %10 arttı. Yine teknolojiye güvenip olanlara kayıtsız kalmak mümkün mü?",
+   "harness_latency_s": 0.0
+  },
+  "cv-tr-04": {
+   "text": "Bu yeni misafiri de doyurmak kendisine düşecekti. Bir bomba. Şimdi kendisini böyle zar gibi yatakta hapseden pis hastalığa sövüp sayıyordu.",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-10": {
+   "text": "\"Hari ini tidak dingin. Saya harus pergi ke sana demi ayah saya.\" Peter jatuh cinta dengan gadis itu.",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-11": {
+   "text": "Jangan membuatku tertawa. Destinasi favorit saya adalah Alun-alun Yogyakarta. Bahasa gaul merupakan ragam bahasa yang erat kaitannya dengan anak muda.",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-12": {
+   "text": "Banyak orang meninggal. Dia akan menjadi dokter dalam dua tahun. Saya menggunakan garpu ketika makan cake",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-13": {
+   "text": "Saya menulis nama dan alamat di formulir ini. Anak-anak suka menonton televisi. Saya sudah kenyang, terima kasih",
+   "harness_latency_s": 0.0
+  },
+  "fleurs-jv-00": {
+   "text": "Dheweke duwe sikil kanthi sisik lan cakar. Dheweke ngendhog lan mlaku nganggo rong sikil mburi kaya T. Rex",
+   "harness_latency_s": 0.0
+  },
+  "fleurs-jv-01": {
+   "text": "Sekolah lapangan kuwi bagean sing penting saka kelas. Biasane guru bakal nggawa siswa-siswane menyang bangunan sing ora bisa diliwati bis",
+   "harness_latency_s": 0.0
+  },
+  "fleurs-jv-02": {
+   "text": "Wit-witan gawe panganane saka srengenge kanthi fotosintesis. Wit-witan uga menehi oksigen",
+   "harness_latency_s": 0.0
+  },
+  "fleurs-jv-03": {
+   "text": "Sapa wae sing arep nyopir ana panggonan sing dhuwur utawa daerah gunung kudu nggatekake anane salju, es utawa hawa sing anyep",
+   "harness_latency_s": 0.0
+  },
+  "slr-su-00": {
+   "text": "Tessa Kaunang olohok ningali Bonnie Wright keur diwawancara. Uyan Suryana jeung Rupert Graves keur dipoto ku wartawan. Chico Jericho olohok ningali Mick Jagger keur diwawancara",
+   "harness_latency_s": 0.0
+  },
+  "slr-su-01": {
+   "text": "Virnie Ismail olohok ningali Josh Corban keur diwawancara. Rektivianto Yuwono olohok ningali Aishwarya Rai keur diwawancara. Iszur Muchtar olohok ningali Vicky Zao keur diwawancara",
+   "harness_latency_s": 0.0
+  },
+  "slr-su-02": {
+   "text": "Lesti Andryani jeung Jennifer Aniston keur dipoto ku wartawan. Raline Shah hoyong apal Mesjid Nabawi. Inul Daratista jeung Katie Christine keur dipoto ku wartawan",
+   "harness_latency_s": 0.0
+  },
+  "slr-su-03": {
+   "text": "Nabila Syakieb olohok ningali Vladimir Putin keur diwawancara. Muhammad Kautsar Hikmat jeung Magic keur dipoto ku wartawan. Poppy Sovia jeung David Bowie keur dipoto ku wartawan",
+   "harness_latency_s": 0.0
+  },
+  "num-it-mix": {
+   "text": "Chiamami al 347 1234567. Il tasso è del 3,5%. Abbiamo venduto 1.500 pezzi. Ho 3 figli e sulla Terra vivono 7,8 miliardi di persone",
+   "harness_latency_s": 0.0
+  },
+  "num-nl-money": {
+   "text": "Ik heb 2.345.678 euro voor het huis betaald, plus 1.250 euro kosten, en ik heb nog 99,95 euro over.",
+   "harness_latency_s": 2.576
+  },
+  "num-pl-dates": {
+   "text": "Wizyta jest we wtorek 15 grudnia 2026 roku o 14:30. Następne spotkanie będzie 1 stycznia 2027 roku o 9:00. Urodziłem się w 1998 roku",
+   "harness_latency_s": 0.0
+  },
+  "num-pt-money": {
+   "text": "Paguei 2.345.678 € pela casa, mais 1.250 € de despesas, e restam-me 99,95 €",
+   "harness_latency_s": 0.0
+  },
+  "num-en-money": {
+   "text": "I paid $2,345,678 for the house, plus $1,250 in fees, and I have $99.95 left",
+   "harness_latency_s": 0.0
+  },
+  "num-fr-dates": {
+   "text": "Le rendez-vous est fixé au mardi 15 décembre 2026 à 14:30. La réunion suivante aura lieu le 1er janvier 2027 à 9:00. Je suis né en 1998.",
+   "harness_latency_s": 0.0
+  },
+  "num-de-mix": {
+   "text": "Ruf mich an unter 0172 345 6789. Der Zinssatz liegt bei 3,5 %. Wir haben 1.500 Stück verkauft. Ich habe drei Kinder und auf der Erde leben 7,8 Milliarden Menschen.",
+   "harness_latency_s": 0.0
+  },
+  "num-es-money": {
+   "text": "Pagué 2.345.678 € por la casa, más 1.250 € de gastos, y me quedan 99,95 €",
+   "harness_latency_s": 0.0
+  },
+  "num-tr-dates": {
+   "text": "Randevu 15 Aralık 2026 Salı günü saat 14.30'da. Bir sonraki toplantı 1 Ocak 2027 saat 09.00'da. 1998'de doğdum",
+   "harness_latency_s": 0.0
+  },
+  "idf-date-full": {
+   "text": "Rapat evaluasi akan diadakan pada tanggal 27 November 2026 di kantor pusat",
+   "harness_latency_s": 3.646
+  },
+  "idf-date-my": {
+   "text": "Kami menikah pada bulan Agustus 2019 di Bandung",
+   "harness_latency_s": 2.012
+  },
+  "idf-date-short": {
+   "text": "Tolong kirim dokumennya sebelum tanggal 10 Desember, ya",
+   "harness_latency_s": 0.0
+  },
+  "idf-age-money": {
+   "text": "Anak saya baru berumur 11 bulan, dan susunya seharga Rp150.000 per kaleng",
+   "harness_latency_s": 0.0
+  },
+  "idf-relative": {
+   "text": "Bulan depan kami mau liburan ke Bali selama dua minggu karena bulan lalu terlalu sibuk",
+   "harness_latency_s": 0.0
+  },
+  "idf-hadirat": {
+   "text": "Puji syukur kita panjatkan ke hadirat Allah Subhanahu wa Ta'ala. Selawat serta salam semoga tercurah kepada Nabi Muhammad, beserta keluarga, sahabat, tabi'in, dan tabi'it tabi'in",
+   "harness_latency_s": 0.0
+  }
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "app": "Viboard",
+ "version": "2.5.2",
+ "run": "same-session latency study, alternating order",
+ "dates": "2026-12-01",
+ "note": "stop_to_text_s: stop tap to first video frame with the text (screen recording, status-bar seconds clock). react_to_text_s: clock-free cross-check, frame where the stop button reacts to frame with the text.",
+ "clips": {
+  "sy-dates": {
+   "stop_to_text_s": 0.189,
+   "react_to_text_s": -0.019
+  },
+  "sy-religion": {
+   "stop_to_text_s": 1.543,
+   "react_to_text_s": 1.488
+  },
+  "id-weather": {
+   "stop_to_text_s": 1.157,
+   "react_to_text_s": 1.087
+  },
+  "id-religion": {
+   "stop_to_text_s": 2.251,
+   "react_to_text_s": 2.191
+  },
+  "id-money": {
+   "stop_to_text_s": 0.129,
+   "react_to_text_s": 0.066
+  },
+  "id-long": {
+   "stop_to_text_s": 1.368,
+   "react_to_text_s": 1.302
+  },
+  "cv-id-01": {
+   "stop_to_text_s": 0.132,
+   "react_to_text_s": 0.066
+  },
+  "cv-id-05": {
+   "stop_to_text_s": 0.773,
+   "react_to_text_s": 0.715
+  },
+  "en-chat": {
+   "stop_to_text_s": 0.207,
+   "react_to_text_s": 0.147
+  },
+  "num-en-dates": {
+   "stop_to_text_s": 0.143,
+   "react_to_text_s": 0.079
+  },
+  "su-015007": {
+   "stop_to_text_s": 0.352,
+   "react_to_text_s": 0.28
+  },
+  "su-343187": {
+   "stop_to_text_s": 0.264,
+   "react_to_text_s": 0.197
+  },
+  "jv-562373": {
+   "stop_to_text_s": 2.741,
+   "react_to_text_s": 2.677
+  },
+  "jv-584509": {
+   "stop_to_text_s": 0.874,
+   "react_to_text_s": 0.815
+  },
+  "jv-721952": {
+   "stop_to_text_s": 0.13,
+   "react_to_text_s": 0.066
+  },
+  "cv-fr-00": {
+   "stop_to_text_s": 0.122,
+   "react_to_text_s": 0.065
+  },
+  "cv-fr-01": {
+   "stop_to_text_s": 0.159,
+   "react_to_text_s": 0.099
+  },
+  "cv-es-03": {
+   "stop_to_text_s": 0.107,
+   "react_to_text_s": 0.045
+  },
+  "cv-de-01": {
+   "stop_to_text_s": 0.433,
+   "react_to_text_s": 0.363
+  },
+  "cv-de-04": {
+   "stop_to_text_s": 0.14,
+   "react_to_text_s": 0.08
+  },
+  "cv-pt-02": {
+   "stop_to_text_s": 0.127,
+   "react_to_text_s": 0.065
+  },
+  "cv-nl-02": {
+   "stop_to_text_s": 0.131,
+   "react_to_text_s": 0.065
+  },
+  "cv-pl-02": {
+   "stop_to_text_s": 1.463,
+   "react_to_text_s": 1.405
+  },
+  "cv-pl-03": {
+   "stop_to_text_s": 0.123,
+   "react_to_text_s": 0.046
+  },
+  "cv-tr-02": {
+   "stop_to_text_s": 0.172,
+   "react_to_text_s": 0.083
+  },
+  "cv-tr-04": {
+   "stop_to_text_s": 0.334,
+   "react_to_text_s": 0.281
+  },
+  "cv-id-10": {
+   "stop_to_text_s": 0.302,
+   "react_to_text_s": 0.232
+  },
+  "cv-id-11": {
+   "stop_to_text_s": 0.332,
+   "react_to_text_s": 0.267
+  },
+  "fleurs-jv-00": {
+   "stop_to_text_s": 0.725,
+   "react_to_text_s": 0.627
+  },
+  "fleurs-jv-01": {
+   "stop_to_text_s": 0.344,
+   "react_to_text_s": 0.283
+  },
+  "slr-su-03": {
+   "stop_to_text_s": 0.138,
+   "react_to_text_s": 0.082
+  },
+  "num-pt-money": {
+   "stop_to_text_s": 1.012,
+   "react_to_text_s": 0.95
+  },
+  "num-fr-dates": {
+   "stop_to_text_s": 0.149,
+   "react_to_text_s": 0.081
+  },
+  "idf-date-my": {
+   "stop_to_text_s": 1.046,
+   "react_to_text_s": 0.983
+  },
+  "idf-relative": {
+   "stop_to_text_s": 0.174,
+   "react_to_text_s": 0.112
+  }
+ }
+}

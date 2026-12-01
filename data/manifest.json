@@ -1,0 +1,2305 @@
+[
+ {
+  "id": "sy-money",
+  "set": "syarif",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 65.361,
+  "audio": "data/audio/sy-money.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Pada simulasi transaksi hari ini saya menerima dana sebesar lima triliun sembilan ratus miliar lima ratus lima puluh juta lima ratus lima puluh ribu rupiah kemudian dana kedua sebesar satu triliun sembilan ratus miliar lima ratus lima puluh juta lima ratus lima puluh ribu rupiah dan dana ketiga sebesar dua triliun sembilan ratus sembilan puluh miliar sembilan ratus lima puluh juta sembilan ratus lima puluh ribu lima puluh rupiah jadi totalnya lebih dari lima triliun rupiah",
+  "reference_formatted": "Pada simulasi transaksi hari ini saya menerima dana sebesar Rp5.900.550.550.000, kemudian dana kedua sebesar Rp1.900.550.550.000 dan dana ketiga sebesar Rp2.990.950.950.050. Jadi, totalnya lebih dari Rp5 triliun.",
+  "number_values": [
+   "5900550550000",
+   "1900550550000",
+   "2990950950050",
+   "5000000000000"
+  ]
+ },
+ {
+  "id": "sy-dates",
+  "set": "syarif",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 40.866,
+  "audio": "data/audio/sy-dates.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Laporan ini mencakup bulan November Desember dan Januari tahun dua ribu dua puluh enam saya tidak bisa datang hari Senin karena hujan deras dan jalanan banjir rapat berikutnya dijadwalkan tanggal lima belas Desember dua ribu dua puluh enam",
+  "reference_formatted": "Laporan ini mencakup bulan November, Desember, dan Januari tahun 2026. Saya tidak bisa datang hari Senin karena hujan deras dan jalanan banjir. Rapat berikutnya dijadwalkan tanggal 15 Desember 2026.",
+  "number_values": [
+   "2026",
+   "15 desember 2026"
+  ]
+ },
+ {
+  "id": "sy-religion",
+  "set": "syarif",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 44.765,
+  "audio": "data/audio/sy-religion.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Puji syukur kita panjatkan ke hadirat Allah subhanahu wa taala yang telah memberikan rahmat dan inayah-Nya shalawat serta salam semoga tercurah kepada Nabi Muhammad sallallahu alaihi wasallam beserta keluarga sahabat tabiin dan tabiit tabiin hingga yaumul qiyamah",
+  "reference_formatted": "Puji syukur kita panjatkan ke hadirat Allah subhanahu wa ta'ala yang telah memberikan rahmat dan inayah-Nya. Shalawat serta salam semoga tercurah kepada Nabi Muhammad shallallahu 'alaihi wasallam beserta keluarga, sahabat, tabiin, dan tabiit tabiin hingga yaumul qiyamah."
+ },
+ {
+  "id": "id-weather",
+  "set": "id-tts",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 28.748,
+  "audio": "data/audio/id-weather.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Pagi ini cuacanya mendung dan mulai gerimis. Kemarin di desa kami banjir, jadi jalannya masih licin. Apakah cuacanya besok akan lebih baik?",
+  "reference_formatted": "Pagi ini cuacanya mendung dan mulai gerimis. Kemarin di desa kami banjir, jadi jalannya masih licin. Apakah cuacanya besok akan lebih baik?"
+ },
+ {
+  "id": "id-religion",
+  "set": "id-tts",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 48.155,
+  "audio": "data/audio/id-religion.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Puji syukur kita panjatkan ke hadirat Allah SWT yang telah melimpahkan rahmat dan inayah-Nya. Selawat serta salam semoga tercurah kepada Nabi Muhammad SAW, beserta keluarga, sahabat, tabiin, dan tabiut tabiin, hingga yaumul kiamah nanti.",
+  "reference_formatted": "Puji syukur kita panjatkan ke hadirat Allah SWT yang telah melimpahkan rahmat dan inayah-Nya. Selawat serta salam semoga tercurah kepada Nabi Muhammad SAW, beserta keluarga, sahabat, tabiin, dan tabiut tabiin, hingga yaumul kiamah nanti."
+ },
+ {
+  "id": "id-money",
+  "set": "id-tts",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 29.391,
+  "audio": "data/audio/id-money.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Langganan aplikasinya Rp99.000 per bulan sebelum pajak. Menurut saya, harga yang wajar untuk Indonesia sekitar Rp65.000.",
+  "reference_formatted": "Langganan aplikasinya Rp99.000 per bulan sebelum pajak. Menurut saya, harga yang wajar untuk Indonesia sekitar Rp65.000.",
+  "number_values": [
+   "99000",
+   "65000"
+  ]
+ },
+ {
+  "id": "id-chat",
+  "set": "id-tts",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 27.584,
+  "audio": "data/audio/id-chat.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Halo, Sari! Aku sudah sampai di stasiun. Kamu di mana? Kalau masih lama, aku tunggu di kafe dekat pintu keluar, ya.",
+  "reference_formatted": "Halo, Sari! Aku sudah sampai di stasiun. Kamu di mana? Kalau masih lama, aku tunggu di kafe dekat pintu keluar, ya."
+ },
+ {
+  "id": "id-france",
+  "set": "id-tts",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 21.908,
+  "audio": "data/audio/id-france.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Pengembang aplikasi ini berasal dari Prancis. Dia bilang pembaruan berikutnya akan tersedia dalam bahasa Indonesia.",
+  "reference_formatted": "Pengembang aplikasi ini berasal dari Prancis. Dia bilang pembaruan berikutnya akan tersedia dalam bahasa Indonesia."
+ },
+ {
+  "id": "id-long",
+  "set": "id-tts",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 75.296,
+  "audio": "data/audio/id-long.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Saya ingin menyampaikan beberapa hal penting untuk rapat besok. Pertama, laporan keuangan bulan ini harus selesai sebelum hari Jumat. Kedua, tim pemasaran perlu menyiapkan materi untuk peluncuran produk baru. Ketiga, kita harus memastikan semua anggota tim sudah membaca dokumen yang saya kirim kemarin. Kalau ada pertanyaan, silakan hubungi saya lewat pesan atau telepon. Terima kasih atas kerja kerasnya selama ini, dan sampai jumpa besok pagi.",
+  "reference_formatted": "Saya ingin menyampaikan beberapa hal penting untuk rapat besok. Pertama, laporan keuangan bulan ini harus selesai sebelum hari Jumat. Kedua, tim pemasaran perlu menyiapkan materi untuk peluncuran produk baru. Ketiga, kita harus memastikan semua anggota tim sudah membaca dokumen yang saya kirim kemarin. Kalau ada pertanyaan, silakan hubungi saya lewat pesan atau telepon. Terima kasih atas kerja kerasnya selama ini, dan sampai jumpa besok pagi."
+ },
+ {
+  "id": "id-thanks.ghost",
+  "set": "ghost",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 10.494,
+  "audio": "data/audio/id-thanks.ghost.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Oke, nanti aku kabari lagi. Terima kasih, ya!",
+  "reference_formatted": "Oke, nanti aku kabari lagi. Terima kasih, ya!"
+ },
+ {
+  "id": "id-chat.ghost",
+  "set": "ghost",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 14.744,
+  "audio": "data/audio/id-chat.ghost.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Halo, Sari! Aku sudah sampai di stasiun. Kamu di mana? Kalau masih lama, aku tunggu di kafe dekat pintu keluar, ya.",
+  "reference_formatted": "Halo, Sari! Aku sudah sampai di stasiun. Kamu di mana? Kalau masih lama, aku tunggu di kafe dekat pintu keluar, ya."
+ },
+ {
+  "id": "en-chat.ghost",
+  "set": "ghost",
+  "language": "en",
+  "language_name": "English",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 12.944,
+  "audio": "data/audio/en-chat.ghost.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Hey Sam, running about ten minutes late. Can you order for both of us? I'll have the pasta, thanks.",
+  "reference_formatted": "Hey Sam, running about 10 minutes late. Can you order for both of us? I'll have the pasta, thanks."
+ },
+ {
+  "id": "silence0",
+  "set": "ghost",
+  "language": null,
+  "language_name": null,
+  "synthetic": true,
+  "noise_only": true,
+  "scored": false,
+  "added_in_extended_run": false,
+  "duration_s": 6.444,
+  "audio": "data/audio/silence0.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "",
+  "reference_formatted": ""
+ },
+ {
+  "id": "silence1",
+  "set": "ghost",
+  "language": null,
+  "language_name": null,
+  "synthetic": true,
+  "noise_only": true,
+  "scored": false,
+  "added_in_extended_run": false,
+  "duration_s": 6.444,
+  "audio": "data/audio/silence1.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "",
+  "reference_formatted": ""
+ },
+ {
+  "id": "cv-id-00",
+  "set": "cv-id",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 23.8,
+  "audio": "data/audio/cv-id-00.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice, Indonesian test split",
+   "license": "CC0 1.0",
+   "construction": "sentences of one speaker joined with short pauses",
+   "original": [
+    "common_voice_id_20952955.mp3",
+    "common_voice_id_20952959.mp3",
+    "common_voice_id_20952993.mp3",
+    "common_voice_id_20952994.mp3"
+   ]
+  },
+  "reference": "Dia terlihat bosan saat kami bercinta. Hari ini cuacanya buruk. Guru itu tidak keberatan menjelaskan persoalan itu lagi. Ia dapat membaca kemampuan serta kekurangan lawan dengan baik.",
+  "reference_formatted": "Dia terlihat bosan saat kami bercinta. Hari ini cuacanya buruk. Guru itu tidak keberatan menjelaskan persoalan itu lagi. Ia dapat membaca kemampuan serta kekurangan lawan dengan baik."
+ },
+ {
+  "id": "cv-id-01",
+  "set": "cv-id",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 18.352,
+  "audio": "data/audio/cv-id-01.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice, Indonesian test split",
+   "license": "CC0 1.0",
+   "construction": "sentences of one speaker joined with short pauses",
+   "original": [
+    "common_voice_id_23804754.mp3",
+    "common_voice_id_23804755.mp3",
+    "common_voice_id_23804756.mp3",
+    "common_voice_id_23804757.mp3"
+   ]
+  },
+  "reference": "Jual saja barang yang kamu punya Tekadnya dalam menggapai mimpi patut diacungi jempol. Bahasa Indonesia menjadi bahasa yang hidup karena inklusivismenya. Setya sedang membaca buku.",
+  "reference_formatted": "Jual saja barang yang kamu punya Tekadnya dalam menggapai mimpi patut diacungi jempol. Bahasa Indonesia menjadi bahasa yang hidup karena inklusivismenya. Setya sedang membaca buku."
+ },
+ {
+  "id": "cv-id-02",
+  "set": "cv-id",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 23.02,
+  "audio": "data/audio/cv-id-02.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice, Indonesian test split",
+   "license": "CC0 1.0",
+   "construction": "sentences of one speaker joined with short pauses",
+   "original": [
+    "common_voice_id_25038175.mp3",
+    "common_voice_id_25038176.mp3",
+    "common_voice_id_25038178.mp3",
+    "common_voice_id_25038179.mp3"
+   ]
+  },
+  "reference": "Kamus identik dengan tebal, berat, dan mahal. Pak Kobayashi tinggal di kota yang orangnya banyak. Empat kata per-baris. Tidak ada anak laki-laki di kelas yang lebih tinggi dari Bill.",
+  "reference_formatted": "Kamus identik dengan tebal, berat, dan mahal. Pak Kobayashi tinggal di kota yang orangnya banyak. Empat kata per-baris. Tidak ada anak laki-laki di kelas yang lebih tinggi dari Bill."
+ },
+ {
+  "id": "cv-id-03",
+  "set": "cv-id",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 17.548,
+  "audio": "data/audio/cv-id-03.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice, Indonesian test split",
+   "license": "CC0 1.0",
+   "construction": "sentences of one speaker joined with short pauses",
+   "original": [
+    "common_voice_id_27461664.mp3",
+    "common_voice_id_27461693.mp3",
+    "common_voice_id_27488269.mp3",
+    "common_voice_id_27488283.mp3"
+   ]
+  },
+  "reference": "Kami melaporkan pencurian itu kepada polisi. Pertanyaan bagus! Adik laki-lakiku lebih tinggi dariku. Ini di luar pertanyaan?",
+  "reference_formatted": "Kami melaporkan pencurian itu kepada polisi. Pertanyaan bagus! Adik laki-lakiku lebih tinggi dariku. Ini di luar pertanyaan?"
+ },
+ {
+  "id": "cv-id-04",
+  "set": "cv-id",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 26.188,
+  "audio": "data/audio/cv-id-04.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice, Indonesian test split",
+   "license": "CC0 1.0",
+   "construction": "sentences of one speaker joined with short pauses",
+   "original": [
+    "common_voice_id_24018365.mp3",
+    "common_voice_id_24018366.mp3",
+    "common_voice_id_24018368.mp3",
+    "common_voice_id_24018369.mp3"
+   ]
+  },
+  "reference": "Saya marah. Kamu sudah sehat kan? Dengan hasil yang demikian. Stres seringkali menyapa ketika melihat jalanan macet di ibukota",
+  "reference_formatted": "Saya marah. Kamu sudah sehat kan? Dengan hasil yang demikian. Stres seringkali menyapa ketika melihat jalanan macet di ibukota"
+ },
+ {
+  "id": "cv-id-05",
+  "set": "cv-id",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 22.744,
+  "audio": "data/audio/cv-id-05.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice, Indonesian test split",
+   "license": "CC0 1.0",
+   "construction": "sentences of one speaker joined with short pauses",
+   "original": [
+    "common_voice_id_21080200.mp3",
+    "common_voice_id_21080201.mp3",
+    "common_voice_id_21080202.mp3",
+    "common_voice_id_21080203.mp3"
+   ]
+  },
+  "reference": "Apakah kamu ingat apa yang dia katakan? Saya tidak pernah mendengar cerita menyeramkan sepanjang hidupku. Dia akan duduk di sini. Pelayan restoran ini kelihatannya sibuk.",
+  "reference_formatted": "Apakah kamu ingat apa yang dia katakan? Saya tidak pernah mendengar cerita menyeramkan sepanjang hidupku. Dia akan duduk di sini. Pelayan restoran ini kelihatannya sibuk."
+ },
+ {
+  "id": "cv-id-06",
+  "set": "cv-id",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 23.74,
+  "audio": "data/audio/cv-id-06.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice, Indonesian test split",
+   "license": "CC0 1.0",
+   "construction": "sentences of one speaker joined with short pauses",
+   "original": [
+    "common_voice_id_31885263.mp3",
+    "common_voice_id_31885265.mp3",
+    "common_voice_id_31885268.mp3",
+    "common_voice_id_31885269.mp3"
+   ]
+  },
+  "reference": "Aku cinta kamu! Eh，nampaknya ada masalah. Kamu tunggu sebentar, saya akan cari tahu. Wanita mengubah dunia. Di perpustakaan banyak rak buku berjejer.",
+  "reference_formatted": "Aku cinta kamu! Eh，nampaknya ada masalah. Kamu tunggu sebentar, saya akan cari tahu. Wanita mengubah dunia. Di perpustakaan banyak rak buku berjejer."
+ },
+ {
+  "id": "cv-id-07",
+  "set": "cv-id",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 18.592,
+  "audio": "data/audio/cv-id-07.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice, Indonesian test split",
+   "license": "CC0 1.0",
+   "construction": "sentences of one speaker joined with short pauses",
+   "original": [
+    "common_voice_id_23760295.mp3",
+    "common_voice_id_23760296.mp3",
+    "common_voice_id_23760297.mp3",
+    "common_voice_id_23760298.mp3"
+   ]
+  },
+  "reference": "Dia masih di bawah umur. Nasi goreng biasanya dijual oleh pedagang diwaktu malam hari. Saya tidak suka cokelat. Mulai bulan depan, aku sudah tidak bekerja di perusahaan ini.",
+  "reference_formatted": "Dia masih di bawah umur. Nasi goreng biasanya dijual oleh pedagang diwaktu malam hari. Saya tidak suka cokelat. Mulai bulan depan, aku sudah tidak bekerja di perusahaan ini."
+ },
+ {
+  "id": "cv-id-08",
+  "set": "cv-id",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 24.748,
+  "audio": "data/audio/cv-id-08.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice, Indonesian test split",
+   "license": "CC0 1.0",
+   "construction": "sentences of one speaker joined with short pauses",
+   "original": [
+    "common_voice_id_26013879.mp3",
+    "common_voice_id_26013880.mp3",
+    "common_voice_id_26013881.mp3",
+    "common_voice_id_26013883.mp3"
+   ]
+  },
+  "reference": "Ia menerbitkan informasi resmi hukum utama dari Pemerintah nasional Prancis. Mobil biru gelap melewati jalan berlumpur dan membuat cipratan ke samping. Pemerintah Prancis dan Belgia akan menyerah. Dia menyelesaikan kalimatnya dengan tenang.",
+  "reference_formatted": "Ia menerbitkan informasi resmi hukum utama dari Pemerintah nasional Prancis. Mobil biru gelap melewati jalan berlumpur dan membuat cipratan ke samping. Pemerintah Prancis dan Belgia akan menyerah. Dia menyelesaikan kalimatnya dengan tenang."
+ },
+ {
+  "id": "cv-id-09",
+  "set": "cv-id",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 19.384,
+  "audio": "data/audio/cv-id-09.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice, Indonesian test split",
+   "license": "CC0 1.0",
+   "construction": "sentences of one speaker joined with short pauses",
+   "original": [
+    "common_voice_id_24778326.mp3",
+    "common_voice_id_24778327.mp3",
+    "common_voice_id_24778328.mp3",
+    "common_voice_id_24778329.mp3"
+   ]
+  },
+  "reference": "Mata dibalas mata, gigi dibalas gigi. Saya sangat tidak mengerti apa yang anda bicarakan. Di dalam kamar ini ada banyak buku. Halo, Tom!",
+  "reference_formatted": "Mata dibalas mata, gigi dibalas gigi. Saya sangat tidak mengerti apa yang anda bicarakan. Di dalam kamar ini ada banyak buku. Halo, Tom!"
+ },
+ {
+  "id": "en-chat",
+  "set": "other",
+  "language": "en",
+  "language_name": "English",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 24.642,
+  "audio": "data/audio/en-chat.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Hey Sam, running about ten minutes late. Can you order for both of us? I'll have the pasta, thanks.",
+  "reference_formatted": "Hey Sam, running about 10 minutes late. Can you order for both of us? I'll have the pasta, thanks.",
+  "number_values": [
+   "10"
+  ]
+ },
+ {
+  "id": "fr-chat",
+  "set": "other",
+  "language": "fr",
+  "language_name": "French",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 25.528,
+  "audio": "data/audio/fr-chat.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Salut Camille, je suis en route. Tu veux que je prenne du pain en passant ? On se retrouve à dix-neuf heures devant le cinéma.",
+  "reference_formatted": "Salut Camille, je suis en route. Tu veux que je prenne du pain en passant ? On se retrouve à 19 h devant le cinéma.",
+  "number_values": [
+   "19"
+  ]
+ },
+ {
+  "id": "num-fr-money",
+  "set": "numbers",
+  "language": "fr",
+  "language_name": "French",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 22.643,
+  "audio": "data/audio/num-fr-money.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "J'ai payé deux millions trois cent quarante-cinq mille six cent soixante-dix-huit euros pour la maison, plus mille deux cent cinquante euros de frais, et il me reste quatre-vingt-dix-neuf euros quatre-vingt-quinze.",
+  "reference_formatted": "J'ai payé 2 345 678 € pour la maison, plus 1 250 € de frais, et il me reste 99,95 €.",
+  "number_values": [
+   "2345678",
+   "1250",
+   "99.95"
+  ]
+ },
+ {
+  "id": "num-de-dates",
+  "set": "numbers",
+  "language": "de",
+  "language_name": "German",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 27.125,
+  "audio": "data/audio/num-de-dates.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Der Termin ist am Dienstag, dem fünfzehnten Dezember zweitausendsechsundzwanzig um vierzehn Uhr dreißig. Das nächste Treffen findet am ersten Januar zweitausendsiebenundzwanzig um neun Uhr statt. Ich bin neunzehnhundertachtundneunzig geboren.",
+  "reference_formatted": "Der Termin ist am Dienstag, dem 15. Dezember 2026 um 14:30 Uhr. Das nächste Treffen findet am 1. Januar 2027 um 9 Uhr statt. Ich bin 1998 geboren.",
+  "number_values": [
+   "15",
+   "2026",
+   "14:30",
+   "2027",
+   "1998"
+  ]
+ },
+ {
+  "id": "num-es-mix",
+  "set": "numbers",
+  "language": "es",
+  "language_name": "Spanish",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 28.197,
+  "audio": "data/audio/num-es-mix.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Llámame al seis uno dos, tres cuatro cinco, seis siete ocho. La tasa es del tres coma cinco por ciento. Vendimos mil quinientas unidades, tengo tres hijos y la Tierra tiene siete mil ochocientos millones de habitantes.",
+  "reference_formatted": "Llámame al 612 345 678. La tasa es del 3,5 %. Vendimos 1500 unidades, tengo tres hijos y la Tierra tiene 7800 millones de habitantes.",
+  "number_values": [
+   "612345678",
+   "3.5",
+   "1500",
+   "7800"
+  ]
+ },
+ {
+  "id": "num-en-dates",
+  "set": "numbers",
+  "language": "en",
+  "language_name": "English",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 29.726,
+  "audio": "data/audio/num-en-dates.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "The appointment is on Tuesday, December fifteenth, twenty twenty-six at two thirty PM. The next meeting is on January first, twenty twenty-seven at nine AM. I was born in nineteen ninety-eight.",
+  "reference_formatted": "The appointment is on Tuesday, December 15, 2026 at 2:30 PM. The next meeting is on January 1, 2027 at 9 AM. I was born in 1998.",
+  "number_values": [
+   "15",
+   "2026",
+   "2:30",
+   "2027",
+   "1998"
+  ]
+ },
+ {
+  "id": "num-tr-money",
+  "set": "numbers",
+  "language": "tr",
+  "language_name": "Turkish",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 18.93,
+  "audio": "data/audio/num-tr-money.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Ev için iki milyon üç yüz kırk beş bin altı yüz yetmiş sekiz lira ödedim, artı bin iki yüz elli lira masraf, ve elimde doksan dokuz lira doksan beş kuruş kaldı.",
+  "reference_formatted": "Ev için 2.345.678 lira ödedim, artı 1.250 lira masraf ve elimde 99 lira 95 kuruş kaldı.",
+  "number_values": [
+   "2345678",
+   "1250",
+   "99",
+   "95"
+  ]
+ },
+ {
+  "id": "su-233819",
+  "set": "regional",
+  "language": "su",
+  "language_name": "Sundanese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 7.401,
+  "audio": "data/audio/su-233819.m4a",
+  "source": {
+   "dataset": "OpenSLR 44 (Sundanese, su_id_female)",
+   "original": "suf_04190_00454233819",
+   "license": "CC BY-SA 4.0",
+   "url": "https://www.openslr.org/44/"
+  },
+  "reference": "Sok asa ngagebeg tur waas lamun ngadangu musibah di Taman Topi",
+  "reference_formatted": "Sok asa ngagebeg tur waas lamun ngadangu musibah di Taman Topi"
+ },
+ {
+  "id": "su-015007",
+  "set": "regional",
+  "language": "su",
+  "language_name": "Sundanese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 5.965,
+  "audio": "data/audio/su-015007.m4a",
+  "source": {
+   "dataset": "OpenSLR 44 (Sundanese, su_id_female)",
+   "original": "suf_01359_01212015007",
+   "license": "CC BY-SA 4.0",
+   "url": "https://www.openslr.org/44/"
+  },
+  "reference": "Ayeuna omset Belibis ningkat dugi ka sapuluh juta rupiah",
+  "reference_formatted": "Ayeuna omset Belibis ningkat dugi ka 10 juta rupiah.",
+  "number_values": [
+   "10000000"
+  ]
+ },
+ {
+  "id": "su-343187",
+  "set": "regional",
+  "language": "su",
+  "language_name": "Sundanese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 9.627,
+  "audio": "data/audio/su-343187.m4a",
+  "source": {
+   "dataset": "OpenSLR 44 (Sundanese, su_id_female)",
+   "original": "suf_04646_01432343187",
+   "license": "CC BY-SA 4.0",
+   "url": "https://www.openslr.org/44/"
+  },
+  "reference": "Saur Cut Tari kagiatan Rebo Nyunda mangrupikeun kagiatan anu ngariksa jeung ngamumule budaya Sunda",
+  "reference_formatted": "Saur Cut Tari kagiatan Rebo Nyunda mangrupikeun kagiatan anu ngariksa jeung ngamumule budaya Sunda"
+ },
+ {
+  "id": "su-832421",
+  "set": "regional",
+  "language": "su",
+  "language_name": "Sundanese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 9.598,
+  "audio": "data/audio/su-832421.m4a",
+  "source": {
+   "dataset": "OpenSLR 44 (Sundanese, su_id_female)",
+   "original": "suf_00600_01823832421",
+   "license": "CC BY-SA 4.0",
+   "url": "https://www.openslr.org/44/"
+  },
+  "reference": "Dina bulan Rajab taun sarebu salapan ratus salapan puluh dalapan seueur umat islam nu ngalakonan ibadah umrah",
+  "reference_formatted": "Dina bulan Rajab taun 1998 seueur umat islam nu ngalakonan ibadah umrah.",
+  "number_values": [
+   "1998"
+  ]
+ },
+ {
+  "id": "jv-562373",
+  "set": "regional",
+  "language": "jv",
+  "language_name": "Javanese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 6.85,
+  "audio": "data/audio/jv-562373.m4a",
+  "source": {
+   "dataset": "OpenSLR 41 (Javanese, jv_id_female)",
+   "original": "jvf_06207_00635562373",
+   "license": "CC BY-SA 4.0",
+   "url": "https://www.openslr.org/41/"
+  },
+  "reference": "ngomonge intan arep tuku kaos lha kok jebule tuku jungkat",
+  "reference_formatted": "ngomonge intan arep tuku kaos lha kok jebule tuku jungkat"
+ },
+ {
+  "id": "jv-584509",
+  "set": "regional",
+  "language": "jv",
+  "language_name": "Javanese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 7.24,
+  "audio": "data/audio/jv-584509.m4a",
+  "source": {
+   "dataset": "OpenSLR 41 (Javanese, jv_id_female)",
+   "original": "jvf_03187_01418584509",
+   "license": "CC BY-SA 4.0",
+   "url": "https://www.openslr.org/41/"
+  },
+  "reference": "christina aguilera nyekeli rok cekake sing keterak angin nggebes",
+  "reference_formatted": "christina aguilera nyekeli rok cekake sing keterak angin nggebes"
+ },
+ {
+  "id": "jv-184364",
+  "set": "regional",
+  "language": "jv",
+  "language_name": "Javanese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 6.764,
+  "audio": "data/audio/jv-184364.m4a",
+  "source": {
+   "dataset": "OpenSLR 41 (Javanese, jv_id_female)",
+   "original": "jvf_06941_00250184364",
+   "license": "CC BY-SA 4.0",
+   "url": "https://www.openslr.org/41/"
+  },
+  "reference": "atalarik syah sampun dewasa lan saged nata uripe piyambak",
+  "reference_formatted": "atalarik syah sampun dewasa lan saged nata uripe piyambak"
+ },
+ {
+  "id": "jv-721952",
+  "set": "regional",
+  "language": "jv",
+  "language_name": "Javanese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": false,
+  "duration_s": 7.319,
+  "audio": "data/audio/jv-721952.m4a",
+  "source": {
+   "dataset": "OpenSLR 41 (Javanese, jv_id_female)",
+   "original": "jvf_00658_01263721952",
+   "license": "CC BY-SA 4.0",
+   "url": "https://www.openslr.org/41/"
+  },
+  "reference": "tivinipun mboten murup murup sampun selangkung menit kula panjer",
+  "reference_formatted": "tivinipun mboten murup murup sampun selangkung menit kula panjer"
+ },
+ {
+  "id": "cv-en-00",
+  "set": "cv-real",
+  "language": "en",
+  "language_name": "English",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 23.568,
+  "audio": "data/audio/cv-en-00.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, English test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences from 3 different speakers joined with short pauses (this English test split has one clip per speaker)"
+  },
+  "reference": "\"Bambalio\" refers to a tendency to Stammer. They formed heaps that are visible a mile and a half away. The Romans were defeated, but it seems that losses were severe for both sides.",
+  "reference_formatted": "\"Bambalio\" refers to a tendency to Stammer. They formed heaps that are visible a mile and a half away. The Romans were defeated, but it seems that losses were severe for both sides."
+ },
+ {
+  "id": "cv-en-01",
+  "set": "cv-real",
+  "language": "en",
+  "language_name": "English",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": false,
+  "added_in_extended_run": true,
+  "duration_s": 23.364,
+  "audio": "data/audio/cv-en-01.m4a",
+  "excluded_because": "reference text does not match the audio",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, English test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences from 3 different speakers joined with short pauses (this English test split has one clip per speaker)"
+  },
+  "reference": "For a while after that, Batroc operated without a Brigade. How do you suppose Ken got that gun? He decided to run for another term.",
+  "reference_formatted": "For a while after that, Batroc operated without a Brigade. How do you suppose Ken got that gun? He decided to run for another term."
+ },
+ {
+  "id": "cv-en-02",
+  "set": "cv-real",
+  "language": "en",
+  "language_name": "English",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": false,
+  "added_in_extended_run": true,
+  "duration_s": 16.644,
+  "audio": "data/audio/cv-en-02.m4a",
+  "excluded_because": "reference text does not match the audio",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, English test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences from 3 different speakers joined with short pauses (this English test split has one clip per speaker)"
+  },
+  "reference": "Will no one go? It is located in Lohara Taluka in Osmanabad district. Undefined",
+  "reference_formatted": "Will no one go? It is located in Lohara Taluka in Osmanabad district. Undefined"
+ },
+ {
+  "id": "cv-en-03",
+  "set": "cv-real",
+  "language": "en",
+  "language_name": "English",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 18.456,
+  "audio": "data/audio/cv-en-03.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, English test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences from 3 different speakers joined with short pauses (this English test split has one clip per speaker)"
+  },
+  "reference": "Popov is married with two children. Four giant packing sheds stored fresh packed potatoes and delivered them onto railroad cars. From the latter came the guilty conscience.",
+  "reference_formatted": "Popov is married with two children. Four giant packing sheds stored fresh packed potatoes and delivered them onto railroad cars. From the latter came the guilty conscience."
+ },
+ {
+  "id": "cv-en-04",
+  "set": "cv-real",
+  "language": "en",
+  "language_name": "English",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 20.232,
+  "audio": "data/audio/cv-en-04.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, English test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences from 3 different speakers joined with short pauses (this English test split has one clip per speaker)"
+  },
+  "reference": "I told you that your dream was a difficult one. A prolific dramatist, a number of Franklin's plays have been produced professionally. If my Stepfather sold this old sculpture, he'd probably become a millionaire.",
+  "reference_formatted": "I told you that your dream was a difficult one. A prolific dramatist, a number of Franklin's plays have been produced professionally. If my Stepfather sold this old sculpture, he'd probably become a millionaire."
+ },
+ {
+  "id": "cv-fr-00",
+  "set": "cv-real",
+  "language": "fr",
+  "language_name": "French",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 27.588,
+  "audio": "data/audio/cv-fr-00.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, French test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Puis trois fléaux majeurs s'abattent sur l'île de Bretagne. En tant qu'économiste, il publie également de nombreux travaux et des articles. Le château fut construit au à l'emplacement d'une ancienne ferme.",
+  "reference_formatted": "Puis trois fléaux majeurs s'abattent sur l'île de Bretagne. En tant qu'économiste, il publie également de nombreux travaux et des articles. Le château fut construit au à l'emplacement d'une ancienne ferme."
+ },
+ {
+  "id": "cv-fr-01",
+  "set": "cv-real",
+  "language": "fr",
+  "language_name": "French",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 25.992,
+  "audio": "data/audio/cv-fr-01.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, French test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Elle est inspirée des traditions du roman historique, de l’épopée et du poème descriptif. Cette doctrine est une conséquence directe du conflit entre la Russie et la Géorgie. Cet hôpital, situé à Cayssiols, est un établissement de psychiatrie.",
+  "reference_formatted": "Elle est inspirée des traditions du roman historique, de l’épopée et du poème descriptif. Cette doctrine est une conséquence directe du conflit entre la Russie et la Géorgie. Cet hôpital, situé à Cayssiols, est un établissement de psychiatrie."
+ },
+ {
+  "id": "cv-fr-02",
+  "set": "cv-real",
+  "language": "fr",
+  "language_name": "French",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 19.704,
+  "audio": "data/audio/cv-fr-02.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, French test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Longtemps, la photographie de guerre a un rôle très important. À la fois, aussi bien à l'échelle macroscopique que microscopique. Elle appartient à la Province de Valladolid.",
+  "reference_formatted": "Longtemps, la photographie de guerre a un rôle très important. À la fois, aussi bien à l'échelle macroscopique que microscopique. Elle appartient à la Province de Valladolid."
+ },
+ {
+  "id": "cv-fr-03",
+  "set": "cv-real",
+  "language": "fr",
+  "language_name": "French",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 22.728,
+  "audio": "data/audio/cv-fr-03.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, French test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Wicket adopte également une philosophie de composants réutilisables. Une autre utilisation possible serait le mesurage constant des propriétés dynamiques de l'ionosphère. C'est la plus grande de toutes les communautés algonquines du Canada.",
+  "reference_formatted": "Wicket adopte également une philosophie de composants réutilisables. Une autre utilisation possible serait le mesurage constant des propriétés dynamiques de l'ionosphère. C'est la plus grande de toutes les communautés algonquines du Canada."
+ },
+ {
+  "id": "cv-fr-04",
+  "set": "cv-real",
+  "language": "fr",
+  "language_name": "French",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 18.768,
+  "audio": "data/audio/cv-fr-04.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, French test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Il est alors intégré au département des Bouches-de-l'Elbe. C’est imprudent, murmura la vieille dame. La brasserie est ensuite rachetée par la famille De Vits.",
+  "reference_formatted": "Il est alors intégré au département des Bouches-de-l'Elbe. C’est imprudent, murmura la vieille dame. La brasserie est ensuite rachetée par la famille De Vits."
+ },
+ {
+  "id": "cv-es-00",
+  "set": "cv-real",
+  "language": "es",
+  "language_name": "Spanish",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 20.784,
+  "audio": "data/audio/cv-es-00.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Spanish test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Es la capital de este departamento. Este animal evidente prefería presas grandes y activas. Asalto al cine es una película donde cuatro jóvenes: Chata, Chale, Negus y Sapo.",
+  "reference_formatted": "Es la capital de este departamento. Este animal evidente prefería presas grandes y activas. Asalto al cine es una película donde cuatro jóvenes: Chata, Chale, Negus y Sapo."
+ },
+ {
+  "id": "cv-es-01",
+  "set": "cv-real",
+  "language": "es",
+  "language_name": "Spanish",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 22.44,
+  "audio": "data/audio/cv-es-01.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Spanish test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Hay un monumento sobre su tumba. Sus diversas publicaciones han logrado un alto renombre en instituciones tanto nacionales como internacionales. La mayoría de las masías tiene su fachada principal orientada hacia el sur.",
+  "reference_formatted": "Hay un monumento sobre su tumba. Sus diversas publicaciones han logrado un alto renombre en instituciones tanto nacionales como internacionales. La mayoría de las masías tiene su fachada principal orientada hacia el sur."
+ },
+ {
+  "id": "cv-es-02",
+  "set": "cv-real",
+  "language": "es",
+  "language_name": "Spanish",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 26.016,
+  "audio": "data/audio/cv-es-02.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Spanish test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Al finalizar la temporada regresó al Palermo. Estudiaba ingeniería antes de convertirse en modelo. La canción es una rumba.",
+  "reference_formatted": "Al finalizar la temporada regresó al Palermo. Estudiaba ingeniería antes de convertirse en modelo. La canción es una rumba."
+ },
+ {
+  "id": "cv-es-03",
+  "set": "cv-real",
+  "language": "es",
+  "language_name": "Spanish",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 24.672,
+  "audio": "data/audio/cv-es-03.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Spanish test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Los cultivos más importantes son los cítricos, y hortalizas. Del edificio original solamente permanece la sala capitular donde se celebran las bodas actualmente. La Municipalidad y la Catedral frente a frente testimonian el sello del trazo hispánico.",
+  "reference_formatted": "Los cultivos más importantes son los cítricos, y hortalizas. Del edificio original solamente permanece la sala capitular donde se celebran las bodas actualmente. La Municipalidad y la Catedral frente a frente testimonian el sello del trazo hispánico."
+ },
+ {
+  "id": "cv-es-04",
+  "set": "cv-real",
+  "language": "es",
+  "language_name": "Spanish",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 21.216,
+  "audio": "data/audio/cv-es-04.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Spanish test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "La enfermedad del poeta se agravó al año siguiente. En la producción automática el software adquiere las informaciones que necesita sin ayuda externa. Su Obispo actual es Jean-Patrick Iba-Ba.",
+  "reference_formatted": "La enfermedad del poeta se agravó al año siguiente. En la producción automática el software adquiere las informaciones que necesita sin ayuda externa. Su Obispo actual es Jean-Patrick Iba-Ba."
+ },
+ {
+  "id": "cv-de-00",
+  "set": "cv-real",
+  "language": "de",
+  "language_name": "German",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 18.588,
+  "audio": "data/audio/cv-de-00.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, German test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Er starb an Krebs. Er wohnte in St Germans in Cornwall. Zugleich hat hier Störnstein noch etliche Bauerngüter.",
+  "reference_formatted": "Er starb an Krebs. Er wohnte in St Germans in Cornwall. Zugleich hat hier Störnstein noch etliche Bauerngüter."
+ },
+ {
+  "id": "cv-de-01",
+  "set": "cv-real",
+  "language": "de",
+  "language_name": "German",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 20.88,
+  "audio": "data/audio/cv-de-01.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, German test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Das Konzert fand erneut in Baltimore statt. Allerdings bot sie keine Lösungsmöglichkeiten für die praktischen Probleme der Zeit. Während sie singen, tanzen die Frauen.",
+  "reference_formatted": "Das Konzert fand erneut in Baltimore statt. Allerdings bot sie keine Lösungsmöglichkeiten für die praktischen Probleme der Zeit. Während sie singen, tanzen die Frauen."
+ },
+ {
+  "id": "cv-de-02",
+  "set": "cv-real",
+  "language": "de",
+  "language_name": "German",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 19.608,
+  "audio": "data/audio/cv-de-02.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, German test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Wir führen eine höchst ungewöhnliche Debatte. Jeweils eines dieser Ratsmitglieder wird als Vertreter für den Nationalrat gewählt. Die Infektion bei Schafen erfolgt hauptsächlich im Sommer und Herbst auf der Weide.",
+  "reference_formatted": "Wir führen eine höchst ungewöhnliche Debatte. Jeweils eines dieser Ratsmitglieder wird als Vertreter für den Nationalrat gewählt. Die Infektion bei Schafen erfolgt hauptsächlich im Sommer und Herbst auf der Weide."
+ },
+ {
+  "id": "cv-de-03",
+  "set": "cv-real",
+  "language": "de",
+  "language_name": "German",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 18.048,
+  "audio": "data/audio/cv-de-03.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, German test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Rückgängig machen. Welche Distribution mit Langzeitunterstützung nutzt du am liebsten? War die Integration erfolgreich?",
+  "reference_formatted": "Rückgängig machen. Welche Distribution mit Langzeitunterstützung nutzt du am liebsten? War die Integration erfolgreich?"
+ },
+ {
+  "id": "cv-de-04",
+  "set": "cv-real",
+  "language": "de",
+  "language_name": "German",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 28.536,
+  "audio": "data/audio/cv-de-04.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, German test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Die Gemeinde liegt im Westerwald im Einzugsbereich der Westerwälder Seenplatte. Dadurch fiel die Förderung bis Ende Juli aus. Weitere Straßenverbindungen bestehen mit Mouthe und Nozeroy.",
+  "reference_formatted": "Die Gemeinde liegt im Westerwald im Einzugsbereich der Westerwälder Seenplatte. Dadurch fiel die Förderung bis Ende Juli aus. Weitere Straßenverbindungen bestehen mit Mouthe und Nozeroy."
+ },
+ {
+  "id": "cv-it-00",
+  "set": "cv-real",
+  "language": "it",
+  "language_name": "Italian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 26.952,
+  "audio": "data/audio/cv-it-00.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Italian test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Questo perché le spese erano più alte rispetto ad altre leghe. Le volte che sorreggevano la cavea erano realizzate in opera cementizia. La configurazione dei motori di trazione della locomotiva è quindi permanentemente in serie-parallelo.",
+  "reference_formatted": "Questo perché le spese erano più alte rispetto ad altre leghe. Le volte che sorreggevano la cavea erano realizzate in opera cementizia. La configurazione dei motori di trazione della locomotiva è quindi permanentemente in serie-parallelo."
+ },
+ {
+  "id": "cv-it-01",
+  "set": "cv-real",
+  "language": "it",
+  "language_name": "Italian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 20.496,
+  "audio": "data/audio/cv-it-01.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Italian test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "In questo modo creò alcuni dei capolavori della musica dell'epoca. Per ridurre gli errori nei calcoli è preferibile una forma simmetrica. Stazione di Porto San Giorgio",
+  "reference_formatted": "In questo modo creò alcuni dei capolavori della musica dell'epoca. Per ridurre gli errori nei calcoli è preferibile una forma simmetrica. Stazione di Porto San Giorgio"
+ },
+ {
+  "id": "cv-it-02",
+  "set": "cv-real",
+  "language": "it",
+  "language_name": "Italian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 17.76,
+  "audio": "data/audio/cv-it-02.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Italian test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Per tale motivo questo salone venne ribattezzato Sala del Tricolore. Hanno sede a Roma. Daniel Ortega ha negato le accuse.",
+  "reference_formatted": "Per tale motivo questo salone venne ribattezzato Sala del Tricolore. Hanno sede a Roma. Daniel Ortega ha negato le accuse."
+ },
+ {
+  "id": "cv-it-03",
+  "set": "cv-real",
+  "language": "it",
+  "language_name": "Italian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 23.688,
+  "audio": "data/audio/cv-it-03.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Italian test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "I maschi sono anche leggermente più grandi delle femmine. Il concilio aulico pensò che Napoleone avrebbe attaccato di nuovo in Italia. In breve tempo Carosone riuscì a farsi notare, costruendosi un invidiabile bagaglio di esperienze.",
+  "reference_formatted": "I maschi sono anche leggermente più grandi delle femmine. Il concilio aulico pensò che Napoleone avrebbe attaccato di nuovo in Italia. In breve tempo Carosone riuscì a farsi notare, costruendosi un invidiabile bagaglio di esperienze."
+ },
+ {
+  "id": "cv-it-04",
+  "set": "cv-real",
+  "language": "it",
+  "language_name": "Italian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 25.212,
+  "audio": "data/audio/cv-it-04.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Italian test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "La loro anatomia distintiva comprendeva ali lunghe, colli allungati e denti altamente specializzati. Ferdinand carica sul suo peschereccio i due protagonisti e parte per il largo. La città è capoluogo della contea di Peterborough.",
+  "reference_formatted": "La loro anatomia distintiva comprendeva ali lunghe, colli allungati e denti altamente specializzati. Ferdinand carica sul suo peschereccio i due protagonisti e parte per il largo. La città è capoluogo della contea di Peterborough."
+ },
+ {
+  "id": "cv-pt-00",
+  "set": "cv-real",
+  "language": "pt",
+  "language_name": "Portuguese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 17.652,
+  "audio": "data/audio/cv-pt-00.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Portuguese test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "O pau de Shiva é deixado no buraco. Quem não fala, Deus não come. Todos podem ajudar!",
+  "reference_formatted": "O pau de Shiva é deixado no buraco. Quem não fala, Deus não come. Todos podem ajudar!"
+ },
+ {
+  "id": "cv-pt-01",
+  "set": "cv-real",
+  "language": "pt",
+  "language_name": "Portuguese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 20.352,
+  "audio": "data/audio/cv-pt-01.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Portuguese test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Filipe tinha uma conta no Itaú, mas usava seu cartão do Citi Bank. Adalberto Aguiar Sobrinho Auri do Nascimento",
+  "reference_formatted": "Filipe tinha uma conta no Itaú, mas usava seu cartão do Citi Bank. Adalberto Aguiar Sobrinho Auri do Nascimento"
+ },
+ {
+  "id": "cv-pt-02",
+  "set": "cv-real",
+  "language": "pt",
+  "language_name": "Portuguese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 13.404,
+  "audio": "data/audio/cv-pt-02.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Portuguese test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Ceará-mirim Volte em breve E eu vou construir coisas.",
+  "reference_formatted": "Ceará-mirim Volte em breve E eu vou construir coisas."
+ },
+ {
+  "id": "cv-pt-03",
+  "set": "cv-real",
+  "language": "pt",
+  "language_name": "Portuguese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 18.576,
+  "audio": "data/audio/cv-pt-03.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Portuguese test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Mídia cultural: papéis, vozes e imagens que atingem o público. \"Não se preocupe e deixe-os quietos\", ela acabou dizendo enquanto enterrava seu burro. Eu quero continuar.",
+  "reference_formatted": "Mídia cultural: papéis, vozes e imagens que atingem o público. \"Não se preocupe e deixe-os quietos\", ela acabou dizendo enquanto enterrava seu burro. Eu quero continuar."
+ },
+ {
+  "id": "cv-pt-04",
+  "set": "cv-real",
+  "language": "pt",
+  "language_name": "Portuguese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 13.764,
+  "audio": "data/audio/cv-pt-04.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Portuguese test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Cada geada em março, uma furiosa em maio. Sua prima é uma juíza. O sapateiro é o calçado mais pobre.",
+  "reference_formatted": "Cada geada em março, uma furiosa em maio. Sua prima é uma juíza. O sapateiro é o calçado mais pobre."
+ },
+ {
+  "id": "cv-nl-00",
+  "set": "cv-real",
+  "language": "nl",
+  "language_name": "Dutch",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 23.16,
+  "audio": "data/audio/cv-nl-00.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Dutch test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Ik zit nu, en ik kan dus al onze bezoekers zien. Doen zij dit niet, dan moeten zij acht procent achterstalligheidsrente betalen. Tegenwoordig kan geen politicus banen beloven; dat zou niet serieus zijn.",
+  "reference_formatted": "Ik zit nu, en ik kan dus al onze bezoekers zien. Doen zij dit niet, dan moeten zij acht procent achterstalligheidsrente betalen. Tegenwoordig kan geen politicus banen beloven; dat zou niet serieus zijn."
+ },
+ {
+  "id": "cv-nl-01",
+  "set": "cv-real",
+  "language": "nl",
+  "language_name": "Dutch",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 22.62,
+  "audio": "data/audio/cv-nl-01.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Dutch test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Ik dank u nogmaals voor uw vertrouwen. Ik heb het weinig benijdenswaardige genoegen die zorg met u te delen. Het belastingbeleid bevindt zich zonder meer op de verkeerde weg.",
+  "reference_formatted": "Ik dank u nogmaals voor uw vertrouwen. Ik heb het weinig benijdenswaardige genoegen die zorg met u te delen. Het belastingbeleid bevindt zich zonder meer op de verkeerde weg."
+ },
+ {
+  "id": "cv-nl-02",
+  "set": "cv-real",
+  "language": "nl",
+  "language_name": "Dutch",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 23.916,
+  "audio": "data/audio/cv-nl-02.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Dutch test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Zo eenvoudig is het beeld nu ook weer niet. Op de eerste plaats klimaatverandering. De sector vraagt zelfs met nadruk om goede beroepschauffeurs.",
+  "reference_formatted": "Zo eenvoudig is het beeld nu ook weer niet. Op de eerste plaats klimaatverandering. De sector vraagt zelfs met nadruk om goede beroepschauffeurs."
+ },
+ {
+  "id": "cv-nl-03",
+  "set": "cv-real",
+  "language": "nl",
+  "language_name": "Dutch",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 25.32,
+  "audio": "data/audio/cv-nl-03.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Dutch test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Het was onze taak te kijken naar de politieke aspecten en de gevolgde strategie. Daarentegen is het hoog tijd dat de schuld van de zuidelijke landen wordt kwijtgescholden. We hebben ons in de eindronde daarom van stemming onthouden.",
+  "reference_formatted": "Het was onze taak te kijken naar de politieke aspecten en de gevolgde strategie. Daarentegen is het hoog tijd dat de schuld van de zuidelijke landen wordt kwijtgescholden. We hebben ons in de eindronde daarom van stemming onthouden."
+ },
+ {
+  "id": "cv-nl-04",
+  "set": "cv-real",
+  "language": "nl",
+  "language_name": "Dutch",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 17.808,
+  "audio": "data/audio/cv-nl-04.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Dutch test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "De peuter stapelde de blokken op elkaar. Augustus zou wel eens vroeg over kunnen zijn. Vanuit de cockpit tuurde hij over het voorbijvliegende landschap.",
+  "reference_formatted": "De peuter stapelde de blokken op elkaar. Augustus zou wel eens vroeg over kunnen zijn. Vanuit de cockpit tuurde hij over het voorbijvliegende landschap."
+ },
+ {
+  "id": "cv-pl-00",
+  "set": "cv-real",
+  "language": "pl",
+  "language_name": "Polish",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 25.008,
+  "audio": "data/audio/cv-pl-00.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Polish test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Podlasiak struchlał i zbladł, jak przyłapany na gorącym uczynku winowajca. Pański bank raczej nie stoi frontem do klienta. A potem przestaje się nawet za tym tęsknić.",
+  "reference_formatted": "Podlasiak struchlał i zbladł, jak przyłapany na gorącym uczynku winowajca. Pański bank raczej nie stoi frontem do klienta. A potem przestaje się nawet za tym tęsknić."
+ },
+ {
+  "id": "cv-pl-01",
+  "set": "cv-real",
+  "language": "pl",
+  "language_name": "Polish",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 16.488,
+  "audio": "data/audio/cv-pl-01.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Polish test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Po chwili do pokoju weszła jakaś Chinka. Nie bardzo miłe sąsiedztwo. Pałac Branickich jest zabytkiem wartym obejrzenia.",
+  "reference_formatted": "Po chwili do pokoju weszła jakaś Chinka. Nie bardzo miłe sąsiedztwo. Pałac Branickich jest zabytkiem wartym obejrzenia."
+ },
+ {
+  "id": "cv-pl-02",
+  "set": "cv-real",
+  "language": "pl",
+  "language_name": "Polish",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 23.568,
+  "audio": "data/audio/cv-pl-02.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Polish test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "— Nie wstydź się, ja też nie bardzo umiem. Oczywiście nie w chwili samego gimnastykowania się. — Opowiedz im całą historię, mości Ryszardzie — wtrącił się Puk.",
+  "reference_formatted": "— Nie wstydź się, ja też nie bardzo umiem. Oczywiście nie w chwili samego gimnastykowania się. — Opowiedz im całą historię, mości Ryszardzie — wtrącił się Puk."
+ },
+ {
+  "id": "cv-pl-03",
+  "set": "cv-real",
+  "language": "pl",
+  "language_name": "Polish",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 20.256,
+  "audio": "data/audio/cv-pl-03.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Polish test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Dla zbója córki nie mam! — krzyknął Konrad, tracąc cierpliwość. Jest godzina czwarta dwadzieścia. Uniwersytet, politechnika to szkoły wyższe.",
+  "reference_formatted": "Dla zbója córki nie mam! — krzyknął Konrad, tracąc cierpliwość. Jest godzina czwarta dwadzieścia. Uniwersytet, politechnika to szkoły wyższe."
+ },
+ {
+  "id": "cv-pl-04",
+  "set": "cv-real",
+  "language": "pl",
+  "language_name": "Polish",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 19.776,
+  "audio": "data/audio/cv-pl-04.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Polish test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "\"Wokulski otworzył okno.\" \"Pani Wąsowska była zirytowana, Wokulski sposępniał.\" \"Od tego czasu posunąłem się dzielnie w kierunku raz obranym.\"",
+  "reference_formatted": "\"Wokulski otworzył okno.\" \"Pani Wąsowska była zirytowana, Wokulski sposępniał.\" \"Od tego czasu posunąłem się dzielnie w kierunku raz obranym.\""
+ },
+ {
+  "id": "cv-tr-00",
+  "set": "cv-real",
+  "language": "tr",
+  "language_name": "Turkish",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 22.872,
+  "audio": "data/audio/cv-tr-00.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Turkish test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Bizans döneminde ise burası müstahkem küçük bir kasaba durumundaydı. Marksist doğa felsefesi büyük ölçüde incelendi. Nevşehir Testi Kebabının hazırlığı geleneksel bilginin ustalık ile nesiller boyu aktarılması ile oluşmuştur.",
+  "reference_formatted": "Bizans döneminde ise burası müstahkem küçük bir kasaba durumundaydı. Marksist doğa felsefesi büyük ölçüde incelendi. Nevşehir Testi Kebabının hazırlığı geleneksel bilginin ustalık ile nesiller boyu aktarılması ile oluşmuştur."
+ },
+ {
+  "id": "cv-tr-01",
+  "set": "cv-real",
+  "language": "tr",
+  "language_name": "Turkish",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 17.4,
+  "audio": "data/audio/cv-tr-01.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Turkish test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Kafamdan neler, ne sefil şeyler geçiyor. Bir iş. Bu gece böyle karşılanmasının sebebi herhalde sadece geç gelmesi değildi.",
+  "reference_formatted": "Kafamdan neler, ne sefil şeyler geçiyor. Bir iş. Bu gece böyle karşılanmasının sebebi herhalde sadece geç gelmesi değildi."
+ },
+ {
+  "id": "cv-tr-02",
+  "set": "cv-real",
+  "language": "tr",
+  "language_name": "Turkish",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 14.736,
+  "audio": "data/audio/cv-tr-02.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Turkish test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Sırp siyasiler tepki göstermekte gecikmediler. Kabaşi mahkemeye saygısızlıkla suçlandı. Ülke belgeyi hazırlamaya başladı bile.",
+  "reference_formatted": "Sırp siyasiler tepki göstermekte gecikmediler. Kabaşi mahkemeye saygısızlıkla suçlandı. Ülke belgeyi hazırlamaya başladı bile."
+ },
+ {
+  "id": "cv-tr-03",
+  "set": "cv-real",
+  "language": "tr",
+  "language_name": "Turkish",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 17.808,
+  "audio": "data/audio/cv-tr-03.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Turkish test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Misyonlar tam olarak belirlenmedi. Örneğin domuz eti fiyatları yüzde on arttı. Yine teknolojiye güvenip olanlara kayıtsız kalmak mümkün mü?",
+  "reference_formatted": "Misyonlar tam olarak belirlenmedi. Örneğin domuz eti fiyatları yüzde on arttı. Yine teknolojiye güvenip olanlara kayıtsız kalmak mümkün mü?"
+ },
+ {
+  "id": "cv-tr-04",
+  "set": "cv-real",
+  "language": "tr",
+  "language_name": "Turkish",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 17.508,
+  "audio": "data/audio/cv-tr-04.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 17.0, Turkish test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Bu yeni misafiri de doyurmak kendisine düşecekti. Bir bomba. Şimdi kendisini böyle zar gibi yatakta hapseden pis hastalığa sövüp sayıyordu.",
+  "reference_formatted": "Bu yeni misafiri de doyurmak kendisine düşecekti. Bir bomba. Şimdi kendisini böyle zar gibi yatakta hapseden pis hastalığa sövüp sayıyordu."
+ },
+ {
+  "id": "cv-id-10",
+  "set": "cv-id",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 17.904,
+  "audio": "data/audio/cv-id-10.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 22.0, Indonesian test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Hari ini tidak dingin. Saya harus pergi ke sana demi ayah saya. Peter jatuh cinta dengan gadis itu.",
+  "reference_formatted": "Hari ini tidak dingin. Saya harus pergi ke sana demi ayah saya. Peter jatuh cinta dengan gadis itu."
+ },
+ {
+  "id": "cv-id-11",
+  "set": "cv-id",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 20.712,
+  "audio": "data/audio/cv-id-11.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 22.0, Indonesian test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Jangan membuatku tertawa. Destinasi favorit saya adalah Alun-Alun Yogyakarta. Bahasa gaul merupakan ragam bahasa yang erat kaitannya dengan anak muda.",
+  "reference_formatted": "Jangan membuatku tertawa. Destinasi favorit saya adalah Alun-Alun Yogyakarta. Bahasa gaul merupakan ragam bahasa yang erat kaitannya dengan anak muda."
+ },
+ {
+  "id": "cv-id-12",
+  "set": "cv-id",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 17.136,
+  "audio": "data/audio/cv-id-12.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 22.0, Indonesian test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Banyak orang meninggal. Dia akan menjadi doktor dalam dua tahun. Saya menggunakan garpu ketika makan keik.",
+  "reference_formatted": "Banyak orang meninggal. Dia akan menjadi doktor dalam dua tahun. Saya menggunakan garpu ketika makan keik."
+ },
+ {
+  "id": "cv-id-13",
+  "set": "cv-id",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 20.424,
+  "audio": "data/audio/cv-id-13.m4a",
+  "source": {
+   "dataset": "Mozilla Common Voice 22.0, Indonesian test split",
+   "license": "CC0 1.0",
+   "construction": "3 sentences of one speaker joined with short pauses"
+  },
+  "reference": "Saya menulis nama dan alamat di formulir ini. Anak-anak suka menonton televisi. Saya sudah kenyang, terima kasih.",
+  "reference_formatted": "Saya menulis nama dan alamat di formulir ini. Anak-anak suka menonton televisi. Saya sudah kenyang, terima kasih."
+ },
+ {
+  "id": "fleurs-jv-00",
+  "set": "regional",
+  "language": "jv",
+  "language_name": "Javanese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 10.764,
+  "audio": "data/audio/fleurs-jv-00.m4a",
+  "source": {
+   "dataset": "Google FLEURS, jv_id test split",
+   "license": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/google/fleurs"
+  },
+  "reference": "Dheweke duwe sikil kanthi sisik lan cakar, dheweke ngendhog, lan mlaku nganggo rong sikil mburi kaya T-Rex.",
+  "reference_formatted": "Dheweke duwe sikil kanthi sisik lan cakar, dheweke ngendhog, lan mlaku nganggo rong sikil mburi kaya T-Rex."
+ },
+ {
+  "id": "fleurs-jv-01",
+  "set": "regional",
+  "language": "jv",
+  "language_name": "Javanese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 14.964,
+  "audio": "data/audio/fleurs-jv-01.m4a",
+  "source": {
+   "dataset": "Google FLEURS, jv_id test split",
+   "license": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/google/fleurs"
+  },
+  "reference": "Sekolah lapangan kuwi bageyan sing penting saka kelas. Biyasane guru bakal nggawa siswa-siswane menyang panggonan sing ora bisa diliwati bis.",
+  "reference_formatted": "Sekolah lapangan kuwi bageyan sing penting saka kelas. Biyasane guru bakal nggawa siswa-siswane menyang panggonan sing ora bisa diliwati bis."
+ },
+ {
+  "id": "fleurs-jv-02",
+  "set": "regional",
+  "language": "jv",
+  "language_name": "Javanese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 15.144,
+  "audio": "data/audio/fleurs-jv-02.m4a",
+  "source": {
+   "dataset": "Google FLEURS, jv_id test split",
+   "license": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/google/fleurs"
+  },
+  "reference": "Wit-witan gawe panganane saka srengenge kanthi fotosintesis. Wit-witan uga menehi eyup.",
+  "reference_formatted": "Wit-witan gawe panganane saka srengenge kanthi fotosintesis. Wit-witan uga menehi eyup."
+ },
+ {
+  "id": "fleurs-jv-03",
+  "set": "regional",
+  "language": "jv",
+  "language_name": "Javanese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 14.844,
+  "audio": "data/audio/fleurs-jv-03.m4a",
+  "source": {
+   "dataset": "Google FLEURS, jv_id test split",
+   "license": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/google/fleurs"
+  },
+  "reference": "Sapa wae sing arep nyopir ana panggonan sing dhuwur utawa daerah gunung kudu nggatekke anane salju, es, utawa hawa sing anyep.",
+  "reference_formatted": "Sapa wae sing arep nyopir ana panggonan sing dhuwur utawa daerah gunung kudu nggatekke anane salju, es, utawa hawa sing anyep."
+ },
+ {
+  "id": "slr-su-00",
+  "set": "regional",
+  "language": "su",
+  "language_name": "Sundanese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 21.364,
+  "audio": "data/audio/slr-su-00.m4a",
+  "source": {
+   "dataset": "OpenSLR 36 (Large Sundanese ASR training data set)",
+   "license": "CC BY-SA 4.0",
+   "construction": "several utterances of one speaker joined with short pauses",
+   "url": "https://www.openslr.org/36/"
+  },
+  "reference": "Tessa Kaunang olohok ningali Bonnie Wright keur diwawancara Uyan Suryana jeung Rupert Graves keur dipoto ku wartawan Chico Jericho olohok ningali Mick Jagger keur diwawancara",
+  "reference_formatted": "Tessa Kaunang olohok ningali Bonnie Wright keur diwawancara Uyan Suryana jeung Rupert Graves keur dipoto ku wartawan Chico Jericho olohok ningali Mick Jagger keur diwawancara"
+ },
+ {
+  "id": "slr-su-01",
+  "set": "regional",
+  "language": "su",
+  "language_name": "Sundanese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 22.264,
+  "audio": "data/audio/slr-su-01.m4a",
+  "source": {
+   "dataset": "OpenSLR 36 (Large Sundanese ASR training data set)",
+   "license": "CC BY-SA 4.0",
+   "construction": "several utterances of one speaker joined with short pauses",
+   "url": "https://www.openslr.org/36/"
+  },
+  "reference": "Virnie Ismail olohok ningali Josh Groban keur diwawancara Rektivianto Yoewono olohok ningali Aishwarya Rai keur diwawancara Iszur Muchtar olohok ningali Vicki Zao keur diwawancara",
+  "reference_formatted": "Virnie Ismail olohok ningali Josh Groban keur diwawancara Rektivianto Yoewono olohok ningali Aishwarya Rai keur diwawancara Iszur Muchtar olohok ningali Vicki Zao keur diwawancara"
+ },
+ {
+  "id": "slr-su-02",
+  "set": "regional",
+  "language": "su",
+  "language_name": "Sundanese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 19.364,
+  "audio": "data/audio/slr-su-02.m4a",
+  "source": {
+   "dataset": "OpenSLR 36 (Large Sundanese ASR training data set)",
+   "license": "CC BY-SA 4.0",
+   "construction": "several utterances of one speaker joined with short pauses",
+   "url": "https://www.openslr.org/36/"
+  },
+  "reference": "Lesti Andryani jeung Jennifer Aniston keur dipoto ku wartawan Raline Shah hoyong apal Mesjid Nabawi Inul Daratista jeung Kathy Griffin keur dipoto ku wartawan",
+  "reference_formatted": "Lesti Andryani jeung Jennifer Aniston keur dipoto ku wartawan Raline Shah hoyong apal Mesjid Nabawi Inul Daratista jeung Kathy Griffin keur dipoto ku wartawan"
+ },
+ {
+  "id": "slr-su-03",
+  "set": "regional",
+  "language": "su",
+  "language_name": "Sundanese",
+  "synthetic": false,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 14.664,
+  "audio": "data/audio/slr-su-03.m4a",
+  "source": {
+   "dataset": "OpenSLR 36 (Large Sundanese ASR training data set)",
+   "license": "CC BY-SA 4.0",
+   "construction": "several utterances of one speaker joined with short pauses",
+   "url": "https://www.openslr.org/36/"
+  },
+  "reference": "Nabila Syakieb olohok ningali Vladimir Putin keur diwawancara Muhamad Kautsar Hikmat jeung Magic keur dipoto ku wartawan Poppy Sovia jeung David Bowie keur dipoto ku wartawan",
+  "reference_formatted": "Nabila Syakieb olohok ningali Vladimir Putin keur diwawancara Muhamad Kautsar Hikmat jeung Magic keur dipoto ku wartawan Poppy Sovia jeung David Bowie keur dipoto ku wartawan"
+ },
+ {
+  "id": "num-it-mix",
+  "set": "numbers",
+  "language": "it",
+  "language_name": "Italian",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 32.422,
+  "audio": "data/audio/num-it-mix.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Chiamami al tre quattro sette, uno due tre, quattro cinque sei sette. Il tasso è del tre virgola cinque per cento. Abbiamo venduto millecinquecento pezzi, ho tre figli e sulla Terra vivono sette virgola otto miliardi di persone.",
+  "reference_formatted": "Chiamami al 347 123 4567. Il tasso è del 3,5%. Abbiamo venduto 1500 pezzi, ho tre figli e sulla Terra vivono 7,8 miliardi di persone.",
+  "number_values": [
+   "tel:3471234567",
+   "3.5",
+   "1500",
+   "7.8"
+  ]
+ },
+ {
+  "id": "num-nl-money",
+  "set": "numbers",
+  "language": "nl",
+  "language_name": "Dutch",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 24.187,
+  "audio": "data/audio/num-nl-money.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Ik heb twee miljoen driehonderdvijfenveertigduizend zeshonderdachtenzeventig euro voor het huis betaald, plus twaalfhonderdvijftig euro kosten, en ik heb nog negenennegentig euro vijfennegentig over.",
+  "reference_formatted": "Ik heb € 2.345.678 voor het huis betaald, plus € 1.250 kosten, en ik heb nog € 99,95 over.",
+  "number_values": [
+   "2345678",
+   "1250",
+   "99.95"
+  ]
+ },
+ {
+  "id": "num-pl-dates",
+  "set": "numbers",
+  "language": "pl",
+  "language_name": "Polish",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 30.502,
+  "audio": "data/audio/num-pl-dates.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Wizyta jest we wtorek piętnastego grudnia dwa tysiące dwudziestego szóstego roku o czternastej trzydzieści. Następne spotkanie będzie pierwszego stycznia dwa tysiące dwudziestego siódmego roku o dziewiątej. Urodziłem się w tysiąc dziewięćset dziewięćdziesiątym ósmym roku.",
+  "reference_formatted": "Wizyta jest we wtorek 15 grudnia 2026 roku o 14:30. Następne spotkanie będzie 1 stycznia 2027 roku o 9:00. Urodziłem się w 1998 roku.",
+  "number_values": [
+   "15",
+   "2026",
+   "14:30",
+   "2027",
+   "1998"
+  ]
+ },
+ {
+  "id": "num-pt-money",
+  "set": "numbers",
+  "language": "pt",
+  "language_name": "Portuguese",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 28.411,
+  "audio": "data/audio/num-pt-money.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Paguei dois milhões trezentos e quarenta e cinco mil seiscentos e setenta e oito euros pela casa, mais mil duzentos e cinquenta euros de despesas, e restam-me noventa e nove euros e noventa e cinco cêntimos.",
+  "reference_formatted": "Paguei 2.345.678 € pela casa, mais 1.250 € de despesas, e restam-me 99,95 €.",
+  "number_values": [
+   "2345678",
+   "1250",
+   "99.95"
+  ]
+ },
+ {
+  "id": "num-en-money",
+  "set": "numbers",
+  "language": "en",
+  "language_name": "English",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 25.083,
+  "audio": "data/audio/num-en-money.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "I paid two million three hundred forty-five thousand six hundred seventy-eight dollars for the house, plus one thousand two hundred fifty dollars in fees, and I have ninety-nine dollars and ninety-five cents left.",
+  "reference_formatted": "I paid $2,345,678 for the house, plus $1,250 in fees, and I have $99.95 left.",
+  "number_values": [
+   "2345678",
+   "1250",
+   "99.95"
+  ]
+ },
+ {
+  "id": "num-fr-dates",
+  "set": "numbers",
+  "language": "fr",
+  "language_name": "French",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 26.79,
+  "audio": "data/audio/num-fr-dates.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Le rendez-vous est fixé au mardi quinze décembre deux mille vingt-six à quatorze heures trente. La réunion suivante aura lieu le premier janvier deux mille vingt-sept à neuf heures. Je suis né en mille neuf cent quatre-vingt-dix-huit.",
+  "reference_formatted": "Le rendez-vous est fixé au mardi 15 décembre 2026 à 14 h 30. La réunion suivante aura lieu le 1er janvier 2027 à 9 h. Je suis né en 1998.",
+  "number_values": [
+   "15",
+   "2026",
+   "2027",
+   "1998"
+  ]
+ },
+ {
+  "id": "num-de-mix",
+  "set": "numbers",
+  "language": "de",
+  "language_name": "German",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 34.342,
+  "audio": "data/audio/num-de-mix.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Ruf mich an unter null eins sieben zwei, drei vier fünf, sechs sieben acht neun. Der Zinssatz liegt bei drei Komma fünf Prozent. Wir haben tausendfünfhundert Stück verkauft, ich habe drei Kinder und auf der Erde leben sieben Komma acht Milliarden Menschen.",
+  "reference_formatted": "Ruf mich an unter 0172 345 6789. Der Zinssatz liegt bei 3,5 %. Wir haben 1500 Stück verkauft, ich habe drei Kinder und auf der Erde leben 7,8 Milliarden Menschen.",
+  "number_values": [
+   "tel:01723456789",
+   "3.5",
+   "1500",
+   "7.8"
+  ]
+ },
+ {
+  "id": "num-es-money",
+  "set": "numbers",
+  "language": "es",
+  "language_name": "Spanish",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 24.059,
+  "audio": "data/audio/num-es-money.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Pagué dos millones trescientos cuarenta y cinco mil seiscientos setenta y ocho euros por la casa, más mil doscientos cincuenta euros de gastos, y me quedan noventa y nueve euros con noventa y cinco céntimos.",
+  "reference_formatted": "Pagué 2.345.678 € por la casa, más 1.250 € de gastos, y me quedan 99,95 €.",
+  "number_values": [
+   "2345678",
+   "1250",
+   "99.95"
+  ]
+ },
+ {
+  "id": "num-tr-dates",
+  "set": "numbers",
+  "language": "tr",
+  "language_name": "Turkish",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 22.31,
+  "audio": "data/audio/num-tr-dates.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Randevu on beş Aralık iki bin yirmi altı Salı günü saat on dört otuzda. Bir sonraki toplantı bir Ocak iki bin yirmi yedi saat dokuzda. Bin dokuz yüz doksan sekizde doğdum.",
+  "reference_formatted": "Randevu 15 Aralık 2026 Salı günü saat 14.30'da. Bir sonraki toplantı 1 Ocak 2027 saat 9'da. 1998'de doğdum.",
+  "number_values": [
+   "15",
+   "2026",
+   "2027",
+   "1998"
+  ]
+ },
+ {
+  "id": "idf-date-full",
+  "set": "idfmt",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 12.795,
+  "audio": "data/audio/idf-date-full.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Rapat evaluasi akan diadakan pada tanggal 27 November 2026 di kantor pusat.",
+  "reference_formatted": "Rapat evaluasi akan diadakan pada tanggal 27 November 2026 di kantor pusat.",
+  "number_values": [
+   "27 november 2026"
+  ]
+ },
+ {
+  "id": "idf-date-my",
+  "set": "idfmt",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 11.771,
+  "audio": "data/audio/idf-date-my.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Kami menikah pada Agustus 2019 di Bandung.",
+  "reference_formatted": "Kami menikah pada Agustus 2019 di Bandung.",
+  "number_values": [
+   "agustus 2019"
+  ]
+ },
+ {
+  "id": "idf-date-short",
+  "set": "idfmt",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 10.192,
+  "audio": "data/audio/idf-date-short.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Tolong kirim dokumennya sebelum tanggal 10 Desember, ya.",
+  "reference_formatted": "Tolong kirim dokumennya sebelum tanggal 10 Desember, ya.",
+  "number_values": [
+   "10 desember"
+  ]
+ },
+ {
+  "id": "idf-age-money",
+  "set": "idfmt",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 15.355,
+  "audio": "data/audio/idf-age-money.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Anak saya baru berumur sebelas bulan, dan susunya seharga Rp150.000 per kaleng.",
+  "reference_formatted": "Anak saya baru berumur sebelas bulan, dan susunya seharga Rp150.000 per kaleng.",
+  "number_values": [
+   "150000"
+  ]
+ },
+ {
+  "id": "idf-relative",
+  "set": "idfmt",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 15.739,
+  "audio": "data/audio/idf-relative.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Bulan depan kami mau liburan ke Bali selama dua minggu karena bulan lalu terlalu sibuk.",
+  "reference_formatted": "Bulan depan kami mau liburan ke Bali selama dua minggu karena bulan lalu terlalu sibuk."
+ },
+ {
+  "id": "idf-hadirat",
+  "set": "idfmt",
+  "language": "id",
+  "language_name": "Indonesian",
+  "synthetic": true,
+  "noise_only": false,
+  "scored": true,
+  "added_in_extended_run": true,
+  "duration_s": 22.523,
+  "audio": "data/audio/idf-hadirat.m4a",
+  "source": {
+   "dataset": "synthetic",
+   "generator": "OpenAI gpt-4o-mini-tts (AI-generated voice), processed (see data/SYNTHETIC.md)",
+   "license": "CC BY 4.0 (this repository)"
+  },
+  "reference": "Puji syukur kita panjatkan ke hadirat Allah Subhanahu wa Ta'ala. Selawat serta salam semoga tercurah kepada Nabi Muhammad beserta keluarga, sahabat, tabi'in, dan tabi'it tabi'in.",
+  "reference_formatted": "Puji syukur kita panjatkan ke hadirat Allah Subhanahu wa Ta'ala. Selawat serta salam semoga tercurah kepada Nabi Muhammad beserta keluarga, sahabat, tabi'in, dan tabi'it tabi'in."
+ }
+]

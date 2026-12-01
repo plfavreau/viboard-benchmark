@@ -1,0 +1,165 @@
+{
+ "app": "Sayloha",
+ "version": "1.1.7",
+ "run": "first run, 39 clips",
+ "dates": "2026-11-26",
+ "note": "harness_latency_s: coarse stop-to-last-change time read by the UI harness (about 1 s resolution); not comparable with results/latency.",
+ "clips": {
+  "sy-money": {
+   "text": "Pada simulasi transaksi hari ini, dana sebesar 5.900.550.550.000 rupiah. Kemudian, dana kedua sebesar 1.900.505.550.000 rupiah. Dan dana ketiga sebesar 2.990.950.950.050 rupiah. Jadi, totalnya lebih dari 5 triliun rupiah.",
+   "harness_latency_s": null
+  },
+  "sy-dates": {
+   "text": "Laporan ini mencakup bulan November, Desember, dan Januari tahun 2020. Saya tidak bisa datang hari Senin karena hujan deras dan jalanan banjir. Rapat berikutnya dijadwalkan tanggal 15 Desember 2020.",
+   "harness_latency_s": null
+  },
+  "sy-religion": {
+   "text": "Puji syukur kita panjatkan ke hadirat Allah Subhanahu wa ta'ala yang telah memberikan rahmat dan inayah-Nya. Shalawat serta salam semoga tercurah kepada Nabi Muhammad Shallallahu alaihi wasallam beserta keluarga, sahabat, tabiin, dan tabit-tabiin hingga yaumul qiyamah.",
+   "harness_latency_s": null
+  },
+  "id-weather": {
+   "text": "Pagi ini cuacanya mendung dan mulai gerimis. Kemarin di desa kami banjir, jadi jalannya masih licin. Apakah cuacanya besok akan lebih baik?",
+   "harness_latency_s": null
+  },
+  "id-religion": {
+   "text": "Puji syukur kita panjatkan ke hadirat Allah Subhanahu wa ta'ala yang telah melimpahkan rahmat dan inayah-Nya. Selawat serta salam semoga tercurah kepada Nabi Muhammad SAW beserta keluarga, sahabat, tabiin, dan tabit-tabing hingga yaumul kiamat nanti.",
+   "harness_latency_s": null
+  },
+  "id-money": {
+   "text": "Langganan aplikasinya 9,9 per bulan sebelum pajak. Menurut saya, harga yang wajar untuk Indonesia sekitar Rp65.000.",
+   "harness_latency_s": null
+  },
+  "id-chat": {
+   "text": "Halo, sorry aku sudah sampai di stasiun. Kamu di mana? Kalau masih lama, aku tunggu di kafe dekat pintu keluar ya.",
+   "harness_latency_s": null
+  },
+  "id-france": {
+   "text": "Pengembangan aplikasi ini berasal dari Prancis. Dia mengatakan pembaruan berikutnya akan tersedia dalam bahasa Indonesia.",
+   "harness_latency_s": null
+  },
+  "id-long": {
+   "text": "Saya ingin menyampaikan beberapa hal penting untuk rapat besok. Pertama, laporan keuangan bulan ini harus selesai sebelum hari Jumat. Kedua, tim pemasaran perlu menyiapkan materi untuk peluncuran produk baru. Ketiga, kita harus memastikan semua anggota tim sudah membaca dokumen yang saya kirim kemarin. Kalau ada pertanyaan, silakan hubungi saya lewat pesan atau telepon. Terima kasih atas kerja kerasnya selama ini dan sampai jumpa besok pagi.",
+   "harness_latency_s": null
+  },
+  "id-thanks.ghost": {
+   "text": "Oke, nanti aku kabari lagi. Terima kasih ya.",
+   "harness_latency_s": null
+  },
+  "id-chat.ghost": {
+   "text": "Halo Sari, aku sudah sampai di stasiun. Kamu di mana? Kalau masih lama, aku tunggu di kafe dekat pintu keluar ya.",
+   "harness_latency_s": null
+  },
+  "en-chat.ghost": {
+   "text": "Hey Sam, I'm running about 10 minutes late. Can you order for both of us? I'll have the pasta. Thanks.",
+   "harness_latency_s": null
+  },
+  "silence0": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "silence1": {
+   "text": "Tu as raison, c'est ton devoir. Par contre, lui, ça ne m'agace pas.",
+   "harness_latency_s": null
+  },
+  "cv-id-00": {
+   "text": "Ia terlihat bosan saat kami bercinta. Hari ini cuacanya buruk. Guru itu tidak keberatan menjelaskan persoalan itu lagi. Ia dapat membaca kemampuan serta kekurangan lawan dengan baik.",
+   "harness_latency_s": null
+  },
+  "cv-id-01": {
+   "text": "Jual saja barang yang kamu punya. Tekadnya dalam menggapai mimpi patut diacungi jempol. Bahasa Indonesia menjadi bahasa yang hidup karena inklusivismenya. Setia sedang membaca buku.",
+   "harness_latency_s": null
+  },
+  "cv-id-02": {
+   "text": "Kamus itu tebal, berat, dan mahal. Pak Kopayasi tinggal di kota yang padat penduduk. Empat kata per baris. Tidak ada anak laki-laki di kelas yang lebih tinggi dari Bill.",
+   "harness_latency_s": null
+  },
+  "cv-id-03": {
+   "text": "Kami melaporkan pencurian itu kepada polisi. Pertanyaan bagus. Anak laki-lakiku lebih tinggi dariku. Ini di luar pertanyaan.",
+   "harness_latency_s": null
+  },
+  "cv-id-04": {
+   "text": "Saya marah. Kamu sudah sehat, kan? Dengan hasil yang demikian, stres sering kali menyapa ketika melihat jalanan macet di ibu kota.",
+   "harness_latency_s": null
+  },
+  "cv-id-05": {
+   "text": "Apakah kamu ingat apa yang dia katakan? Saya tidak pernah mendengar cerita menyeramkan sepanjang hidupku. Dia akan duduk di sini. Pelayan restoran ini kelihatannya sibuk.",
+   "harness_latency_s": null
+  },
+  "cv-id-06": {
+   "text": "Aku cinta kamu. Nampaknya ada masalah. Tunggu sebentar, saya akan cari tahu. Wanita mengubah dunia. Di perpustakaan, banyak rak buku berjejer.",
+   "harness_latency_s": null
+  },
+  "cv-id-07": {
+   "text": "Dia masih di Bau-Bau, Umur. Nasi goreng biasanya dijual oleh pedagang di waktu malam hari. Saya tidak suka cokelat. Mulai bulan depan, aku sudah tidak bekerja di perusahaan ini.",
+   "harness_latency_s": null
+  },
+  "cv-id-08": {
+   "text": "Ia menerbitkan informasi resmi hukum utama dari pemerintah nasional Prancis. Mobil biru kelak melewati jalan berlumpur dan membuat cipratan ke samping. Pemerintah Prancis dan Belgia akan menyerah. Dia menyelesaikan kalimatnya dengan tenang.",
+   "harness_latency_s": null
+  },
+  "cv-id-09": {
+   "text": "Mata dibalas mata, gigi dibalas gigi. Saya sangat tidak mengerti apa yang Anda bicarakan. Di dalam kamar ini ada banyak buku. Halo, Tom.",
+   "harness_latency_s": null
+  },
+  "en-chat": {
+   "text": "Hey Sam, I'm running about 10 minutes late. Can you order for both of us? I'll have the pasta. Thanks.",
+   "harness_latency_s": null
+  },
+  "fr-chat": {
+   "text": "Salut Camille, je suis en route pour Vaca. Je prends du pain en passant. On se retrouve à 19h devant le cinéma.",
+   "harness_latency_s": null
+  },
+  "num-fr-money": {
+   "text": "J'ai payé 2 345 678 € pour la maison, plus 1 250 € de frais, et il me reste 99,95 €.",
+   "harness_latency_s": null
+  },
+  "num-de-dates": {
+   "text": "Der Termin ist am Dienstag, den 15. Dezember 2026, um 14:30 Uhr. Das nächste Treffen findet am 1. Januar 2027 um 9:00 Uhr statt. Ich bin 1998 geboren.",
+   "harness_latency_s": null
+  },
+  "num-es-mix": {
+   "text": "Llámame al 612345678. La tasa es del 3,5%. Vendimos 1500 unidades. Tengo tres hijos y la Tierra tiene 7800 millones de habitantes.",
+   "harness_latency_s": null
+  },
+  "num-en-dates": {
+   "text": "The appointment is on Tuesday, December 15, 2026, at 2:30 p.m. The next meeting is on January 1, 2027, at 9:00 a.m. I was born in 1998.",
+   "harness_latency_s": null
+  },
+  "num-tr-money": {
+   "text": "Ev için 2.345.678 lira ödedim, artı 1.250 lira masraf ve elimde 99 lira 95 kuruş kaldı.",
+   "harness_latency_s": null
+  },
+  "su-233819": {
+   "text": "Sok asa ngagebeg tur waas lamun ngadangu musibah di Taman Topi.",
+   "harness_latency_s": null
+  },
+  "su-015007": {
+   "text": "Ayuna omset beli bisnis ningkat dugi ka 10 juta rupiah.",
+   "harness_latency_s": null
+  },
+  "su-343187": {
+   "text": "Saur juru tari, kagiatan Rebo Nyunda mangrupikeun kagiatan anu ngariksa jeung ngamumulé budaya Sunda.",
+   "harness_latency_s": null
+  },
+  "su-832421": {
+   "text": "Dina bulan Rajab taun 1888, seueur umat Islam nu ngalakonan ibadah umroh.",
+   "harness_latency_s": null
+  },
+  "jv-562373": {
+   "text": "Ngomong-ngomong, Intan tadinya mau beli kaos, tapi ternyata malah beli sisir.",
+   "harness_latency_s": null
+  },
+  "jv-584509": {
+   "text": "Rok cekak yang dikenakan Christina Aguilera tersingkap tertiup angin.",
+   "harness_latency_s": null
+  },
+  "jv-184364": {
+   "text": "Atalarik sudah dewasa dan bisa menata hidupnya sendiri.",
+   "harness_latency_s": null
+  },
+  "jv-721952": {
+   "text": "TV-nya tidak menyala. Sudah dua puluh lima menit saya nyalakan.",
+   "harness_latency_s": null
+  }
+ }
+}

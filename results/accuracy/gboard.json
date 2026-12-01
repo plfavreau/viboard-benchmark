@@ -1,0 +1,453 @@
+{
+ "app": "Gboard voice typing",
+ "version": "18.6.3",
+ "run": "extended run, keyboard language set per clip",
+ "dates": "2026-11-28 to 2026-11-29",
+ "note": "Gboard writes while you speak: harness latency is not meaningful.",
+ "clips": {
+  "sy-money": {
+   "text": "pada simulasi transaksi hari ini dana sebesar 5 triliun 900 miliar 5 50 juta rp5505 rp10.000 kemudian dana kedua sebesar 1 triliun 900 miliar 505 10.550.000 dan dana ketiga sebesar 2 triliun 99 0 miliar 950 juta 900.000 jadi totalnya lebih dari 5 triliun rupiah",
+   "harness_latency_s": 0.0
+  },
+  "sy-dates": {
+   "text": "laporan ini mencakup bulan November Desember dan Januari tahun 2020 6 saya tidak bisa datang hari Senin karena hujan deras dan jalanan banjir rapat berikutnya di jadwalkan tanggal 15 Desember 2020 6",
+   "harness_latency_s": 0.0
+  },
+  "sy-religion": {
+   "text": "puji syukur kita panjatkan kehadiran Allah subhanahu wa ta'ala yang telah memberikan rahmat dan inayahnya shalawat serta salam semoga tercurah kepada nabi Muhammad shallallahu alaihi wasallam beserta keluarga sahabat tabiin dan tabiin tabiin hingga yaumul yama",
+   "harness_latency_s": 0.0
+  },
+  "id-weather": {
+   "text": "pagi ini cuacanya mendung dan mulai gerimis kemarin di desa kami banjir jadi jalannya masih listen apakah cuacanya besok akan lebih baik",
+   "harness_latency_s": 0.0
+  },
+  "id-religion": {
+   "text": "puji syukur kita panjatkan kehadirat Allah subhanahu wa ta'ala yang telah melimpahkan rahmat dan inayah serta salam semoga tercurah kepada nabi Muhammad SAW beserta keluarga sahabat tabiin dan hingga yaumu kiamat nanti",
+   "harness_latency_s": 0.0
+  },
+  "id-money": {
+   "text": "langganan aplikasinya 9,9 bulan sebelum pajak menurut saya harga yang wajar untuk Indonesia sekitar",
+   "harness_latency_s": 0.0
+  },
+  "id-chat": {
+   "text": "halo sorry aku sudah sampai di stasiun Kamu di mana kalau masih lama aku tunggu di cafe dekat pintu keluar ya",
+   "harness_latency_s": 0.0
+  },
+  "id-france": {
+   "text": "pengembang aplikasi ini berasal dari Prancis dia bilang pembaruan berikutnya akan tersedia dalam bahasa Indonesia",
+   "harness_latency_s": 0.0
+  },
+  "id-long": {
+   "text": "Saya ingin menyampaikan beberapa hal penting untuk rapat besok pertama laporan keuangan bulan ini harus selesai sebelum hari Jumat kedua tim pemasaran perlu menyiapkan materi untuk peluncuran produk baru ketika kita harus mematikan semua anggota tim sudah membaca dokumen yang saya kirim kemarin kalau ada pertanyaan silahkan hubungi saya lewat pesan atau telepon terima kasih atas kerja kerasnya selama ini dan sampai jumpa besok pagi",
+   "harness_latency_s": 0.0
+  },
+  "id-thanks.ghost": {
+   "text": "Oke nanti aku kabari lagi terima kasih ya",
+   "harness_latency_s": 0.0
+  },
+  "id-chat.ghost": {
+   "text": "Sari aku sudah sampai di stasiun Kamu di mana kalau masih lama aku tunggu di cafe dekat pintu keluar ya",
+   "harness_latency_s": 0.0
+  },
+  "en-chat.ghost": {
+   "text": "running about 10 minutes late can you order for both of us I'll have the pasta thanks",
+   "harness_latency_s": 0.0
+  },
+  "silence0": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "silence1": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "cv-id-00": {
+   "text": "ya terlihat bosan saat kami bercinta hari ini cuacanya buruk guru itu tidak keberatan menjelaskan persoalan itu lagi iya dapat membaca kemampuan serta kekurangan lawan dengan baik",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-01": {
+   "text": "bahasa",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-02": {
+   "text": "berat dan mahal di kota yang orangnya banyak 4 kata berbaris tidak ada anak laki-laki di kelas yang lebih tinggi dari bin",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-03": {
+   "text": "kami melaporkan pencurian itu kepada polisi pertanyaan bagus adik laki-lakiku lebih tinggi dariku ini di luar pertanyaan",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-04": {
+   "text": "saya marah kamu sudah sehat kan dengan hasil yang demikian stres sering kali menyapa ketika melihat jalanan macet di ibukota",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-05": {
+   "text": "apakah kamu ingat apa yang dia katakan Saya tidak pernah mendengar cerita menyeramkan sepanjang hidupku dia akan duduk di sini pelayan restoran ini kelihatannya sibuk",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-06": {
+   "text": "aku cinta kamu eh nampaknya ada masalah kamu tunggu sebentar saya akan cari tahu wanita mengubah dunia di perpustakaan banyak rak buku berjajar",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-07": {
+   "text": "dia masih di bawah umur nasi goreng biasanya dijual oleh pedagang di waktu malam hari saya tidak suka coklat mulai bulan depan aku sudah tidak bekerja di perusahaan ini",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-08": {
+   "text": "melewati jalan berlumpur dan membuat cipratan ke samping pemerintah Prancis dan Belgia akan menyerah dia menyelesaikan kalimatnya dengan tenang",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-09": {
+   "text": "mata dibalas mata gigi dibalas gigi saya sangat tidak mengerti apa yang anda bicarakan di dalam kamar ini ada banyak buku halo Tom",
+   "harness_latency_s": 0.0
+  },
+  "en-chat": {
+   "text": "hey Sam running about 10 minutes late can you order for both of us aisle have the pasta thanks",
+   "harness_latency_s": 0.0
+  },
+  "fr-chat": {
+   "text": "salut Camille je suis en route tout va bien je prenne du pain en passant on se retrouve à 19 h devant le cinéma",
+   "harness_latency_s": 0.0
+  },
+  "num-fr-money": {
+   "text": "2345678 € pour la maison plus 1250 € de frais et il me reste 99 € 95",
+   "harness_latency_s": 0.0
+  },
+  "num-de-dates": {
+   "text": "um 14:30 Uhr das nächste Treffen findet am 1 Januar 2027 um 9 Uhr statt ich bin 1998 geboren",
+   "harness_latency_s": 0.0
+  },
+  "num-en-dates": {
+   "text": "December 15th 2026 at 2:30 p.m. the next meeting is on January 1st 2027 at 9 a.m. I was born in 1998",
+   "harness_latency_s": 0.0
+  },
+  "su-233819": {
+   "text": "sok asa ngagebeg tur waas lamun ngadangu musibah di taman topi",
+   "harness_latency_s": 0.0
+  },
+  "su-015007": {
+   "text": "ayeuna omset belibis ningkat dugi ka 10 juta rupiah",
+   "harness_latency_s": 0.0
+  },
+  "su-343187": {
+   "text": "saur cutari kagiatan rebo nyunda mangrupikeun kagiatan anu ngariksa jeung ngamumule budaya sund",
+   "harness_latency_s": 0.0
+  },
+  "su-832421": {
+   "text": "dina bulan raja taun sarebu salapan ratus salapan puluh dalapan seueur umat islam nu ngalakonan ibadah umrah",
+   "harness_latency_s": 0.0
+  },
+  "jv-562373": {
+   "text": "ngomonge intan arep tuku kaos lha kok jebule tuku jungkat",
+   "harness_latency_s": 0.0
+  },
+  "jv-584509": {
+   "text": "kristina akuilera nyekeli rock cekake sing keterak angin nggebes",
+   "harness_latency_s": 0.0
+  },
+  "jv-184364": {
+   "text": "atal ariksyah sampun dewasa lan saged nata urip e piyambak",
+   "harness_latency_s": 0.0
+  },
+  "jv-721952": {
+   "text": "tivinipun boten murup murup sampun selangkung menit kula panjer",
+   "harness_latency_s": 0.0
+  },
+  "cv-en-01": {
+   "text": "suppose can go to that gun he Dec",
+   "harness_latency_s": 0.0
+  },
+  "cv-en-02": {
+   "text": "Osman about district",
+   "harness_latency_s": 0.0
+  },
+  "cv-en-03": {
+   "text": "married with two children four giant baking sheets to refresh packet potatoes and deliver them until the old cars from the ladder can be guilty conscience",
+   "harness_latency_s": 0.0
+  },
+  "cv-en-04": {
+   "text": "I told you that your dream was a difficult one a prolific dramatist a number of Franklin's players have been produced professionally if my stepfather sold this old scripture he probably become a millionaire",
+   "harness_latency_s": 0.0
+  },
+  "cv-fr-00": {
+   "text": "oui trois fléaux majeurs s'abattent sur l'île de Bretagne le château fut construit ou à l'emplacement d'une ancienne ferme",
+   "harness_latency_s": 0.0
+  },
+  "cv-fr-03": {
+   "text": "weekend adopte également une philosophie de composants réutilisables une autre utilisation possible serait le mesurage constant des propriétés dynamiques de l'ionosphère c'est la plus grande de toutes les communautés du Canada",
+   "harness_latency_s": 0.0
+  },
+  "cv-de-01": {
+   "text": "das Konzert fand erneut in baltimor statt allerdings wohnt sie keine lösungsmöglichkeiten für die praktischen Probleme der Zeit während sie singen tanzen die Frauen",
+   "harness_latency_s": 0.0
+  },
+  "cv-de-02": {
+   "text": "wir führen eine höchst ungewöhnliche Debatte jeweils eines dieser ratsmitglieder wird als Vertreter für den Nationalrat gewählt die Infektion erfolgt hauptsächlich im Sommer und Herbst auf der Weide",
+   "harness_latency_s": 0.0
+  },
+  "cv-de-03": {
+   "text": "abhängig machen",
+   "harness_latency_s": 0.0
+  },
+  "cv-de-04": {
+   "text": "die Gemeinde liegt im Westerwald in einzugsbereich der westerwälder er",
+   "harness_latency_s": 0.0
+  },
+  "cv-it-00": {
+   "text": "questo perché le spese erano più alte rispetto ad altre leghe le volte che sorreggevano la cavia erano realizzate in opera cementizia la configurazione dei motori di trazione delle locomotiva e quindi permanentemente in serie parallelo",
+   "harness_latency_s": 0.0
+  },
+  "cv-it-01": {
+   "text": "per ridurre gli errori nei calcoli è preferibile una forma asimmetrica stazione di Porto San Giorgio",
+   "harness_latency_s": 0.0
+  },
+  "cv-it-02": {
+   "text": "hanno",
+   "harness_latency_s": 0.0
+  },
+  "cv-it-03": {
+   "text": "i maschi sono anche leggermente più grandi delle femmine il concilio aulico pensò che il Napoleone avrebbe attaccato di nuovo in Italia in breve tempo Carosone riuscì a farsi notare costruendosi un invidiabile bagaglio di esperienza",
+   "harness_latency_s": 0.0
+  },
+  "cv-it-04": {
+   "text": "la loro anatomia distintiva comprendeva ali lunghe coglie allungate eventi altamente specializzati femmina non carica sul suo peschereccio i due protagonisti e parte per il largo La città è capoluogo della Contea di petersburg",
+   "harness_latency_s": 0.0
+  },
+  "cv-pt-00": {
+   "text": "o pau de Shiva e deixado no buraco quem não fala Deus não come todos podem ajudar",
+   "harness_latency_s": 0.0
+  },
+  "cv-pt-01": {
+   "text": "em uma conta no Itaú mas usava seu cartão do Citibank Adalberto Aguiar sobrinho do Nascimento",
+   "harness_latency_s": 0.0
+  },
+  "cv-pt-02": {
+   "text": "ceará-mirim e eu vou construir coisas",
+   "harness_latency_s": 0.0
+  },
+  "cv-pt-04": {
+   "text": "em março uma furiosa em maio sua prima é uma juíza o sapateiro é um calçado mais pobre",
+   "harness_latency_s": 0.0
+  },
+  "cv-nl-00": {
+   "text": "ik zit nu en ik kan dus",
+   "harness_latency_s": 0.0
+  },
+  "cv-nl-02": {
+   "text": "op de eerste plaats klimaatverandering de sector vraagt zelfs met naderik om goede beroepschauffeurs",
+   "harness_latency_s": 0.0
+  },
+  "cv-pl-00": {
+   "text": "jak przyłapany na gorącym uczynku winowajca pański Bank raczej nie stoi frontem do klienta a potem przestaje się nawet za tym tęsknić",
+   "harness_latency_s": 0.0
+  },
+  "cv-pl-01": {
+   "text": "nie bardzo miłe sąsiedztwo pałac Branickich jest zabytkiem Wartą obejrzenia",
+   "harness_latency_s": 0.0
+  },
+  "cv-pl-02": {
+   "text": "oczywiście nie w chwili samego gimnastykowania się opowiedz mi całą historię wiadomości Ryszardzie wtrącił się bóg",
+   "harness_latency_s": 0.0
+  },
+  "cv-pl-03": {
+   "text": "jest godzina 4:20 uniwersytet politechnika pod szkołę wyższy",
+   "harness_latency_s": 0.0
+  },
+  "cv-pl-04": {
+   "text": "Wokulski otworzył okno pani Wąsowska była zirytowana Wokulskim sposobem od tego czasu poznaje się dzielnie w kierunku raz obranym",
+   "harness_latency_s": 0.0
+  },
+  "cv-tr-00": {
+   "text": "Bizans döneminde ise burası müstakil küçük bir kasaba durumundaydı Marksist doğal felsefesi büyük ölçüde incelendi",
+   "harness_latency_s": 0.0
+  },
+  "cv-tr-01": {
+   "text": "kafamdan neler nasıl bir şeyler geçiyor bir iş bu gece böyle karşılanmasının sebebi herhalde sadece geç gelmesi değildi",
+   "harness_latency_s": 0.0
+  },
+  "cv-tr-02": {
+   "text": "ülke belgeyi hazırlamaya başladı bile",
+   "harness_latency_s": 0.0
+  },
+  "cv-tr-03": {
+   "text": "misyonlar tam olarak belirlenmedi örneğin domuz eti fiyatları %10 arttı yine teknolojiye güvenip olanlara kayıtsız kalmak mümkün mü",
+   "harness_latency_s": 0.0
+  },
+  "cv-tr-04": {
+   "text": "bu yeni misafiri de doyurmak kendisine düşecekti bir bomba şimdi kendisini böyle Zar gibi yatakta hapseden",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-10": {
+   "text": "saya harus pergi ke sana",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-11": {
+   "text": "jangan membuatku tertawa destinasi favorit saya adalah alun-alun Yogyakarta bahasa gaul merupakan ragam bahasa yang erat kaitannya dengan anak muda",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-12": {
+   "text": "banyak orang meninggal dia akan menjadi dokter dalam 2 tahun saya menggunakan garpu ketika makan cake",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-13": {
+   "text": "Saya menulis nama dan alamat di formulir ini anak-anak suka menonton televisi Saya sudah kenyang terima kasih",
+   "harness_latency_s": 0.0
+  },
+  "fleurs-jv-00": {
+   "text": "dheweke duwe sikil kanti sisik lan jakarta dheweke ngentok lan mlaku kanggo rong sikil mburi rek",
+   "harness_latency_s": 0.0
+  },
+  "fleurs-jv-01": {
+   "text": "sekolah lapangan kui bageyan sing penting saka kelas biasane guru bakal nggawa siswa siswane menyang bangunan sing ora bisa diliwati bis",
+   "harness_latency_s": 0.0
+  },
+  "fleurs-jv-02": {
+   "text": "wiwitan gawe panganané saka srengéngé kanthi fotosintesis wit witan uga menehi iyo",
+   "harness_latency_s": 0.0
+  },
+  "fleurs-jv-03": {
+   "text": "sapa wae sing arep nyopir ana panggonan sing dhuwur utawa daerah gunung kudu nggatekake anane salju s utawa hawa sing anyep",
+   "harness_latency_s": 0.0
+  },
+  "slr-su-00": {
+   "text": "tessa kaunang olohok ningali bonnie wright keur diwawancara jeung rupert graves keur dipoto ku wartawan jadi olohok ningali mick jagger keur diwawancara",
+   "harness_latency_s": 0.0
+  },
+  "slr-su-01": {
+   "text": "keris meh lolok ning josh groban keur diwawancara olohok ningali aishwarya rai keur dipoto ku wartawan",
+   "harness_latency_s": 0.0
+  },
+  "slr-su-02": {
+   "text": "lesti andryani jeung jennifer aniston keur dipoto ku wartawan daratista jeung kathy griffin keur dipoto ku wartawan",
+   "harness_latency_s": 0.0
+  },
+  "slr-su-03": {
+   "text": "nabila syakieb olohok ningali vladimir putin keur diwawancara jeung magic keur dipoto ku wartawan",
+   "harness_latency_s": 0.0
+  },
+  "num-it-mix": {
+   "text": "chiamami al 347 1 2 3 4 5 6 7 il tasso è del 3,5% abbiamo venduto 1.500 pezzi ho tre figli e sulla terra vivono 7,8 miliardi di persone",
+   "harness_latency_s": 0.0
+  },
+  "num-pl-dates": {
+   "text": "urodziłem się w 1998 roku",
+   "harness_latency_s": 0.0
+  },
+  "num-en-money": {
+   "text": "345,678 dollars for the house plus 1,250 in fees and I have 99 dollars and 95 cents left",
+   "harness_latency_s": 0.0
+  },
+  "num-fr-dates": {
+   "text": "le rendez-vous est fixé au mardi 15 décembre 2026 à 14h30 la réunion suivante aura lieu le 1er janvier 2027 à 9h je suis né en 1998",
+   "harness_latency_s": 0.0
+  },
+  "num-de-mix": {
+   "text": "345 6789 Stück verkauft ich habe drei Kinder und auf der Erde leben 7,8 Milliarden Menschen",
+   "harness_latency_s": 0.0
+  },
+  "num-tr-dates": {
+   "text": "randevu 15 Aralık 2026 salı günü saat 14.30'da",
+   "harness_latency_s": 0.0
+  },
+  "idf-date-full": {
+   "text": "berapa evaluasi akan diadakan pada tanggal 27 bulan 11 2026 di kantor pusat",
+   "harness_latency_s": 0.0
+  },
+  "idf-date-my": {
+   "text": "kami menikah pada bulan 8 tahun 2019 di Bandung",
+   "harness_latency_s": 0.0
+  },
+  "idf-date-short": {
+   "text": "tolong kirim dokumennya sebelum tanggal 10 bulan 12 ya",
+   "harness_latency_s": 0.0
+  },
+  "idf-age-money": {
+   "text": "anak saya baru berumur 11 bulan dan susunya seharga 150.000 per kaleng",
+   "harness_latency_s": 0.0
+  },
+  "idf-relative": {
+   "text": "bulan depan kami mau liburan ke Bali selama 2 minggu karena bulan lalu terlalu sibuk",
+   "harness_latency_s": 0.0
+  },
+  "idf-hadirat": {
+   "text": "puji syukur kita panjatkan kehadirat Allah subhanahu wa ta'ala selawat serta salam semoga tercurah kepada nabi Muhammad beserta keluarga sahabat tabiin dan tabiin tabiin",
+   "harness_latency_s": 0.0
+  },
+  "num-es-mix": {
+   "text": "llámame al seis uno dos tres cuatro cinco seis siete ocho la tasa es del 3,5%. vendimos 1500 unidades tengo tres hijos y la Tierra tiene 7,800 millones de habitantes",
+   "harness_latency_s": 0.0
+  },
+  "num-tr-money": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "cv-en-00": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "cv-fr-01": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "cv-fr-02": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "cv-fr-04": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "cv-es-00": {
+   "text": "es la capital de este departamento este animal evidentemente prefería presas grandes y activas asalto al cine es una película donde cuatro jóvenes chata chalecos y sapo",
+   "harness_latency_s": 0.0
+  },
+  "cv-es-01": {
+   "text": "hay un monumento sobre su tumba sus diversas publicaciones han logrado un alto renombre en instituciones tanto nacionales como internacionales la mayoría de las masías tiene su fachada principal orientada hacia el sur",
+   "harness_latency_s": 0.0
+  },
+  "cv-es-02": {
+   "text": "al finalizar la temporada regresó a Palermo estudió ingeniería antes de convertirse en modelo la canción es una rumba",
+   "harness_latency_s": 0.0
+  },
+  "cv-es-03": {
+   "text": "los cultivos más importantes son los cítricos y hortalizas del edificio original solamente permanece la sala capitular donde se celebran las bodas actualmente la municipalidad y la catedral frente a frente testimonio en el sello del trazo hispánico",
+   "harness_latency_s": 0.0
+  },
+  "cv-es-04": {
+   "text": "la enfermedad del poeta se grabó al año siguiente en absoluta automática el software adquiere la información que necesitas sin ayuda externa su obispo actual es Jim Patrick y papá",
+   "harness_latency_s": 0.0
+  },
+  "cv-de-00": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "cv-pt-03": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "cv-nl-01": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "cv-nl-03": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "cv-nl-04": {
+   "text": "de peuter staat wat op elkaar augustus",
+   "harness_latency_s": 0.0
+  },
+  "num-nl-money": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "num-pt-money": {
+   "text": "",
+   "harness_latency_s": null
+  },
+  "num-es-money": {
+   "text": "pagué dos millones trescientos cuarenta y cinco mil 678 euros por la casa más 1250 euros de gastos y me quedan 99 euros con 95 céntimos",
+   "harness_latency_s": 0.0
+  }
+ }
+}

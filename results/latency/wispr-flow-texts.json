@@ -1,0 +1,149 @@
+{
+ "app": "Wispr Flow",
+ "version": "2.8.8",
+ "run": "latency session texts (35 clips)",
+ "dates": "2026-12-01",
+ "note": "harness_latency_s: coarse stop-to-last-change time read by the UI harness (about 1 s resolution); not comparable with results/latency.",
+ "clips": {
+  "sy-dates": {
+   "text": "Laporan ini mencakup bulan November, Desember, dan Januari tahun 2020. 6. Saya tidak bisa datang hari Senin karena hujan deras dan jalanan banjir. Rapat berikutnya dijadwalkan tanggal 15 Desember 2020. 6 ",
+   "harness_latency_s": 0.0
+  },
+  "sy-religion": {
+   "text": "Puji syukur kita panjatkan ke hadirat Allah Subhanahu Wa Ta'ala yang telah memberikan rahmat dan inayahnya. Shalawat serta salam semoga tercurah kepada Nabi Muhammad SAW beserta keluarga, sahabat, tabi'in, dan tabi'it tabi'in hingga Yaumul Qiyamah. ",
+   "harness_latency_s": 2.183
+  },
+  "id-weather": {
+   "text": "Pagi ini cuacanya mendung dan mulai gerimis. Kemarin di desa kami banjir, jadi jalannya masih licin. Apakah cuacanya besok akan lebih baik? ",
+   "harness_latency_s": 0.0
+  },
+  "id-religion": {
+   "text": "Puji syukur kita panjatkan ke hadirat Allah SWT yang telah melimpahkan rahmat dan inayah-Nya. Selawat serta salam semoga tercurah kepada Nabi Muhammad SAW beserta keluarga, sahabat, tabi'in, dan tabiut tabi'in hingga Yaumul Qiyamah nanti. ",
+   "harness_latency_s": 2.183
+  },
+  "id-money": {
+   "text": "Langganan aplikasinya 9,9 per bulan sebelum pajak. Menurut saya harga yang wajar untuk Indonesia sekitar Rp65.000. ",
+   "harness_latency_s": 0.0
+  },
+  "id-long": {
+   "text": "Saya ingin menyampaikan beberapa hal penting untuk rapat besok: 1. Laporan keuangan bulan ini harus selesai sebelum hari Jumat. 2. Tim pemasaran perlu menyiapkan materi untuk peluncuran produk baru. 3. Kita harus memastikan semua anggota tim sudah membaca dokumen yang saya kirim kemarin.   Kalau ada pertanyaan silakan hubungi saya lewat pesan atau telepon. Terima kasih atas kerja kerasnya selama ini dan sampai jumpa besok pagi. ",
+   "harness_latency_s": 1.681
+  },
+  "cv-id-01": {
+   "text": "Jual saja barang yang kamu punya. Tekadnya dalam menggapai mimpi patut diacungi jempol. Bahasa Indonesia menjadi bahasa yang hidup karena inklusivismenya. Setia sedang membaca buku. ",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-05": {
+   "text": "Apakah kamu ingat apa yang dia katakan? Saya tidak pernah mendengar cerita menyeramkan sepanjang hidupku. Dia akan duduk di sini. Pelayan restoran ini kelihatannya sibuk. ",
+   "harness_latency_s": 1.421
+  },
+  "en-chat": {
+   "text": "Hey Sam, running about 10 minutes late. Can you order for both of us? I'll have the pasta, thanks. ",
+   "harness_latency_s": 0.0
+  },
+  "num-en-dates": {
+   "text": "The appointment is on Tuesday, December 15, 2026, at 2:30 pm. The next meeting is on January 1, 2027, at 9 am. I was born in 1998. ",
+   "harness_latency_s": 0.0
+  },
+  "su-015007": {
+   "text": "Ayeuna omset Bli Bizz ningkat dugi ka Rp10 juta. ",
+   "harness_latency_s": 1.912
+  },
+  "su-343187": {
+   "text": "Saur Cut Tari, kagiatan Rebo Nyunda mangrupikeun kagiatan anu ngariksa jeung ngamumule budaya Sunda. ",
+   "harness_latency_s": 2.704
+  },
+  "jv-562373": {
+   "text": "Ngomonge, Intan arep tuku kaos lha, kok jebule tuku jungkat. ",
+   "harness_latency_s": 1.521
+  },
+  "jv-584509": {
+   "text": "Christina Aguilera nyekeli rok cekake sing keterak angin ngebes. ",
+   "harness_latency_s": 1.543
+  },
+  "jv-721952": {
+   "text": "Tivinipun mboten murup-murup, sampun selangkung menit, kula panjer. ",
+   "harness_latency_s": 1.958
+  },
+  "cv-fr-00": {
+   "text": "Puis trois fléaux majeurs s'abattent sur l'île de Bretagne. En tant qu'économiste il publie également de nombreux travaux et des articles. Le château fut construit à l'emplacement d'une ancienne ferme. ",
+   "harness_latency_s": 1.355
+  },
+  "cv-fr-01": {
+   "text": "Elle est inspirée des traditions du roman historique, de l'épopée et du poème descriptif. Cette doctrine est une conséquence directe du conflit entre la Russie et la Géorgie. Cet hôpital, situé à Cayssiols, est un établissement de psychiatrie. ",
+   "harness_latency_s": 0.0
+  },
+  "cv-es-03": {
+   "text": "Los cultivos más importantes son los cítricos y hortalizas. Del edificio original solamente permanece la sala capitular, donde se celebran las bodas actualmente. La municipalidad y la catedral, frente a frente, testimonian el sello del trazo hispánico. ",
+   "harness_latency_s": 1.684
+  },
+  "cv-de-01": {
+   "text": "Das Konzert fand erneut in Baltimore statt. Allerdings bot sie keine Lösungsmöglichkeiten für die praktischen Probleme der Zeit. Während sie singen, tanzen die Frauen. ",
+   "harness_latency_s": 2.291
+  },
+  "cv-de-04": {
+   "text": "Die Gemeinde liegt im Westerwald im Einzugsbereich der Westerwälder Seenplatte. Dadurch fällt die Förderung des Ende Juli aus. Weitere Straßenverbindungen bestehen mit Mutz und Nosrohr. ",
+   "harness_latency_s": 0.0
+  },
+  "cv-pt-02": {
+   "text": "Ceará Mirim, volte em breve e eu vou construir coisas. ",
+   "harness_latency_s": 0.0
+  },
+  "cv-nl-02": {
+   "text": "Zo eenvoudig is het beeld nu ook weer niet. Op de eerste plaats: klimaatverandering. De sector vraagt zelfs met nadruk om goede beroepschauffeurs. ",
+   "harness_latency_s": 1.582
+  },
+  "cv-pl-02": {
+   "text": "Nie wstydź się. Ja też nie bardzo umiem, oczywiście nie w chwili samego gimnastykowania się. „Opowiedz im całą historię, mości Ryszardzie” – wtrącił się Puk. ",
+   "harness_latency_s": 2.35
+  },
+  "cv-pl-03": {
+   "text": "„Nas, bo ja córki nie mam” - krzyknął Konrad, tracąc cierpliwość. Jest godzina 4:20. Uniwersytet, Politechnika to szkoły wyższe. ",
+   "harness_latency_s": 2.134
+  },
+  "cv-tr-02": {
+   "text": "Sırp siyasiler tepki göstermekte gecikmediler. Kabaşi mahkemeye saygısızlıkla suçlandı. Ülke belgeyi hazırlamaya başladı bile. ",
+   "harness_latency_s": 1.726
+  },
+  "cv-tr-04": {
+   "text": "Bu yeni misafiri de doyurmak kendisine düşecekti. Bir bomba! Şimdi kendisini böyle zar gibi yatakta hapseden pis hastalığa sövüp sayıyordu. ",
+   "harness_latency_s": 0.0
+  },
+  "cv-id-10": {
+   "text": "Hari ini tidak dingin. Saya harus pergi ke sana demi ayah saya. Peter jatuh cinta dengan gadis itu. ",
+   "harness_latency_s": 1.397
+  },
+  "cv-id-11": {
+   "text": "Jangan membuatku tertawa. Destinasi favorit saya adalah Alun-alun Yogyakarta. Bahasa gaul merupakan ragam bahasa yang erat kaitannya dengan anak muda. ",
+   "harness_latency_s": 1.687
+  },
+  "fleurs-jv-00": {
+   "text": "Dheweke duwe sikil kanthi sisik lan cakar. Dheweke ngendhog lan mlaku nganggo rong sikil mburi kaya T. Rex. ",
+   "harness_latency_s": 2.811
+  },
+  "fleurs-jv-01": {
+   "text": "Sekolah lapangan kuwi bageyan sing penting saka kelas. Biasane guru bakal nggawa siswa-siswane menyang bangunan sing ora bisa diliwati bis. ",
+   "harness_latency_s": 1.653
+  },
+  "slr-su-03": {
+   "text": "Nabila Syakib olohok ningali Vladimir Putin keur diwawancara. Muhammad Kautsar Hikmat jeung Magic keur dipoto ku wartawan. Poppy Sovia jeung David Bowie keur dipoto ku wartawan. ",
+   "harness_latency_s": 3.201
+  },
+  "num-pt-money": {
+   "text": "Paguei 2.345.678 € pela casa, mais 1.250 € de despesas, e restam-me 99,95 €. ",
+   "harness_latency_s": 0.0
+  },
+  "num-fr-dates": {
+   "text": "Le rendez-vous est fixé au mardi 15 décembre 2026 à 14 h 30. La réunion suivante aura lieu le 1er janvier 2027 à 9 h. Je suis né en 1998. ",
+   "harness_latency_s": 2.092
+  },
+  "idf-date-my": {
+   "text": "Kami menikah pada bulan 8 tahun 2019 di Bandung. ",
+   "harness_latency_s": 1.722
+  },
+  "idf-relative": {
+   "text": "Bulan depan kami mau liburan ke Bali selama dua minggu karena bulan lalu terlalu sibuk. ",
+   "harness_latency_s": 2.148
+  }
+ }
+}
