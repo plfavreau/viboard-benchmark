@@ -59,7 +59,8 @@ class Reproduction(unittest.TestCase):
         out = subprocess.run([sys.executable, os.path.join(ROOT, 'scoring', 'rescore.py')], capture_output=True, text=True, check=True).stdout
         for line in ['| viboard-run1 | 107 | 5.3 [3.8, 7.1] | 11.3 [9.2, 13.7] | 67 / 70 |',
                      '| wispr-flow | 107 | 6.1 [4.3, 8.1] | 13.7 [11.0, 16.8] | 62 / 70 |',
-                     '| wispr-flow | 107 | +0.8 [-1.3, +3.1] | +2.4 [-0.5, +5.3] |',
+                     '| viboard-2.5.3 | 107 | 4.9 [3.6, 6.4] | 10.1 [8.2, 12.2] | 65 / 70 |',
+                     '| wispr-flow | 107 | +1.2 [-0.7, +3.3] | +3.6 [+0.9, +6.3] |',
                      '| Viboard 2.5.2 | 0.26 [0.15, 0.43] (n=35) | 1.43 | 77% |',
                      'median = +1.10 s, 95% CI [+0.83, +1.23]']:
             self.assertIn(line, out)

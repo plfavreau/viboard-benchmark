@@ -29,16 +29,17 @@ Full write-up, method and discussion: **[pilou.org/viboard/benchmark](https://pi
 
 | App | WER % [95% CI] | Formatted WER % | Numbers right |
 |---|---|---|---|
-| Viboard 2.5.0 | 5.3 [3.8, 7.1] | 11.3 | 67 / 70 |
+| Viboard 2.5.3 (2026-12-03) | 4.9 [3.6, 6.4] | 10.1 | 65 / 70 |
 | Wispr Flow 2.8.8 | 6.1 [4.3, 8.1] | 13.7 | 62 / 70 |
 | Spokenly 1.0.8 (56 clips) | 9.5 [6.1, 13.6] | 16.5 | 38 / 45 |
 | Typeless 2.14.0 | 10.5 [7.2, 14.4] | 15.7 | 64 / 70 |
 | Gboard voice typing 18.6.3 | 35.7 [29.2, 42.6] | 53.3 | 32 / 70 |
 
-- Viboard and Wispr Flow are **tied** on accuracy (paired difference +0.8 points, 95% CI -1.3 to +3.1).
+- Viboard and Wispr Flow are **tied** on WER (paired difference +1.2 points, 95% CI -0.7 to +3.3); on formatted
+  WER, Viboard 2.5.3 made fewer errors in its single pass (+3.6 points, 95% CI +0.9 to +6.3).
 - Typeless, Spokenly and Gboard made more errors on this corpus (intervals exclude 0).
-- Latency, same session, 35 clips: Viboard 2.5.2 median **0.26 s**, Wispr Flow **1.36 s**; about one
-  Viboard dictation in four still takes 0.7 to 3 s.
+- Latency, same session, 35 clips: Viboard 2.5.2 median **0.26 s**, Wispr Flow **1.36 s**. Viboard 2.5.3 on
+  all 107 clips (app log, stop tap to inserted text): median 0.19 s, p90 1.48 s, 79% under 1 s.
 
 <p align="center"><img src="figures/latency.svg" width="520" alt="Stop-to-text latency per clip, Viboard 2.5.2 and Wispr Flow"></p>
 

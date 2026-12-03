@@ -2,7 +2,7 @@
 """Re-score every app from results/ and print the tables of the article.
 
   python3 scoring/rescore.py                 # accuracy on the 107 scored clips + paired comparisons + latency
-  python3 scoring/rescore.py --base viboard-run1 --results results/accuracy
+  python3 scoring/rescore.py --base viboard-2.5.3 --results results/accuracy
   python3 scoring/rescore.py --add my-app.json   # score your own run (same format as results/accuracy/*.json)
 """
 import argparse
@@ -27,7 +27,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--manifest', default=os.path.join(ROOT, 'data', 'manifest.json'))
     ap.add_argument('--results', default=os.path.join(ROOT, 'results', 'accuracy'))
-    ap.add_argument('--base', default='viboard-run1')
+    ap.add_argument('--base', default='viboard-2.5.3')
     ap.add_argument('--add', nargs='*', default=[])
     a = ap.parse_args()
 
