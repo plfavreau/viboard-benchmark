@@ -1,0 +1,21 @@
+name: Suggest better settings for an app
+description: An app was set up badly, or a setting would give it a fairer result.
+title: "Settings: "
+body:
+  - type: input
+    id: app
+    attributes:
+      label: App and version
+    validations:
+      required: true
+  - type: textarea
+    id: setting
+    attributes:
+      label: Which setting, and where is it in the app?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What should change in the results?
+      description: Clip ids help. Say whether the setting is the default for new users, and whether you work on the app.

@@ -1,7 +1,7 @@
 {
  "app": "Viboard",
  "version": "2.5.3",
- "run": "current version, single pass",
+ "run": "single pass",
  "dates": "2026-12-03",
  "note": "harness_latency_s: coarse stop-to-last-change time read by the UI harness (about 1 s resolution); not comparable with results/latency. app_log_latency_s: stop tap to text inserted, from the app's own log on the phone.",
  "clips": {

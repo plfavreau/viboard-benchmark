@@ -1,0 +1,22 @@
+name: Report a mistake
+description: A wrong number, reference text, license, label or step.
+title: "Mistake: "
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: File, table or clip id (for example cv-en-01), or the section of the article.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: How to check it
+      description: A command, a source, or what you hear in the clip. Native speakers correcting a reference text are very welcome.

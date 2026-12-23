@@ -1,0 +1,35 @@
+# Changelog
+
+Dates are when the change was published here. Result sets are tagged, so a number you quoted can be found again.
+
+## 2026-12-23
+
+No new measurement. The headline numbers are the ones of 2026-12-03.
+
+- README: measured version and current store version are now listed separately, with the Viboard changes
+  since 2.5.3 that could affect results.
+- Added `scoring/tables.py` and `results/TABLES.md`: the article's tables by subset, language, clip set,
+  numbers and first 39 clips, the app-log latency and the clock-free latency check can now be rebuilt
+  from the raw outputs. Before, `rescore.py` only covered the overall table, the paired
+  comparisons and the video latency.
+- Added `scoring/validate.py`, which checks result files, the manifest and the audio files.
+- Added `results/README.md`: which file is which version and pass. `viboard-run1` and `viboard-run2` are 2.5.0.
+- Corrected `DATA_LICENSES.md`: the 5 English Common Voice clips join sentences from three speakers, not one.
+  The manifest already said so.
+- Corrected the label of `viboard-2.5.3.json`, which called itself the "current version".
+- PROCEDURE: added what went wrong in my own runs (multilingual keyboards, a hint text read as
+  output, another app coming to the front) and the setup fields to record.
+- Added automatic checks on every push and pull request, a contributing guide, issue forms and a roadmap.
+
+## 2026-12-03 ([results-2026-12-03](https://github.com/plfavreau/viboard-benchmark/releases/tag/results-2026-12-03))
+
+- Added one full pass of Viboard 2.5.3: WER 4.9, formatted WER 10.1, 65 of 70 numbers. It replaces 2.5.0
+  (5.3, 11.3, 67 of 70) in the headline table and is the new baseline of the paired comparisons.
+- Wispr Flow: still a tie on WER. On formatted WER the difference went from a tie (+2.4 [-0.5, +5.3]) to more
+  errors than Viboard (+3.6 [+0.9, +6.3]), on a single Viboard pass.
+- The other apps were not run again.
+
+## 2026-12-01 ([results-2026-12-01](https://github.com/plfavreau/viboard-benchmark/releases/tag/results-2026-12-01))
+
+- First publication: 111 clips, raw outputs of nine apps, scoring, procedure, and the same-session latency
+  comparison of Viboard 2.5.2 and Wispr Flow 2.8.8.

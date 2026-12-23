@@ -25,12 +25,14 @@ plays audio, taps the screen and reads a text field will do.
 
 ## 2. Prepare each app
 
-1. Install the app from the Play Store, latest version. Write down the version number.
+1. Install the latest version from the Play Store (or F-Droid if the app is only there). Write down the
+   version number and where it came from.
 2. Keep default settings. Create an account only if the app requires one. Note the tier (free, trial, paid).
 3. Grant the microphone permission and whatever the app needs to type into other apps (keyboard or
    accessibility service), following the app's own onboarding.
 4. If the app needs a language choice, set the language of each clip before playing it, and write
-   down that you did.
+   down that you did. On Gboard, turn off multilingual typing: with several languages on, it can listen in
+   the wrong one.
 5. Open one plain text field (a notes app or a blank text box) that does not autocorrect. Use the same
    field for every app.
 
@@ -43,12 +45,16 @@ For every app, for every clip in manifest order:
 3. Play the clip on the speaker. Wait for it to finish, including its trailing silence.
 4. Tap stop (for apps that stop by themselves, do nothing).
 5. Wait until the text stops changing (poll the field; give up after about 60 s).
-6. Read the field and save the exact text under the clip id. Save `""` if nothing was inserted.
+6. Read the field and save the exact text under the clip id. Save `""` if nothing was inserted. Some fields
+   return their grey hint text when they are empty: that is not output.
 7. If the run itself failed (a popup covered the keyboard, the field lost focus, a usage limit was
    hit), fix the cause and retry the clip once. Record the reason. An app's own empty result is not
    retried twice: it is scored as empty.
 8. Save results in the format of `results/accuracy/*.json`
-   (`{"app", "version", "run", "dates", "note", "clips": {id: {"text": ...}}}`).
+   (`{"app", "version", "run", "dates", "note", "clips": {id: {"text": ...}}}`), and add the setup fields
+   listed in [CONTRIBUTING.md](CONTRIBUTING.md): tier, install source, phone, Android version, settings, audio.
+9. If you use a script, make it stop after two clips in a row with no text and look at the phone.
+   In one of my runs another app came to the front and every clip after that was lost and had to be redone.
 
 Rules:
 
@@ -77,6 +83,7 @@ about a second and hides sub-second differences.
 ## 5. Score
 
 ```bash
+python3 scoring/validate.py --submission path/to/my-app.json
 python3 scoring/rescore.py --add path/to/my-app.json
 python3 -m unittest discover -s scoring/tests
 ```

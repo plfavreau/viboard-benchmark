@@ -1,0 +1,31 @@
+name: Add an app
+description: Suggest an Android dictation app, or say that you ran one.
+title: "Add: "
+body:
+  - type: input
+    id: app
+    attributes:
+      label: App and link
+      description: Name, and its Google Play or F-Droid page.
+    validations:
+      required: true
+  - type: dropdown
+    id: ran
+    attributes:
+      label: Did you run the clips?
+      options:
+        - No, I suggest it for a future run
+        - Yes, I have a result file
+        - I plan to run it
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: What a tester should know
+      description: Free allowance, languages, account needed, how it starts and stops. Say if you work on the app.
+  - type: textarea
+    id: results
+    attributes:
+      label: Your results
+      description: If you ran it, attach the JSON or open a pull request (see CONTRIBUTING.md). No personal data please.
