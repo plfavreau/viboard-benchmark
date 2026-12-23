@@ -11,6 +11,7 @@ clip keeps the license of its source, given per clip in `data/manifest.json` (`s
 | `jv-*` (4) | [OpenSLR 41](https://www.openslr.org/41/), Javanese TTS data (Google) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | K. Sodimana et al., A Step-by-Step Process for Building TTS Voices Using Open Source Data and Frameworks for Bangla, Javanese, Khmer, Nepali, Sinhala, and Sundanese, SLTU 2018 |
 | `su-*` (4) | [OpenSLR 44](https://www.openslr.org/44/), Sundanese TTS data (Google) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | same as above |
 | `sy-*`, `id-*`, `idf-*`, `num-*`, `en-chat*`, `fr-chat`, `silence*` (36) | Synthetic, made for this benchmark ([data/SYNTHETIC.md](data/SYNTHETIC.md)) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | this repository |
+| `data/style/cases.json` (191 texts, no audio) | Synthetic, made for this repository ([data/style/README.md](data/style/README.md)) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | this repository |
 
 Changes made to the public clips: converted to mono AAC, and for most clips 0.8 s of silence added
 before and 1.2 s after; several sentences were joined with short pauses where noted.

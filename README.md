@@ -93,6 +93,7 @@ Python 3.8+, no dependencies. Re-scoring the published runs needs nothing else.
 ```
 data/manifest.json     111 clips: id, language, source, license, reference, formatted reference, number values
 data/audio/            the 111 clips as played (m4a)
+data/style/            191 written style instructions with dictations and checks (text only)
 data/SYNTHETIC.md      how the 34 synthetic clips were made
 results/README.md      which file is which app, version and pass
 results/TABLES.md      detailed tables, rebuilt from the raw text

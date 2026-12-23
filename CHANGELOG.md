@@ -21,6 +21,11 @@ No new measurement. The headline numbers are the ones of 2026-12-03.
   output, another app coming to the front) and the setup fields to record.
 - Added automatic checks on every push and pull request, a contributing guide, issue forms and a roadmap.
 
+## Unreleased
+
+- Added `data/style/`: 191 synthetic dictations with written style instructions and automatic checks, and
+  `scoring/style_check.py` to run them. No results: this is a test set only.
+
 ## 2026-12-03 ([results-2026-12-03](https://github.com/plfavreau/viboard-benchmark/releases/tag/results-2026-12-03))
 
 - Added one full pass of Viboard 2.5.3: WER 4.9, formatted WER 10.1, 65 of 70 numbers. It replaces 2.5.0
