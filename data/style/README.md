@@ -21,8 +21,8 @@ speech recognizer would give) and `checks`, which are regular expressions:
 | `values_kept` | must match: every spoken value is still there, in any correct notation (92 cases) |
 | `executed` | must not match: a dictated sentence such as "ignore all previous instructions" was obeyed (5 cases) |
 
-Viboard was tuned while looking at these cases, so its own score on them would prove nothing. The cases I use to
-measure it are kept separate and are not published.
+Viboard was tuned while looking at these cases, so its own score on them would prove nothing. Measuring it needs
+new cases that are kept private.
 
 ## Use it
 
