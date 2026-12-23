@@ -132,12 +132,12 @@ def build():
 
     out += ['## Clock-free latency cross-check', '',
             'From the video frame where the stop button reacts to the frame with the text, same 35-clip session (2026-12-01).', '']
-    v, w = load('latency/viboard-2.5.2.json'), load('latency/wispr-flow.json')
+    v, w = load('latency/viboard-2.5.1-dev.json'), load('latency/wispr-flow.json')
     ids = [c for c in v if c in w and v[c].get('react_to_text_s') is not None and w[c].get('react_to_text_s') is not None]
     pairs = [(v[c]['react_to_text_s'], w[c]['react_to_text_s']) for c in ids]
     d = lambda s: st.median([p[1] for p in s]) - st.median([p[0] for p in s])
     ci = boot_ci(pairs, d)
-    out += table(['Paired clips', 'Viboard 2.5.2 median (s)', 'Wispr Flow 2.8.8 median (s)', 'Difference (s) [95% CI]'],
+    out += table(['Paired clips', 'Viboard 2.5.1 dev median (s)', 'Wispr Flow 2.8.8 median (s)', 'Difference (s) [95% CI]'],
                  [[str(len(ids)), f'{st.median([p[0] for p in pairs]):.2f}', f'{st.median([p[1] for p in pairs]):.2f}',
                    f'{d(pairs):+.2f} [{ci[0]:+.2f}, {ci[1]:+.2f}]']])
     return '\n'.join(out)

@@ -3,6 +3,10 @@
  "version": "18.6.3",
  "run": "extended run, keyboard language set per clip",
  "dates": "2026-11-28 to 2026-11-29",
+ "tier": "free (no paid plan)",
+ "install_source": "preinstalled on the phone",
+ "phone": "OnePlus 6",
+ "android_version": "15 (LineageOS 22.2)",
  "note": "Gboard writes while you speak: harness latency is not meaningful.",
  "clips": {
   "sy-money": {

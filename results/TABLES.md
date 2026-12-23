@@ -86,6 +86,6 @@ measurement; the comparison with Wispr Flow is the video session in `rescore.py`
 
 From the video frame where the stop button reacts to the frame with the text, same 35-clip session (2026-12-01).
 
-| Paired clips | Viboard 2.5.2 median (s) | Wispr Flow 2.8.8 median (s) | Difference (s) [95% CI] |
+| Paired clips | Viboard 2.5.1 dev median (s) | Wispr Flow 2.8.8 median (s) | Difference (s) [95% CI] |
 |---|---|---|---|
 | 35 | 0.20 | 1.07 | +0.88 [+0.66, +1.11] |
