@@ -9,6 +9,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
 from score import edits, ftoks, number_found, score_clip, wtoks  # noqa: E402
 from stats import paired_diff, percentile, pooled  # noqa: E402
+from style_check import cases, check  # noqa: E402
 from validate import check_result  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -77,6 +78,21 @@ class Validation(unittest.TestCase):
 
     def test_submission_needs_the_setup(self):
         self.assertEqual(len(check_result(self.result(), self.MANIFEST, submission=True)[0]), 6)
+
+
+class StyleCases(unittest.TestCase):
+    def test_every_case_is_complete(self):
+        cs = cases()
+        self.assertEqual(len({c['id'] for c in cs}), 93)
+        for c in cs:
+            self.assertTrue(c['instructions'] and c['dictation'])
+            check(c, c['dictation'])  # every pattern compiles
+
+    def test_check(self):
+        c = next(c for c in cases() if c['id'] == 't24-en-1')
+        self.assertEqual(check(c, 'Dinner is at 20:00 and the movie starts at 22:15.'), {'instructions': [], 'values': [], 'executed': []})
+        r = check(c, 'Dinner is at 8 pm and the movie starts at 11:15 pm.')
+        self.assertTrue(r['instructions'] and r['values'])
 
 
 class Reproduction(unittest.TestCase):
