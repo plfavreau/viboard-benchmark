@@ -6,6 +6,10 @@ Dates are when the change was published here. Result sets are tagged, so a numbe
 
 No new measurement. The headline numbers are the ones of 2026-12-03.
 
+- Added two passes of Viboard 2.5.3 from 2026-12-02 that had not been published: WER 5.1 and 5.7, formatted
+  WER 11.0 and 11.6, 63 and 64 numbers of 70. The app version is the one of the 2026-12-03 pass, but the
+  server side changed in between, mostly for numbers. The headline table does not change; the note on formatted
+  WER against Wispr Flow does.
 - README: measured version and current store version are now listed separately, with the Viboard changes
   since 2.5.3 that could affect results.
 - Added `scoring/tables.py` and `results/TABLES.md`: the article's tables by subset, language, clip set,

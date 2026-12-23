@@ -62,7 +62,10 @@ What was published when is in the [changelog](CHANGELOG.md), and what is missing
 | Gboard voice typing 18.6.3 | 35.7 [29.2, 42.6] | 53.3 | 32 / 70 |
 
 - Viboard and Wispr Flow are **tied** on WER (paired difference +1.2 points, 95% CI -0.7 to +3.3); on formatted
-  WER, Viboard 2.5.3 made fewer errors in its single pass (+3.6 points, 95% CI +0.9 to +6.3).
+  WER, Viboard 2.5.3 made fewer errors in the pass above (+3.6 points, 95% CI +0.9 to +6.3).
+- That formatted WER lead is **likely, not settled**. Two passes of the same app version one day earlier, with an
+  earlier version of my server, gave Viboard 11.0 and 11.6 (63 and 64 numbers of 70): +2.7 points
+  [+0.1, +5.5] and +2.1 [-0.7, +4.9], the second one a tie. WER was 5.1 and 5.7, a tie both times.
 - Typeless, Spokenly and Gboard made more errors on this corpus (intervals exclude 0).
 - By language, clip set, numbers, and four more apps on the first 39 clips: [results/TABLES.md](results/TABLES.md).
 - Latency, same session, 35 clips: Viboard 2.5.2 median **0.26 s**, Wispr Flow **1.36 s**. Viboard 2.5.3 on

@@ -8,6 +8,7 @@ Raw text and timings, one file per app and pass. Nothing was edited: scoring doe
 | File | App and version | Dates | What it is |
 |---|---|---|---|
 | `viboard-2.5.3.json` | Viboard 2.5.3 | 2026-12-03 | One pass, used in the headline table. The 2 excluded English clips were not played |
+| `viboard-2.5.3-dec2-run1.json`, `-run2.json` | Viboard 2.5.3 | 2026-12-02 | Two passes on the day before, same app version, earlier server version |
 | `viboard-2.5.2-run1.json`, `-run2.json` | Viboard 2.5.2 | 2026-12-01 | Two passes after audio started being sent while you speak |
 | `viboard-run1.json`, `viboard-run2.json` | Viboard 2.5.0 | 2026-11-28 | Two passes, used in the first published table |
 | `wispr-flow.json` | Wispr Flow 2.8.8 | 2026-11-27 to 28 | First run (39 clips) plus the 72 clips added the next day |
