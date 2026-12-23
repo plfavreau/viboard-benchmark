@@ -3,6 +3,10 @@
  "version": "2.8.8",
  "run": "extended run",
  "dates": "2026-11-27 to 2026-11-28",
+ "tier": "free",
+ "install_source": "Google Play",
+ "phone": "OnePlus 6",
+ "android_version": "15 (LineageOS 22.2)",
  "note": "harness_latency_s: coarse stop-to-last-change time read by the UI harness (about 1 s resolution); not comparable with results/latency.",
  "clips": {
   "en-chat": {

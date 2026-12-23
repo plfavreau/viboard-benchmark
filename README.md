@@ -49,6 +49,22 @@ What was published when is in the [changelog](CHANGELOG.md), and what is missing
 107 scored clips, 12 languages, 2,403 words: real voices from Common Voice, FLEURS and OpenSLR
 (73 clips) plus synthetic clips for numbers and formats (34 clips).
 
+## Test conditions
+
+The apps did not all run on the same kind of plan. **I do not know whether this changed the results.**
+
+| App | Version | Installed from | Plan during the test |
+|---|---|---|---|
+| Viboard, accuracy | 2.5.3 | development build, installed directly | Pro, granted for the test |
+| Viboard, latency comparison | 2.5.1 development build, with the audio streaming released in 2.5.2 | installed directly | Pro, granted for the test |
+| Wispr Flow | 2.8.8 | Google Play | free, three accounts because of the weekly word limit |
+| Typeless | 2.14.0 | Google Play | the Pro trial that starts automatically with a new account |
+| Spokenly | 1.0.8 | Google Play | free, until its allowance ran out after 56 clips |
+| Gboard | 18.6.3 | preinstalled on the phone | free, no paid plan |
+
+One phone for all of them: a OnePlus 6 with LineageOS 22.2 (Android 15). The four apps of the smaller set are in
+[results/README.md](results/README.md).
+
 ## Headline results
 
 <p align="center"><img src="figures/wer.svg" width="520" alt="WER and formatted WER per app with 95% confidence intervals"></p>
@@ -66,12 +82,12 @@ What was published when is in the [changelog](CHANGELOG.md), and what is missing
 - That formatted WER lead is **likely, not settled**. Two passes of the same app version one day earlier, with an
   earlier version of my server, gave Viboard 11.0 and 11.6 (63 and 64 numbers of 70): +2.7 points
   [+0.1, +5.5] and +2.1 [-0.7, +4.9], the second one a tie. WER was 5.1 and 5.7, a tie both times.
-- Typeless, Spokenly and Gboard made more errors on this corpus (intervals exclude 0).
+- Typeless, Spokenly and Gboard made more errors than Viboard on this corpus (intervals exclude 0).
 - By language, clip set, numbers, and four more apps on the first 39 clips: [results/TABLES.md](results/TABLES.md).
-- Latency, same session, 35 clips: Viboard 2.5.2 median **0.26 s**, Wispr Flow **1.36 s**. Viboard 2.5.3 on
+- Latency, same session, 35 clips: Viboard 2.5.1 (development build) median **0.26 s**, Wispr Flow **1.36 s**. Viboard 2.5.3 on
   all 107 clips (app log, stop tap to inserted text): median 0.19 s, p90 1.48 s, 79% under 1 s.
 
-<p align="center"><img src="figures/latency.svg" width="520" alt="Stop-to-text latency per clip, Viboard 2.5.2 and Wispr Flow"></p>
+<p align="center"><img src="figures/latency.svg" width="520" alt="Stop-to-text latency per clip, Viboard 2.5.1 development build and Wispr Flow"></p>
 
 ## Reproduce in 4 steps
 

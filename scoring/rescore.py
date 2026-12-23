@@ -81,7 +81,7 @@ def latency(clips):
     import statistics as st
     from stats import percentile
     dur = {c['id']: c['duration_s'] for c in clips}
-    files = [('Viboard 2.5.2', 'viboard-2.5.2.json'), ('Wispr Flow 2.8.8', 'wispr-flow.json')]
+    files = [('Viboard 2.5.1 dev', 'viboard-2.5.1-dev.json'), ('Wispr Flow 2.8.8', 'wispr-flow.json')]
     D = {}
     for name, f in files:
         p = os.path.join(ROOT, 'results', 'latency', f)

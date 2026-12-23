@@ -1,8 +1,12 @@
 {
  "app": "Viboard",
- "version": "2.5.2",
+ "version": "2.5.1",
  "run": "same-session latency study, alternating order",
  "dates": "2026-12-01",
+ "tier": "Pro, granted for the test",
+ "install_source": "development build, installed directly",
+ "phone": "OnePlus 6",
+ "android_version": "15 (LineageOS 22.2)",
  "note": "stop_to_text_s: stop tap to first video frame with the text (screen recording, status-bar seconds clock). react_to_text_s: clock-free cross-check, frame where the stop button reacts to frame with the text.",
  "clips": {
   "sy-dates": {

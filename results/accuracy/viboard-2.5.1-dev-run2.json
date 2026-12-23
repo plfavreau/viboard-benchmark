@@ -1,21 +1,25 @@
 {
  "app": "Viboard",
- "version": "2.5.2",
- "run": "accuracy check after the streaming change",
+ "version": "2.5.1",
+ "run": "accuracy check, repeat pass",
  "dates": "2026-12-01",
+ "tier": "Pro, granted for the test",
+ "install_source": "development build, installed directly",
+ "phone": "OnePlus 6",
+ "android_version": "15 (LineageOS 22.2)",
  "note": "harness_latency_s: coarse stop-to-last-change time read by the UI harness (about 1 s resolution); not comparable with results/latency.",
  "clips": {
   "sy-money": {
    "text": "Pada simulasi transaksi hari ini, dana sebesar Rp5.900.550.550.000, kemudian dana kedua sebesar Rp1.900.550.550.000. Dan dana ketiga sebesar Rp2.990.950.950.050. Jadi, totalnya lebih dari Rp5.000.000.000.000",
-   "harness_latency_s": 3.701
+   "harness_latency_s": 3.377
   },
   "sy-dates": {
    "text": "Laporan ini mencakup bulan November, Desember, dan Januari tahun 2026. Saya tidak bisa datang hari Senin karena hujan deras dan jalanan banjir. Rapat berikutnya dijadwalkan tanggal 15 Desember 2026",
-   "harness_latency_s": 0.0
+   "harness_latency_s": 2.41
   },
   "sy-religion": {
    "text": "Puji syukur kita panjatkan ke hadirat Allah Subhanahu wa Ta'ala yang telah memberikan rahmat dan inayahnya, shalawat serta salam semoga tercurah kepada Nabi Muhammad SAW beserta keluarga, sahabat, tabi'in, dan tabi'it tabi'in hingga yaumul kiamah.",
-   "harness_latency_s": 2.022
+   "harness_latency_s": 2.081
   },
   "id-weather": {
    "text": "Pagi ini cuacanya mendung dan mulai gerimis. Kemarin di desa kami banjir, jadi jalannya masih licin. Apakah cuacanya besok akan lebih baik",
@@ -23,10 +27,10 @@
   },
   "id-religion": {
    "text": "Puji syukur kita panjatkan ke hadirat Allah Subhanahu wa Ta'ala yang telah melimpahkan rahmat dan inayah-Nya. Selawat serta salam semoga tercurah kepada Nabi Muhammad SAW beserta keluarga, sahabat, tabi'in, dan tabi'it tabi'in hingga yaumul kiamah nanti.",
-   "harness_latency_s": 3.348
+   "harness_latency_s": 0.0
   },
   "id-money": {
-   "text": "Langganan aplikasinya 9,9 per bulan sebelum pajak. Menurut saya, harga yang wajar untuk Indonesia sekitar Rp65.000",
+   "text": "Langganan aplikasinya 9,99 per bulan sebelum pajak. Menurut saya, harga yang wajar untuk Indonesia sekitar Rp65.000.",
    "harness_latency_s": 0.0
   },
   "id-chat": {
@@ -39,19 +43,19 @@
   },
   "id-long": {
    "text": "Saya ingin menyampaikan beberapa hal penting untuk rapat besok. Pertama, laporan keuangan bulan ini harus selesai sebelum hari Jumat. Kedua, tim pemasaran perlu menyiapkan materi untuk peluncuran produk baru. Ketiga, kita harus memastikan semua anggota tim sudah membaca dokumen yang saya kirim kemarin. Kalau ada pertanyaan, silakan hubungi saya lewat pesan atau telepon. Terima kasih atas kerja kerasnya selama ini dan sampai jumpa besok pagi",
-   "harness_latency_s": 2.114
+   "harness_latency_s": 0.0
   },
   "id-thanks.ghost": {
    "text": "Oke, nanti aku kabari lagi. Terima kasih ya",
-   "harness_latency_s": 2.365
+   "harness_latency_s": 2.43
   },
   "id-chat.ghost": {
    "text": "Halo, Sari. Aku sudah sampai di stasiun. Kamu di mana? Kalau masih lama, aku tunggu di kafe dekat pintu keluar ya",
-   "harness_latency_s": 0.0
+   "harness_latency_s": 1.706
   },
   "en-chat.ghost": {
    "text": "Hey Sam, running about 10 minutes late. Can you order for both of us? I'll have the pasta, thanks",
-   "harness_latency_s": 2.319
+   "harness_latency_s": 0.0
   },
   "silence0": {
    "text": "",
@@ -62,7 +66,7 @@
    "harness_latency_s": null
   },
   "cv-id-00": {
-   "text": "Dia terlihat bosan saat kami bercinta. Hari ini cuacanya buruk. Guru itu tidak keberatan menjelaskan persoalan itu lagi. Ia dapat membaca kemampuan serta kekurangan lawan dengan baik",
+   "text": "Dia terlihat bosan saat kami bercinta. Hari ini cuacanya buruk. Guru itu tidak keberatan menjelaskan persoalan itu lagi. Ia dapat membaca kemampuan serta kekurangan lawan dengan baik.",
    "harness_latency_s": 0.0
   },
   "cv-id-01": {
@@ -74,11 +78,11 @@
    "harness_latency_s": 0.0
   },
   "cv-id-03": {
-   "text": "Kami melaporkan pencurian itu kepada polisi. Pertanyaan bagus. Adik laki-lakiku lebih tinggi dariku. Ini di luar pertanyaan.",
+   "text": "Kami melaporkan pencurian itu kepada polisi. Pertanyaan bagus. Adik laki-lakiku lebih tinggi dariku. Ini di luar pertanyaan",
    "harness_latency_s": 0.0
   },
   "cv-id-04": {
-   "text": "Saya marah. Kamu sudah sehat, kan? Dengan hasil yang demikian, stres sering kali menyapa ketika melihat jalanan macet di ibu kota",
+   "text": "Saya marah. Kamu sudah sehat, kan? Dengan hasil yang demikian, stres sering kali menyapa ketika melihat jalanan macet di ibu kota.",
    "harness_latency_s": 0.0
   },
   "cv-id-05": {
@@ -94,12 +98,12 @@
    "harness_latency_s": 0.0
   },
   "cv-id-08": {
-   "text": "Ia menerbitkan informasi resmi hukum utama dari Pemerintah Nasional Prancis. Mobil biru gelap melewati jalan berlumpur dan membuat cipratan ke samping. Pemerintah Prancis dan Belgia akan menyerah. Dia menyelesaikan kalimatnya dengan tenang",
-   "harness_latency_s": 1.844
+   "text": "Ia menerbitkan informasi resmi hukum utama dari Pemerintah Nasional Prancis. Mobil biru gelap melewati jalan berlumpur dan membuat cipratan ke samping. Pemerintah Prancis dan Belgia akan menyerah. Dia menyelesaikan kalimatnya dengan tenang.",
+   "harness_latency_s": 0.0
   },
   "cv-id-09": {
    "text": "Mata dibalas mata, gigi dibalas gigi. Saya sangat tidak mengerti apa yang Anda bicarakan. Di dalam kamar ini ada banyak buku. Halo, Tom",
-   "harness_latency_s": 1.786
+   "harness_latency_s": 0.0
   },
   "en-chat": {
    "text": "Hey Sam, running about 10 minutes late. Can you order for both of us? I'll have the pasta, thanks",
@@ -114,12 +118,12 @@
    "harness_latency_s": 0.0
   },
   "num-de-dates": {
-   "text": "Der Termin ist am Dienstag, den 15. Dezember 2026 um 14:30 Uhr. Das nächste Treffen findet am 1. Januar 2027 um 9:00 Uhr statt. Ich bin 1998 geboren",
+   "text": "Der Termin ist am Dienstag, den 15. Dezember 2026 um 14:30 Uhr. Das nächste Treffen findet am 1. Januar 2027 um 9:00 Uhr statt. Ich bin 1998 geboren.",
    "harness_latency_s": 0.0
   },
   "num-es-mix": {
    "text": "Llámame al 612-345-678. La tasa es del 3,5%. Vendimos 1500 unidades. Tengo 3 hijos y la Tierra tiene 7800 millones de habitantes",
-   "harness_latency_s": 0.0
+   "harness_latency_s": 1.781
   },
   "num-en-dates": {
    "text": "The appointment is on Tuesday, December 15th, 2026 at 14:30. The next meeting is on January 1st, 2027 at 9:00 AM. I was born in 1998.",
@@ -146,11 +150,11 @@
    "harness_latency_s": 0.0
   },
   "jv-562373": {
-   "text": "Ngomongé Intan arep tuku kaos lha kok jebulé tuku jungkat",
+   "text": "Ngomonge Intan arep tuku kaos, lha kok jebule tuku jungkat.",
    "harness_latency_s": 0.0
   },
   "jv-584509": {
-   "text": "Christina Aguilera nyekeli rok cekake sing keterak angin nggebes",
+   "text": "Christina Aguilera nyekeli rok cekake sing keterak angin ngebes",
    "harness_latency_s": 0.0
   },
   "jv-184364": {
@@ -158,11 +162,11 @@
    "harness_latency_s": 0.0
   },
   "jv-721952": {
-   "text": "Tivinipun mboten murup-murup, sampun selangkung menit kula panjer",
+   "text": "Tifinipun boten murob-murob sampun selangkung menit kala panjer.",
    "harness_latency_s": 0.0
   },
   "cv-en-00": {
-   "text": "Pampalio refers to a tendency to stonemal. They formed heaps that are visible a mile and a half away. The Romans were defeated, but it seems that losses were severe for both sides",
+   "text": "Pampalio refers to a convincing astronomer. They formed heaps that are visible a mile and a half away. The Romans were defeated, but it seems that losses were severe for both sides.",
    "harness_latency_s": 0.0
   },
   "cv-en-01": {
@@ -170,7 +174,7 @@
    "harness_latency_s": 0.0
   },
   "cv-en-02": {
-   "text": "It is located in Lohara Taluka in Osmanabad district",
+   "text": "Wellnowango It is located in Lohara Taluka in Osmanabad district",
    "harness_latency_s": 0.0
   },
   "cv-en-03": {
@@ -186,7 +190,7 @@
    "harness_latency_s": 0.0
   },
   "cv-fr-01": {
-   "text": "Elle est inspirée des traditions du roman historique, de l'épopée et du poème descriptif. Cette doctrine est une conséquence directe du conflit entre la Russie et la Géorgie. Cet hôpital, situé à Kessiold, est un établissement de psychiatrie.",
+   "text": "Elle est inspirée des traditions du roman historique, de l'épopée et du poème descriptif. Cette doctrine est une conséquence directe du conflit entre la Russie et la Géorgie. Cet hôpital, situé à Kessiol, est un établissement de psychiatrie.",
    "harness_latency_s": 0.0
   },
   "cv-fr-02": {
@@ -198,7 +202,7 @@
    "harness_latency_s": 0.0
   },
   "cv-fr-04": {
-   "text": "Il est alors intégré au département des Bouches-de-l'Hebb. « C'est imprudent », murmura la vieille dame. La brasserie est ensuite rachetée par la famille De Vits.",
+   "text": "Il est alors intégré au département des Bouches-de-Lèbe. C'est imprudent, murmura la vieille dame. La brasserie est ensuite rachetée par la famille De Vits",
    "harness_latency_s": 0.0
   },
   "cv-es-00": {
@@ -214,7 +218,7 @@
    "harness_latency_s": 0.0
   },
   "cv-es-03": {
-   "text": "Los cultivos más importantes son los cítricos y hortalizas. Del edificio original solamente permanece la sala capitular, donde se celebran las bodas actualmente. La municipalidad y la catedral frente a frente testimonian el sello del trazo hispánico",
+   "text": "Los cultivos más importantes son los cítricos y hortalizas. Del edificio original solamente permanece la sala capitular, donde se celebran las bodas actualmente. La municipalidad y la catedral frente a frente testimonian el sello del trazo hispánico.",
    "harness_latency_s": 0.0
   },
   "cv-es-04": {
@@ -226,7 +230,7 @@
    "harness_latency_s": 0.0
   },
   "cv-de-01": {
-   "text": "Das Konzert fand erneut in Baltimore statt. Allerdings bot sie keine Lösungsmöglichkeiten für die praktischen Probleme der Zeit. Während sie singen, tanzen die Frauen.",
+   "text": "Das Konzert fand erneut in Baltimore statt. Allerdings bot sie keine Lösungsmöglichkeiten für die praktischen Probleme der Zeit. Während sie singen, tanzen die Frauen",
    "harness_latency_s": 0.0
   },
   "cv-de-02": {
@@ -238,7 +242,7 @@
    "harness_latency_s": 0.0
   },
   "cv-de-04": {
-   "text": "Die Gemeinde liegt im Westerwald im Einzugsbereich der Westerwälder Seenplatte. Dadurch fällt die Förderung bis Ende Juli aus. Weitere Straßenverbindungen bestehen mit Muff und Nosroa",
+   "text": "Die Gemeinde liegt im Westerwald im Einzugsbereich der Westerwälder Seenplatte. Dadurch gilt die Förderung bis Ende Juli aus. Weitere Straßenverbindungen bestehen mit Muff und Noosroa.",
    "harness_latency_s": 0.0
   },
   "cv-it-00": {
@@ -250,20 +254,20 @@
    "harness_latency_s": 0.0
   },
   "cv-it-02": {
-   "text": "Per tale motivo, questo salone venne ribattezzato \"Sala del Tricolore\". Hanno sede a Roma. Daniel Ortega ha negato le accuse",
-   "harness_latency_s": 2.393
+   "text": "Per tale motivo, questo salone venne ribattezzato \"Sala del Tricolore\". Hanno sede a Roma. Daniel Ortega ha negato le accuse.",
+   "harness_latency_s": 0.0
   },
   "cv-it-03": {
    "text": "I maschi sono anche leggermente più grandi delle femmine. Il Concilio Aulico pensò che Napoleone avrebbe attaccato di nuovo in Italia. In breve tempo Carosone riuscì a farsi notare, costruendosi un invidiabile bagaglio di esperienze",
    "harness_latency_s": 0.0
   },
   "cv-it-04": {
-   "text": "La loro anatomia distintiva comprendeva ali lunghe, colli allungati e denti altamente specializzati. Ferdinand carica sul suo peschereccio i due protagonisti e parte per il largo. La città è capoluogo della contea di Peterburg",
+   "text": "La loro anatomia distintiva comprendeva ali lunghe, colli allungati e denti altamente specializzati. Ferdinand carica sul suo peschereccio i due protagonisti e parte per il largo. La città è capoluogo della contea di Peterburg.",
    "harness_latency_s": 0.0
   },
   "cv-pt-00": {
    "text": "O pau de Shiva é deixado no buraco. Quem não fala, Deus não come. Todos podem ajudar",
-   "harness_latency_s": 2.646
+   "harness_latency_s": 2.284
   },
   "cv-pt-01": {
    "text": "Felipe tinha uma conta no Itaú, mas usava seu cartão do Citibank. Adalberto Aguiar, sobrinho Aurí do Nascimento",
@@ -298,7 +302,7 @@
    "harness_latency_s": 0.0
   },
   "cv-nl-04": {
-   "text": "De peuter stapelde de blokken op elkaar. Augustus zou weliswaar vroeg over kunnen zijn. Vanuit de cockpit tuurde hij over het voorbijvliegende landschap",
+   "text": "De peuter stapelde de blokken op elkaar. \"Augustus zou wel eens vroeg over kunnen zijn.\" Vanuit de cockpit tuurde hij over het voorbijvliegende landschap.",
    "harness_latency_s": 0.0
   },
   "cv-pl-00": {
@@ -306,23 +310,23 @@
    "harness_latency_s": 0.0
   },
   "cv-pl-01": {
-   "text": "Po chwili do pokoju weszła jakaś Chinka. Nie bardzo miłe sąsiedztwo. Pałac Branickich jest zabytkiem wartym obejrzenia",
+   "text": "Po chwili do pokoju weszła jakaś Chinka. Nie bardzo miłe sąsiedztwo. Pałac Branickich jest zabytkiem wartym obejrzenia.",
    "harness_latency_s": 0.0
   },
   "cv-pl-02": {
-   "text": "Nie wstydź się, ja też nie bardzo umiem. Oczywiście nie w chwili samego gimnastykowania się. Opowiedz im całą historię, mości Ryszardzie – wtrącił się Puk.",
-   "harness_latency_s": 2.255
+   "text": "Nie wstydź się, ja też nie bardzo umiem. Oczywiście nie w chwili samego gimnastykowania się. Opowiedz im całą historię, mości Ryszardzie, wtrącił się puk.",
+   "harness_latency_s": 0.0
   },
   "cv-pl-03": {
-   "text": "Dla zboja córki nie mam! – krzyknął Konrad, tracąc cierpliwość. Jest godzina 4:20. Uniwersytet, Politechnika to szkoły wyższe.",
+   "text": "Zas, bo ja córki nie mam! – krzyknął Konrad, tracąc cierpliwość. Jest godzina 4:20. Uniwersytet, Politechnika to szkoły wyższe",
    "harness_latency_s": 0.0
   },
   "cv-pl-04": {
-   "text": "Wokulski otworzył okno. Pani Wąsowska była zirytowana. Wokulski posępniał. Od tego czasu posunąłem się dzielnie w kierunku raz obranym",
+   "text": "Wokulski otworzył okno",
    "harness_latency_s": 0.0
   },
   "cv-tr-00": {
-   "text": "Bizans döneminde ise burası müstahkem küçük bir kasaba durumundaydı. Marksist doğa felsefesi büyük ölçüde incelendi. Nevşehir, testi kebabının hazırlığı geleneksel bilginin ustalık ile nesiller boyu aktarılması ile oluşmuştur",
+   "text": "Bizans döneminde ise burası müstahkem küçük bir kasaba durumundaydı. Marksist doğa felsefesi büyük ölçüde incelendi. Nevşehir testi kebabının hazırlığı geleneksel bilginin ustalık ile nesiller boyu aktarılması ile oluşmuştur.",
    "harness_latency_s": 0.0
   },
   "cv-tr-01": {
@@ -338,15 +342,15 @@
    "harness_latency_s": 0.0
   },
   "cv-tr-04": {
-   "text": "Bu yeni misafiri de doyurmak kendisine düşecekti. Bir bomba. Şimdi kendisini böyle zar gibi yatakta hapseden pis hastalığa sövüp sayıyordu",
+   "text": "Bu yeni misafiri de doyurmak kendisine düşecekti. Bir bomba. Şimdi kendisini böyle zar gibi yatakta hapseden pis hastalığa sövüp sayıyordu.",
    "harness_latency_s": 0.0
   },
   "cv-id-10": {
-   "text": "\"Hari ini tidak dingin. Saya harus pergi ke sana demi ayah saya.\" Peter jatuh cinta dengan gadis itu",
+   "text": "\"Hari ini tidak dingin. Saya harus pergi ke sana demi ayah saya.\" Peter jatuh cinta dengan gadis itu.",
    "harness_latency_s": 0.0
   },
   "cv-id-11": {
-   "text": "Jangan membuatku tertawa. Destinasi favorit saya adalah Alun-Alun Yogyakarta. Bahasa gaul merupakan ragam bahasa yang erat kaitannya dengan anak muda",
+   "text": "Jangan membuatku tertawa. Destinasi favorit saya adalah Alun-alun Yogyakarta. Bahasa gaul merupakan ragam bahasa yang erat kaitannya dengan anak muda.",
    "harness_latency_s": 0.0
   },
   "cv-id-12": {
@@ -354,7 +358,7 @@
    "harness_latency_s": 0.0
   },
   "cv-id-13": {
-   "text": "Saya menulis nama dan alamat di formulir ini. Anak-anak suka menonton televisi. Saya sudah kenyang. Terima kasih",
+   "text": "Saya menulis nama dan alamat di formulir ini. Anak-anak suka menonton televisi. Saya sudah kenyang, terima kasih",
    "harness_latency_s": 0.0
   },
   "fleurs-jv-00": {
@@ -362,7 +366,7 @@
    "harness_latency_s": 0.0
   },
   "fleurs-jv-01": {
-   "text": "Sekolah lapangan kuwi bageyan sing penting saka kelas. Biasane guru bakal nggawa siswa-siswane menyang bangunan sing ora bisa diliwati bis",
+   "text": "Sekolah lapangan kuwi bagean sing penting saka kelas. Biasane guru bakal nggawa siswa-siswane menyang bangunan sing ora bisa diliwati bis",
    "harness_latency_s": 0.0
   },
   "fleurs-jv-02": {
@@ -378,24 +382,24 @@
    "harness_latency_s": 0.0
   },
   "slr-su-01": {
-   "text": "Virnie Ismail olohok ningali Josh Corban keur diwawancara. Rektivianto Yuwono olohok ningali Aishwarya Rai keur diwawancara. Iszur Muchtar olohok ningali Vicky Zhao keur diwawancara",
+   "text": "Virnie Ismail olohok ningali Josh Corban keur diwawancara. Rektivianto Yuwono olohok ningali Aishwarya Rai keur diwawancara. Iszur Muchtar olohok ningali Vicky Zao keur diwawancara",
    "harness_latency_s": 0.0
   },
   "slr-su-02": {
-   "text": "Lesti Andryani jeung Jennifer Aniston keur dipoto ku wartawan. Raline Shah hoyong apal Mesjid Nabawi. Inul Daratista jeung Kathy Griffin keur dipoto ku wartawan",
+   "text": "Lesti Andryani jeung Jennifer Aniston keur dipoto ku wartawan. Raline Shah hoyong apal Mesjid Nabawi. Inul Daratista jeung Katie Christine keur dipoto ku wartawan",
    "harness_latency_s": 0.0
   },
   "slr-su-03": {
-   "text": "Nabila Syakib olohok ningali Vladimir Putin keur diwawancara. Muhammad Kautsar Hikmat jeung Magic keur dipoto ku wartawan. Poppy Sovia jeung David Bowie keur dipoto ku wartawan",
+   "text": "Nabila Syakieb olohok ningali Vladimir Putin keur diwawancara. Muhammad Kautsar Hikmat jeung Magic keur dipoto ku wartawan. Poppy Sovia jeung David Bowie keur dipoto ku wartawan",
    "harness_latency_s": 0.0
   },
   "num-it-mix": {
-   "text": "Chiamami al 347 1234567. Il tasso è del 3,5%. Abbiamo venduto 1500 pezzi. Ho 3 figli e sulla Terra vivono 7,8 miliardi di persone.",
+   "text": "Chiamami al 347 1234567. Il tasso è del 3,5%. Abbiamo venduto 1.500 pezzi. Ho 3 figli e sulla Terra vivono 7,8 miliardi di persone",
    "harness_latency_s": 0.0
   },
   "num-nl-money": {
    "text": "Ik heb 2.345.678 euro voor het huis betaald, plus 1.250 euro kosten, en ik heb nog 99,95 euro over.",
-   "harness_latency_s": 0.0
+   "harness_latency_s": 2.576
   },
   "num-pl-dates": {
    "text": "Wizyta jest we wtorek 15 grudnia 2026 roku o 14:30. Następne spotkanie będzie 1 stycznia 2027 roku o 9:00. Urodziłem się w 1998 roku",
@@ -406,15 +410,15 @@
    "harness_latency_s": 0.0
   },
   "num-en-money": {
-   "text": "I paid $2,345,678 for the house, plus $1,250 in fees, and I have $99.95 left.",
+   "text": "I paid $2,345,678 for the house, plus $1,250 in fees, and I have $99.95 left",
    "harness_latency_s": 0.0
   },
   "num-fr-dates": {
    "text": "Le rendez-vous est fixé au mardi 15 décembre 2026 à 14:30. La réunion suivante aura lieu le 1er janvier 2027 à 9:00. Je suis né en 1998.",
-   "harness_latency_s": 2.125
+   "harness_latency_s": 0.0
   },
   "num-de-mix": {
-   "text": "Ruf mich an unter 0172 345 6789. Der Zinssatz liegt bei 3,5 %. Wir haben 1.500 Stück verkauft. Ich habe drei Kinder und auf der Erde leben 7,8 Milliarden Menschen",
+   "text": "Ruf mich an unter 0172 345 6789. Der Zinssatz liegt bei 3,5 %. Wir haben 1.500 Stück verkauft. Ich habe drei Kinder und auf der Erde leben 7,8 Milliarden Menschen.",
    "harness_latency_s": 0.0
   },
   "num-es-money": {
@@ -422,16 +426,16 @@
    "harness_latency_s": 0.0
   },
   "num-tr-dates": {
-   "text": "Randevu 15 Aralık 2026 Salı günü saat 14.30'da. Bir sonraki toplantı 1 Ocak 2027 saat 09.00'da. 1998'de doğdun",
+   "text": "Randevu 15 Aralık 2026 Salı günü saat 14.30'da. Bir sonraki toplantı 1 Ocak 2027 saat 09.00'da. 1998'de doğdum",
    "harness_latency_s": 0.0
   },
   "idf-date-full": {
-   "text": "Rapat evaluasi akan diadakan pada tanggal 27 November 2026 di kantor pusat.",
-   "harness_latency_s": 3.507
+   "text": "Rapat evaluasi akan diadakan pada tanggal 27 November 2026 di kantor pusat",
+   "harness_latency_s": 3.646
   },
   "idf-date-my": {
    "text": "Kami menikah pada bulan Agustus 2019 di Bandung",
-   "harness_latency_s": 0.0
+   "harness_latency_s": 2.012
   },
   "idf-date-short": {
    "text": "Tolong kirim dokumennya sebelum tanggal 10 Desember, ya",
@@ -446,7 +450,7 @@
    "harness_latency_s": 0.0
   },
   "idf-hadirat": {
-   "text": "Puji syukur kita panjatkan ke hadirat Allah Subhanahu wa Ta'ala. Selawat serta salam semoga tercurah kepada Nabi Muhammad beserta keluarga, sahabat, tabi'in, dan tabi'it tabi'in.",
+   "text": "Puji syukur kita panjatkan ke hadirat Allah Subhanahu wa Ta'ala. Selawat serta salam semoga tercurah kepada Nabi Muhammad, beserta keluarga, sahabat, tabi'in, dan tabi'it tabi'in",
    "harness_latency_s": 0.0
   }
  }

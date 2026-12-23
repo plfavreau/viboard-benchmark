@@ -10,6 +10,11 @@ No new measurement. The headline numbers are the ones of 2026-12-03.
   WER 11.0 and 11.6, 63 and 64 numbers of 70. The app version is the one of the 2026-12-03 pass, but the
   server side changed in between, mostly for numbers. The headline table does not change; the note on formatted
   WER against Wispr Flow does.
+- Test conditions are now stated for each app: Viboard ran as a development build with Pro, Typeless on its automatic
+  Pro trial, the others on free plans. This was not said before. The result files carry the same fields.
+- Corrected the version of the streaming runs of 2026-12-01 from 2.5.2 to 2.5.1. The phone reported 2.5.1: it was a
+  development build that already had the streaming released in 2.5.2. The files are renamed
+  (`viboard-2.5.2*` to `viboard-2.5.1-dev*`), the numbers are the same.
 - README: measured version and current store version are now listed separately, with the Viboard changes
   since 2.5.3 that could affect results.
 - Added `scoring/tables.py` and `results/TABLES.md`: the article's tables by subset, language, clip set,
@@ -36,4 +41,4 @@ No new measurement. The headline numbers are the ones of 2026-12-03.
 ## 2026-12-01 ([results-2026-12-01](https://github.com/plfavreau/viboard-benchmark/releases/tag/results-2026-12-01))
 
 - First publication: 111 clips, raw outputs of nine apps, scoring, procedure, and the same-session latency
-  comparison of Viboard 2.5.2 and Wispr Flow 2.8.8.
+  comparison of Viboard and Wispr Flow 2.8.8. The Viboard build was labelled 2.5.2 there; it was a 2.5.1 development build.

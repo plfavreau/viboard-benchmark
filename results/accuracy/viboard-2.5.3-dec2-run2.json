@@ -3,6 +3,10 @@
  "version": "2.5.3",
  "run": "second of two passes on the day before viboard-2.5.3.json, same app version, earlier server version",
  "dates": "2026-12-02",
+ "tier": "Pro, granted for the test",
+ "install_source": "development build, installed directly",
+ "phone": "OnePlus 6",
+ "android_version": "15 (LineageOS 22.2)",
  "note": "harness_latency_s: coarse stop-to-last-change time read by the UI harness (about 1 s resolution); not comparable with results/latency. Two clips (cv-en-02, which is not scored, and cv-en-03) were run again after a harness failure.",
  "clips": {
   "sy-money": {
