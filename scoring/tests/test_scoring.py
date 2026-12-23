@@ -9,6 +9,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
 from score import edits, ftoks, number_found, score_clip, wtoks  # noqa: E402
 from stats import paired_diff, percentile, pooled  # noqa: E402
+from validate import check_result  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(HERE))
 
@@ -54,7 +55,37 @@ class Statistics(unittest.TestCase):
         self.assertAlmostEqual(percentile([1, 2, 3, 4, 5], .9), 4.6)
 
 
+class Validation(unittest.TestCase):
+    MANIFEST = [{'id': 'a', 'scored': True}, {'id': 'b', 'scored': True}]
+
+    def result(self, **kw):
+        d = {'app': 'X', 'version': '1.0', 'run': 'first pass', 'dates': '2026-12-01', 'note': 'none',
+             'clips': {'a': {'text': 'hello'}, 'b': {'text': 'world'}}}
+        d.update(kw)
+        return d
+
+    def test_valid_file(self):
+        self.assertEqual(check_result(self.result(), self.MANIFEST), ([], []))
+
+    def test_unknown_clip_null_text_and_bad_date_are_errors(self):
+        d = self.result(dates='1 December', clips={'a': {'text': None}, 'zz': {'text': 'x'}})
+        self.assertEqual(len(check_result(d, self.MANIFEST)[0]), 3)
+
+    def test_missing_and_empty_clips_are_warnings(self):
+        err, warn = check_result(self.result(clips={'a': {'text': ''}}), self.MANIFEST)
+        self.assertEqual((err, len(warn)), ([], 2))
+
+    def test_submission_needs_the_setup(self):
+        self.assertEqual(len(check_result(self.result(), self.MANIFEST, submission=True)[0]), 6)
+
+
 class Reproduction(unittest.TestCase):
+    def test_detailed_tables(self):
+        subprocess.run([sys.executable, os.path.join(ROOT, 'scoring', 'tables.py'), '--check'], capture_output=True, check=True)
+
+    def test_repository_data(self):
+        subprocess.run([sys.executable, os.path.join(ROOT, 'scoring', 'validate.py'), '--repo'], capture_output=True, check=True)
+
     def test_published_tables(self):
         out = subprocess.run([sys.executable, os.path.join(ROOT, 'scoring', 'rescore.py')], capture_output=True, text=True, check=True).stdout
         for line in ['| viboard-run1 | 107 | 5.3 [3.8, 7.1] | 11.3 [9.2, 13.7] | 67 / 70 |',

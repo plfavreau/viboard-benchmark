@@ -3,6 +3,12 @@
  "version": "1.0.0",
  "run": "example with three clips",
  "dates": "2026-12-01",
+ "tier": "free",
+ "install_source": "Google Play",
+ "phone": "Model name",
+ "android_version": "15",
+ "settings": "default",
+ "audio_setup": "Laptop speaker, 30 cm from the phone, quiet room, same volume for every clip",
  "note": "Only the clips present are scored; paired comparisons use the shared clips.",
  "clips": {
   "num-en-money": {"text": "I paid $2,345,678 for the house, plus $1,250 in fees, and I have $99.95 left.", "harness_latency_s": null},
