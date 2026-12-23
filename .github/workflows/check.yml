@@ -1,0 +1,29 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rescore:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.8', '3.13']
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Check the manifest, the audio files and every result file
+        run: python scoring/validate.py --repo
+      - name: Run the tests (they rebuild the published tables)
+        run: python -m unittest discover -s scoring/tests -v
+      - name: Re-score every app
+        run: python scoring/rescore.py | tee -a "$GITHUB_STEP_SUMMARY"
