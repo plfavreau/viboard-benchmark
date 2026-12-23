@@ -32,7 +32,7 @@ No new measurement. The headline numbers are the ones of 2026-12-03.
 
 ## Unreleased
 
-- Added `data/style/`: 191 synthetic dictations with written style instructions and automatic checks, and
+- Added `data/style/`: 93 synthetic dictations with written style instructions and automatic checks, and
   `scoring/style_check.py` to run them. No results: this is a test set only.
 
 ## 2026-12-03 ([results-2026-12-03](https://github.com/plfavreau/viboard-benchmark/releases/tag/results-2026-12-03))

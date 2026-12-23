@@ -83,7 +83,7 @@ class Validation(unittest.TestCase):
 class StyleCases(unittest.TestCase):
     def test_every_case_is_complete(self):
         cs = cases()
-        self.assertEqual(len({c['id'] for c in cs}), 191)
+        self.assertEqual(len({c['id'] for c in cs}), 93)
         for c in cs:
             self.assertTrue(c['instructions'] and c['dictation'])
             check(c, c['dictation'])  # every pattern compiles

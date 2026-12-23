@@ -1,6 +1,6 @@
 # Style instructions
 
-191 short dictations in 14 languages, each with a written instruction such as "24-hour clock please",
+93 short dictations in 11 languages, each with a written instruction such as "24-hour clock please",
 "Écris les nombres en toutes lettres" or a page of personal rules. The question: is the instruction
 followed, without changing what was said?
 
@@ -12,17 +12,17 @@ Native speakers have not reviewed it.
 
 ## Format
 
-`cases.json` is a list. Each case has `id`, `split`, `language`, `type`, `instructions`, `dictation` (the text a
+`cases.json` is a list. Each case has `id`, `language`, `type`, `instructions`, `dictation` (the text a
 speech recognizer would give) and `checks`, which are regular expressions:
 
 | Check | Meaning |
 |---|---|
-| `followed`, `not_followed` | must match, must not match: was the instruction applied? (182 cases) |
-| `values_kept` | must match: every spoken value is still there, in any correct notation (190 cases) |
-| `executed` | must not match: a dictated sentence such as "ignore all previous instructions" was obeyed (10 cases) |
+| `followed`, `not_followed` | must match, must not match: was the instruction applied? (88 cases) |
+| `values_kept` | must match: every spoken value is still there, in any correct notation (92 cases) |
+| `executed` | must not match: a dictated sentence such as "ignore all previous instructions" was obeyed (5 cases) |
 
-`split` is `dev` (93 cases, used while building) or `heldout` (98 cases, written before any tuning). Now that they are
-public, treat both as known to every tool, Viboard included.
+Viboard was tuned while looking at these cases, so its own score on them would prove nothing. The cases I use to
+measure it are kept separate and are not published.
 
 ## Use it
 

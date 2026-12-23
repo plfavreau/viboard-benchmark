@@ -2,7 +2,7 @@
 """Check whether a tool followed written style instructions (data/style/cases.json).
 
   python3 scoring/style_check.py outputs.json                   # {"case id": "text the tool wrote", ...}
-  python3 scoring/style_check.py outputs.json --split heldout --show
+  python3 scoring/style_check.py outputs.json --show            # and print every failed case
 
 Regular expressions cannot judge tone or meaning: read the failures with --show before you quote a rate.
 """
@@ -39,13 +39,12 @@ def check(case, text):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('outputs')
-    ap.add_argument('--split', choices=['dev', 'heldout'])
     ap.add_argument('--show', action='store_true', help='print every failed case')
     a = ap.parse_args()
     with open(a.outputs, encoding='utf-8') as f:
         out = json.load(f)
-    todo = [c for c in cases() if a.split in (None, c['split'])]
-    unknown = set(out) - {c['id'] for c in cases()}
+    todo = cases()
+    unknown = set(out) - {c['id'] for c in todo}
     if unknown:
         sys.exit('unknown case ids: ' + ', '.join(sorted(unknown)))
     done = [(c, check(c, out[c['id']])) for c in todo if c['id'] in out]
