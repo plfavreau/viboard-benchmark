@@ -6,6 +6,10 @@ Dates are when the change was published here. Result sets are tagged, so a numbe
 
 No new measurement. The headline numbers are the ones of 2026-12-03.
 
+- Added two passes of Viboard 2.5.3 from 2026-12-02 that had not been published: WER 5.1 and 5.7, formatted
+  WER 11.0 and 11.6, 63 and 64 numbers of 70. The app version is the one of the 2026-12-03 pass, but the
+  server side changed in between, mostly for numbers. The headline table does not change; the note on formatted
+  WER against Wispr Flow does.
 - README: measured version and current store version are now listed separately, with the Viboard changes
   since 2.5.3 that could affect results.
 - Added `scoring/tables.py` and `results/TABLES.md`: the article's tables by subset, language, clip set,
@@ -20,13 +24,6 @@ No new measurement. The headline numbers are the ones of 2026-12-03.
 - PROCEDURE: added what went wrong in my own runs (multilingual keyboards, a hint text read as
   output, another app coming to the front) and the setup fields to record.
 - Added automatic checks on every push and pull request, a contributing guide, issue forms and a roadmap.
-
-## Unreleased
-
-- Added two passes of Viboard 2.5.3 from 2026-12-02 that had not been published: WER 5.1 and 5.7, formatted
-  WER 11.0 and 11.6, 63 and 64 numbers of 70. The app version is the one of the 2026-12-03 pass, but the
-  server side changed in between, mostly for numbers. The headline table does not change; the note on formatted
-  WER against Wispr Flow does.
 
 ## 2026-12-03 ([results-2026-12-03](https://github.com/plfavreau/viboard-benchmark/releases/tag/results-2026-12-03))
 
