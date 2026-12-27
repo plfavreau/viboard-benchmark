@@ -28,9 +28,9 @@ versions in the second column.
 These apps also do part of the work on their servers, which can change without a new version number.
 For Viboard, I know what changed since that run. None of it has been measured here:
 
-- **Could change the text:** swear words are no longer masked (2026-12-06), and the way live audio is cut
-  and slow or failed server requests are handled changed (2026-12-04).
-- **Could change latency:** those same server changes, and uploads that fail are now sent again (2.5.4).
+- **Could change the text:** swear words are no longer masked (2026-12-06), and server changes
+  (2026-12-04).
+- **Could change latency:** those same server changes, and a change in the app (2.5.4).
 - **Should not change these results:** a fix to Style instructions (2026-12-23), which are not used in a default
   dictation, and the 2.5.5 and 2.5.6 updates, which touch the trial offer and the microphone button.
 
@@ -56,7 +56,7 @@ The apps did not all run on the same kind of plan. **I do not know whether this 
 | App | Version | Installed from | Plan during the test |
 |---|---|---|---|
 | Viboard, accuracy | 2.5.3 | development build, installed directly | Pro, granted for the test |
-| Viboard, latency comparison | 2.5.1 development build, with the audio streaming released in 2.5.2 | installed directly | Pro, granted for the test |
+| Viboard, latency comparison | 2.5.1 development build, with the speed change released in 2.5.2 | installed directly | Pro, granted for the test |
 | Wispr Flow | 2.8.8 | Google Play | free, three accounts because of the weekly word limit |
 | Typeless | 2.14.0 | Google Play | the Pro trial that starts automatically with a new account |
 | Spokenly | 1.0.8 | Google Play | free, until its allowance ran out after 56 clips |

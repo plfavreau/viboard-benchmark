@@ -12,8 +12,8 @@ No new measurement. The headline numbers are the ones of 2026-12-03.
   WER against Wispr Flow does.
 - Test conditions are now stated for each app: Viboard ran as a development build with Pro, Typeless on its automatic
   Pro trial, the others on free plans. This was not said before. The result files carry the same fields.
-- Corrected the version of the streaming runs of 2026-12-01 from 2.5.2 to 2.5.1. The phone reported 2.5.1: it was a
-  development build that already had the streaming released in 2.5.2. The files are renamed
+- Corrected the version of the 2026-12-01 runs made after the speed change from 2.5.2 to 2.5.1. The phone reported
+  2.5.1: it was a development build that already had the speed change released in 2.5.2. The files are renamed
   (`viboard-2.5.2*` to `viboard-2.5.1-dev*`), the numbers are the same.
 - README: measured version and current store version are now listed separately, with the Viboard changes
   since 2.5.3 that could affect results.

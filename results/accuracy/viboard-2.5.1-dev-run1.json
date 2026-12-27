@@ -1,7 +1,7 @@
 {
  "app": "Viboard",
  "version": "2.5.1",
- "run": "accuracy check after the streaming change",
+ "run": "accuracy check after the speed change",
  "dates": "2026-12-01",
  "tier": "Pro, granted for the test",
  "install_source": "development build, installed directly",
